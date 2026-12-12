@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-13",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "zed-industries-gpui",
+      "title": "GPUI 用 Rust 构建跨平台图形界面",
+      "summary": "GPUI 让开发者用 Rust 结构体保存界面状态，用 Flexbox 布局，并通过 GPU 绘制界面。适合试做需要频繁刷新的编辑器或数据看板。",
+      "insight": "状态变化后，开发者显式通知框架绘制下一帧。项目尚未到 1.0，接口可能变动，升级前宜用典型交互做回归测试。",
+      "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "id": "langbot-app-langbot",
+      "title": "LangBot 把知识库问答和定时工作流接入群聊",
+      "summary": "团队可以把产品指南和常见问题接入聊天机器人，在飞书、Slack 等平台回答问题。提醒和报名等重复任务可通过可视化工作流配置，也能接入已有的 n8n 流程。",
+      "insight": "把固定步骤交给工作流，把资料查询交给知识库。接入多个群之前，先用不同身份检查文档的可见范围。",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "id": "koala73-worldmonitor",
+      "title": "World Monitor 用一套代码生成多个主题资讯看板",
+      "summary": "项目把多地区新闻源、AI 简报和地图放在同一界面，可切换平面地图和三维地球。技术、金融和能源等主题版本共用一套代码，适合参考如何组织多栏目资讯。",
+      "insight": "多级缓存能减少重复请求，也可能让不同面板的更新时间不一致。比较同一事件时，建议核对原文时间和数据刷新时间。",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "id": "dietrichgebert-ponytail",
+      "title": "Ponytail 让编程助手先检查现成组件",
+      "summary": "这个编程助手技能鼓励先找项目里可复用的代码。例如给表单增加日期选择时，先检查现有输入框能否使用浏览器原生日期控件，再决定是否引入组件库。",
+      "insight": "评估改动时同时看依赖、测试和可访问性。原生控件的交互因浏览器而异，行数减少不能代替跨端验证。",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "id": "weave-os-router",
+      "title": "Weave Router 按请求选择模型",
+      "summary": "这套代理可以连接多家模型服务，用隐马尔可夫模型分类器从已启用的模型中选择处理每次请求的模型。适合比较不同模型在摘要、编程和工具调用上的表现。",
+      "insight": "默认本地开发配置使用模拟分类器，所有请求会进入同一组。测试路由效果前要换用真实分类器，再对照任务成功率、耗时和费用。",
+      "url": "https://github.com/weave-os/router"
+    },
+    {
+      "id": "nousresearch-hermes-agent",
+      "title": "Hermes Agent 把历史会话和可复用技能用于定时任务",
+      "summary": "这个开源助手内置定时调度，可将日报等任务的结果投递到聊天平台。它用 FTS5 检索过往会话，再由模型总结相关内容，还能把复杂任务的经验整理为技能。",
+      "insight": "用于周期报告时，应把历史结论和本次采集的数据分开。可以用一条后来更正的记录，测试助手会不会沿用旧结论。",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    }
+  ]
+}
