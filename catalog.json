@@ -15,6 +15,11 @@
       "id": "workplace-english-practice",
       "title": "职场英语练习",
       "description": "每天两道场景题，练习听懂言外之意、准确表达工作安排。"
+    },
+    {
+      "id": "toeic-practice",
+      "title": "托业专项练习",
+      "description": "每天五道原创托业阅读模拟题，结合核心词汇练习句子填空、短文填空与阅读理解，附中文解析。"
     }
   ],
   "knowledge": [

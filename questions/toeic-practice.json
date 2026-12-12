@@ -1,0 +1,842 @@
+[
+  {
+    "id": "toeic-practice-w001-d1-01",
+    "content": "Part 5\n\nThe annual budget is the first item on today's ___.",
+    "options": [
+      "promptly",
+      "agenda",
+      "tentatively",
+      "attend"
+    ],
+    "correctAnswer": "B",
+    "explanation": "所有格 today's 后需名词，agenda 指议程。attend 是动词，另外两项是副词。"
+  },
+  {
+    "id": "toeic-practice-w001-d1-02",
+    "content": "Part 5\n\nEach ___ must present a badge at the door.",
+    "options": [
+      "attending",
+      "attendees",
+      "attendee",
+      "attend"
+    ],
+    "correctAnswer": "C",
+    "explanation": "each 后接单数可数名词，attendee 指参会者。复数和动词形式均不合适。"
+  },
+  {
+    "id": "toeic-practice-w001-d1-03",
+    "content": "Part 5\n\nThe committee may ___ the vote until June.",
+    "options": [
+      "postponed",
+      "postponing",
+      "postponement",
+      "postpone"
+    ],
+    "correctAnswer": "D",
+    "explanation": "情态动词 may 后接动词原形，不能接名词、过去式或分词。"
+  },
+  {
+    "id": "toeic-practice-w001-d1-04",
+    "content": "Part 5\n\nThe dates are still ___ because the hall has not been booked.",
+    "options": [
+      "tentative",
+      "tentatively",
+      "tentativeness",
+      "tentatives"
+    ],
+    "correctAnswer": "A",
+    "explanation": "系动词 are 后用形容词 tentative 表示日期暂定。副词和抽象名词不能在此描述日期状态。"
+  },
+  {
+    "id": "toeic-practice-w001-d1-05",
+    "content": "Part 5\n\nPlease respond ___ to all invitations.",
+    "options": [
+      "prompts",
+      "prompted",
+      "promptly",
+      "promptness"
+    ],
+    "correctAnswer": "C",
+    "explanation": "用副词 promptly 修饰 respond，表示及时回复。名词和动词变形不能作此处的方式状语。"
+  },
+  {
+    "id": "toeic-practice-w001-d2-01",
+    "content": "Part 5\n\nNeither of the two email attachments ___ large enough to require compression.",
+    "options": [
+      "being",
+      "is",
+      "be",
+      "have been"
+    ],
+    "correctAnswer": "B",
+    "explanation": "正式书面语中 neither 作单数主语，of 后的复数不决定谓语。此处用 is，不能单用原形 be。"
+  },
+  {
+    "id": "toeic-practice-w001-d2-02",
+    "content": "Part 5\n\nThe recipient ___ address appears first will receive the original.",
+    "options": [
+      "whose",
+      "who",
+      "whom",
+      "which"
+    ],
+    "correctAnswer": "A",
+    "explanation": "address 与收件人有所属关系，故用 whose。其余关系代词不能在此限定 address。"
+  },
+  {
+    "id": "toeic-practice-w001-d2-03",
+    "content": "Part 5\n\nBefore ___ the memo, remove all personal details.",
+    "options": [
+      "forwarding",
+      "forwarded",
+      "forwards",
+      "to forward"
+    ],
+    "correctAnswer": "A",
+    "explanation": "before 后省略与主句相同的动作执行者，主动转发用 forwarding。过去分词表示被动，后两项结构不成立。"
+  },
+  {
+    "id": "toeic-practice-w001-d2-04",
+    "content": "Part 5\n\nConfidential files must ___ in a locked cabinet.",
+    "options": [
+      "be keeping",
+      "be kept",
+      "keep",
+      "kept"
+    ],
+    "correctAnswer": "B",
+    "explanation": "文件是保管对象，情态动词后的被动式为 be kept。主动式不符，kept 单独使用缺少 be。"
+  },
+  {
+    "id": "toeic-practice-w001-d2-05",
+    "content": "Part 5\n\nThe two invoices were sent separately ___ each required a different signature.",
+    "options": [
+      "during",
+      "because of",
+      "because",
+      "despite"
+    ],
+    "correctAnswer": "C",
+    "explanation": "空后是完整的原因从句，应用 because。其余均为介词或介词短语，不能直接接这个完整句子。"
+  },
+  {
+    "id": "toeic-practice-w001-d3-01",
+    "content": "Part 5\n\nBefore writing the final report, Nina prepared a rough ___ for discussion.",
+    "options": [
+      "draft",
+      "deadline",
+      "receipt",
+      "badge"
+    ],
+    "correctAnswer": "A",
+    "explanation": "rough draft 是初稿。收据、胸牌和期限都不是供修改的报告版本。"
+  },
+  {
+    "id": "toeic-practice-w001-d3-02",
+    "content": "Part 5\n\nPlease ___ the proposal to reflect the lower price before we send it out.",
+    "options": [
+      "operate",
+      "recruit",
+      "attend",
+      "revise"
+    ],
+    "correctAnswer": "D",
+    "explanation": "revise the proposal 表示修订提案以体现新价格。招聘、出席和操作不能表达改写文件。"
+  },
+  {
+    "id": "toeic-practice-w001-d3-03",
+    "content": "Part 5\n\nTo keep ___ records, compare every entry with the original invoice and correct any errors.",
+    "options": [
+      "tentative",
+      "vacant",
+      "accurate",
+      "portable"
+    ],
+    "correctAnswer": "C",
+    "explanation": "逐条核对并纠错是为确保记录准确。空置、便携或暂定都不能表达这一目的。"
+  },
+  {
+    "id": "toeic-practice-w001-d3-04",
+    "content": "Part 5\n\nApplicants must ___ a completed form through the online portal.",
+    "options": [
+      "commute",
+      "arrive",
+      "participate",
+      "submit"
+    ],
+    "correctAnswer": "D",
+    "explanation": "submit a form 表示提交表格。其他三个动词在这些义项下不能直接接表格作宾语。"
+  },
+  {
+    "id": "toeic-practice-w001-d3-05",
+    "content": "Part 5\n\nNo work may begin until we obtain written ___ from the building owner granting us permission.",
+    "options": [
+      "equipment",
+      "approval",
+      "attendance",
+      "maintenance"
+    ],
+    "correctAnswer": "B",
+    "explanation": "obtain written approval 指获得书面批准。设备、出席和维护都不表示业主许可。"
+  },
+  {
+    "id": "toeic-practice-w001-d4-01",
+    "content": "Part 6\n\nEquipment notice — The copier on Floor 2 began to ___ yesterday, leaving black lines on every page. A service technician will visit tomorrow. Until then, use the machine in the lobby.",
+    "options": [
+      "malfunctions",
+      "malfunctioned",
+      "functioning",
+      "malfunction"
+    ],
+    "correctAnswer": "D",
+    "explanation": "began to 后接原形。黑线提示机器故障，其余形式不能接在这里的不定式符号后。"
+  },
+  {
+    "id": "toeic-practice-w001-d4-02",
+    "content": "Part 6\n\nService desk update — A ___ has inspected the faulty copier. She specializes in printer repairs and will return with a new roller tomorrow.",
+    "options": [
+      "technical",
+      "technique",
+      "technically",
+      "technician"
+    ],
+    "correctAnswer": "D",
+    "explanation": "下句 She 和维修专长说明空格是人员名词。technique 指方法，其余是形容词和副词。"
+  },
+  {
+    "id": "toeic-practice-w001-d4-03",
+    "content": "Part 6\n\nRepair notice — Our supplier no longer makes parts for the old scanner. We have therefore decided to ___ it with a newer model. Installation starts on Friday.",
+    "options": [
+      "remind",
+      "replace",
+      "notify",
+      "borrow"
+    ],
+    "correctAnswer": "B",
+    "explanation": "replace A with B 表示用新型号替换旧设备，符合安装安排。其余搭配不表示更换。"
+  },
+  {
+    "id": "toeic-practice-w001-d4-04",
+    "content": "Part 6\n\nStaff notice — The label printer is temporarily unavailable. ___. You can collect your labels there until repairs are complete.",
+    "options": [
+      "The printer was purchased in May",
+      "The technician has ordered a belt",
+      "Please route all label jobs to reception",
+      "Labels come in three sizes"
+    ],
+    "correctAnswer": "C",
+    "explanation": "there 需要地点先行词。只有把任务转到前台才能说明去哪里取标签，其他句子没有地点。"
+  },
+  {
+    "id": "toeic-practice-w001-d4-05",
+    "content": "Part 5\n\nAll the equipment in these rooms ___ covered by a single warranty.",
+    "options": [
+      "were",
+      "have",
+      "are",
+      "is"
+    ],
+    "correctAnswer": "D",
+    "explanation": "equipment 为不可数名词，即使前有 all 也用单数 is。rooms 属于介词短语，have 也不构成所需被动式。"
+  },
+  {
+    "id": "toeic-practice-w001-d5-01",
+    "content": "Part 7\n\nMemo from Dana — To balance the workload, I will assign new cases every morning. Jo will handle renewals, and Sal will handle cancellations. Please coordinate with May if a case involves both.\n\nWhy is Dana changing the way cases are assigned?",
+    "options": [
+      "To distribute work more evenly",
+      "To reduce opening hours",
+      "To eliminate renewals",
+      "To hire more agents"
+    ],
+    "correctAnswer": "A",
+    "explanation": "开头 To balance the workload 明示要均衡工作量。未提缩短工时或招聘，续约仍由 Jo 处理。"
+  },
+  {
+    "id": "toeic-practice-w001-d5-02",
+    "content": "Part 7\n\nTask list — Lin is responsible for checking totals. Omar sends the approved figures to the client. Tess approves the figures after Lin checks them.\n\nWho acts immediately before Omar in this process?",
+    "options": [
+      "Omar's assistant",
+      "Tess",
+      "The client",
+      "Lin"
+    ],
+    "correctAnswer": "B",
+    "explanation": "流程是 Lin 核对、Tess 批准、Omar 发送。客户是接收方，文中没有助理。"
+  },
+  {
+    "id": "toeic-practice-w001-d5-03",
+    "content": "Part 7\n\nReview instructions — Score each application independently. Do not discuss your ratings until both reviewers have uploaded their scores.\n\nWhat must happen before the reviewers compare ratings?",
+    "options": [
+      "One reviewer must call the other.",
+      "The applicant must call.",
+      "A manager must sign the form.",
+      "Both sets of scores must be uploaded."
+    ],
+    "correctAnswer": "D",
+    "explanation": "until both reviewers have uploaded 明确要求两人都上传。互打电话、申请人来电和签字均非规定条件。"
+  },
+  {
+    "id": "toeic-practice-w001-d5-04",
+    "content": "Part 7\n\nMonday email — Please coordinate with Kai on room bookings. He keeps the calendar. / Tuesday update — Kai is away for the rest of the week. Rosa is managing the calendar in his absence.\n\nWhom should a team member contact about a booking this Wednesday?",
+    "options": [
+      "Rosa",
+      "The building owner",
+      "A guest speaker",
+      "Kai"
+    ],
+    "correctAnswer": "A",
+    "explanation": "周二更新说明本周剩余时间由 Rosa 代管。周三适用新安排，业主和嘉宾不负责日历。"
+  },
+  {
+    "id": "toeic-practice-w001-d5-05",
+    "content": "Part 7\n\nWorkload report — At 9 a.m., Team A had 18 open cases and Team B had 10. At noon, four cases were transferred from A to B. No other changes occurred.\n\nWhat was true just after noon?",
+    "options": [
+      "Team A had eight more cases.",
+      "The total fell by four.",
+      "The teams had equal workloads by case count.",
+      "Team B had four fewer cases."
+    ],
+    "correctAnswer": "C",
+    "explanation": "转交后 A 为 18−4＝14，B 为 10＋4＝14。转交没有减少总数，原先八件的差距已消除。"
+  },
+  {
+    "id": "toeic-practice-w001-d6-01",
+    "content": "Part 5\n\nVisitors must remain ___ the premises until their badges are returned.",
+    "options": [
+      "on",
+      "between",
+      "among",
+      "into"
+    ],
+    "correctAnswer": "A",
+    "explanation": "on the premises 表示在场所内。into 表方向，among 和 between 不符合该固定表达。"
+  },
+  {
+    "id": "toeic-practice-w001-d6-02",
+    "content": "Part 5\n\nOnly employees with a valid pass have access ___ the records room.",
+    "options": [
+      "by",
+      "to",
+      "at",
+      "of"
+    ],
+    "correctAnswer": "B",
+    "explanation": "have access to 表示有权进入。其余介词不能在这里引出准入的目标地点。"
+  },
+  {
+    "id": "toeic-practice-w001-d6-03",
+    "content": "Part 6\n\nOffice move — Our lease ends in August. We will relocate ___ a larger building in September. A map of the new neighborhood is attached.",
+    "options": [
+      "to",
+      "by",
+      "between",
+      "onto"
+    ],
+    "correctAnswer": "A",
+    "explanation": "relocate to 引出搬迁目的地。by 不表示迁入，between 需要多个地点，onto 指移到表面。"
+  },
+  {
+    "id": "toeic-practice-w001-d6-04",
+    "content": "Part 7\n\nRoom calendar — Studio A is available from 9 to 11. Studio B is available from 10 to noon. All other times are booked.\n\nWhich room can host an uninterrupted session from 10:30 to 11:30?",
+    "options": [
+      "Neither studio",
+      "Either studio",
+      "Studio B only",
+      "Studio A only"
+    ],
+    "correctAnswer": "C",
+    "explanation": "B 的时段覆盖全程。A 在十一点结束，只能覆盖前半小时，因此不能选 A、两者或都不可用。"
+  },
+  {
+    "id": "toeic-practice-w001-d6-05",
+    "content": "Part 7\n\nBuilding notice — Routine maintenance will close the east entrance on Saturday. Staff should use the west entrance. Couriers must report to the loading dock.\n\nWhere should a courier go on Saturday?",
+    "options": [
+      "The maintenance office",
+      "The east entrance",
+      "The loading dock",
+      "The west entrance"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Couriers must report to the loading dock 直接指定装卸区。西门供员工使用，东门关闭，未要求去维修办公室。"
+  },
+  {
+    "id": "toeic-practice-w001-d7-01",
+    "content": "Part 5\n\nUnder the new policy, attendance at the workshop is ___ for all supervisors.",
+    "options": [
+      "mandatorily",
+      "mandatory",
+      "mandating",
+      "mandate"
+    ],
+    "correctAnswer": "B",
+    "explanation": "is 后用形容词 mandatory 表示必须参加。副词不能单独作此处表语，动词 mandate 表示下令，不符合句意。"
+  },
+  {
+    "id": "toeic-practice-w001-d7-02",
+    "content": "Part 5\n\nPlease acknowledge ___ of the revised policy by replying to this email.",
+    "options": [
+      "received",
+      "receive",
+      "receipt",
+      "receiving"
+    ],
+    "correctAnswer": "C",
+    "explanation": "acknowledge receipt of 是确认收到的固定说法。其他动词形式不能直接组成此处的 receipt of 结构。"
+  },
+  {
+    "id": "toeic-practice-w001-d7-03",
+    "content": "Part 6\n\nPaperless office update — Printed forms are no longer accepted. Please sign all requests ___ using the secure portal. You will receive a digital copy.",
+    "options": [
+      "electronically",
+      "electronics",
+      "electron",
+      "electronic"
+    ],
+    "correctAnswer": "A",
+    "explanation": "修饰 sign 需要副词 electronically。electronic 是形容词，另两项是名词，不能表示签署方式。"
+  },
+  {
+    "id": "toeic-practice-w001-d7-04",
+    "content": "Part 7\n\nPolicy update — The original deadline was June 10. A two-day extension applies only to branch offices. Head office staff must follow the original schedule.\n\nWhen must a head office employee respond at the latest?",
+    "options": [
+      "June 11",
+      "June 12",
+      "June 8",
+      "June 10"
+    ],
+    "correctAnswer": "D",
+    "explanation": "总部仍按原定六月十日截止。十二日仅适用于分支机构，八日和十一日都不是总部截止日。"
+  },
+  {
+    "id": "toeic-practice-w001-d7-05",
+    "content": "Part 7\n\nNotice — All staff must read the policy. Only supervisors need to attend the briefing. / Email from Rui — I am not a supervisor and have already read the policy.\n\nWhat remains mandatory for Rui under this notice?",
+    "options": [
+      "Leading the briefing",
+      "No further action",
+      "Reading the policy a second time",
+      "Attending the briefing"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Rui 已完成全员阅读要求，且不是主管，无需参加主管说明会。主持和重读均未要求。"
+  },
+  {
+    "id": "toeic-practice-w002-d1-01",
+    "content": "Part 5\n\nA detailed ___ lists every stop on the sales tour.",
+    "options": [
+      "directly",
+      "itinerary",
+      "itineraries",
+      "annually"
+    ],
+    "correctAnswer": "B",
+    "explanation": "冠词和形容词后需要表示行程安排的名词 itinerary。itineraries 是复数，与 A 不符，另两项为副词。"
+  },
+  {
+    "id": "toeic-practice-w002-d1-02",
+    "content": "Part 5\n\nThe flight's ___ from Gate 8 is scheduled for noon.",
+    "options": [
+      "departs",
+      "departed",
+      "departure",
+      "depart"
+    ],
+    "correctAnswer": "C",
+    "explanation": "所有格后需要表示起飞的名词 departure。动词原形、过去式和第三人称单数都不能充当此处名词。"
+  },
+  {
+    "id": "toeic-practice-w002-d1-03",
+    "content": "Part 5\n\nThe agency recommended a ___ flight to avoid a change of planes.",
+    "options": [
+      "direction",
+      "direct",
+      "directs",
+      "directly"
+    ],
+    "correctAnswer": "B",
+    "explanation": "flight 前需形容词 direct，意为直达的。副词、表示方向的名词和动词第三人称单数均不合适。"
+  },
+  {
+    "id": "toeic-practice-w002-d1-04",
+    "content": "Part 5\n\nTwo independent companies ___ the airport buses every weekday.",
+    "options": [
+      "operating",
+      "operates",
+      "operation",
+      "operate"
+    ],
+    "correctAnswer": "D",
+    "explanation": "复数主语搭配一般现在时原形 operate。operates 是单数形式，名词和单独的分词都不能作此处谓语。"
+  },
+  {
+    "id": "toeic-practice-w002-d1-05",
+    "content": "Part 5\n\nOur travel insurance is renewed ___, every January.",
+    "options": [
+      "annually",
+      "annuals",
+      "annual",
+      "annualize"
+    ],
+    "correctAnswer": "A",
+    "explanation": "every January 对应每年一次，修饰 is renewed 用副词 annually。其余不是表示频率的副词。"
+  },
+  {
+    "id": "toeic-practice-w002-d2-01",
+    "content": "Part 5\n\nSince Monday, our agent ___ three hotel reservations, bringing the current total to six.",
+    "options": [
+      "has made",
+      "will make",
+      "make",
+      "is making"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since Monday 表示从周一到现在的累计结果，单数主语用 has made。进行时和将来时不表示已完成总数，make 也不符合主谓一致。"
+  },
+  {
+    "id": "toeic-practice-w002-d2-02",
+    "content": "Part 5\n\nThe hotel ___ our booking yesterday afternoon.",
+    "options": [
+      "confirms",
+      "will confirm",
+      "has confirmed",
+      "confirmed"
+    ],
+    "correctAnswer": "D",
+    "explanation": "yesterday afternoon 是已结束的过去时间，用一般过去时。现在完成时不与此明确过去时间搭配，另两项时间不符。"
+  },
+  {
+    "id": "toeic-practice-w002-d2-03",
+    "content": "Part 5\n\nBy the time we reached the rental desk yesterday, our office ___ already paid the deposit.",
+    "options": [
+      "has",
+      "had",
+      "will have",
+      "is"
+    ],
+    "correctAnswer": "B",
+    "explanation": "抵达是过去参照点，支付发生得更早，用 had paid。has 和 will have 的参照时间不符，is paid 会把办公室变成收款方。"
+  },
+  {
+    "id": "toeic-practice-w002-d2-04",
+    "content": "Part 5\n\nIf you cancel tomorrow, the refundable portion of your fare ___ to your card within five days.",
+    "options": [
+      "will credit",
+      "credited",
+      "will be credited",
+      "has credited"
+    ],
+    "correctAnswer": "C",
+    "explanation": "退款金额是被退回的对象，明天取消后才会发生，主句用将来被动 will be credited。其余缺少被动结构或时态不符。"
+  },
+  {
+    "id": "toeic-practice-w002-d2-05",
+    "content": "Part 5\n\nAt 10 yesterday morning, the agent was still ___ to secure a group discount when the client called.",
+    "options": [
+      "tried",
+      "tries",
+      "trying",
+      "try"
+    ],
+    "correctAnswer": "C",
+    "explanation": "was still 后用现在分词构成过去进行时，表示来电时正在尝试。其余形式不能组成 was trying to。"
+  },
+  {
+    "id": "toeic-practice-w002-d3-01",
+    "content": "Part 5\n\nThe departure board lists the ___ number so travelers know which airport building to enter.",
+    "options": [
+      "receipt",
+      "terminal",
+      "invoice",
+      "seat"
+    ],
+    "correctAnswer": "B",
+    "explanation": "terminal number 标明航站楼。发票号、座位号和收据号都无法说明该进入哪栋楼。"
+  },
+  {
+    "id": "toeic-practice-w002-d3-02",
+    "content": "Part 5\n\nAt the airport, passengers must present valid photo ___ to prove who they are.",
+    "options": [
+      "itinerary",
+      "identification",
+      "maintenance",
+      "accommodation"
+    ],
+    "correctAnswer": "B",
+    "explanation": "photo identification 是带照片的身份证明。行程、住宿和维护都不能证明身份。"
+  },
+  {
+    "id": "toeic-practice-w002-d3-03",
+    "content": "Part 5\n\nAfter landing, follow the signs to baggage ___ to collect your checked bags.",
+    "options": [
+      "fare",
+      "schedule",
+      "permit",
+      "claim"
+    ],
+    "correctAnswer": "D",
+    "explanation": "baggage claim 是行李提取处。票价、许可证和时间表均不表示领取托运行李的地点。"
+  },
+  {
+    "id": "toeic-practice-w002-d3-04",
+    "content": "Part 5\n\nOur bags weighed 26 kg in total, six kilograms over our combined baggage ___ of 20 kg.",
+    "options": [
+      "reservation",
+      "allowance",
+      "terminal",
+      "delay"
+    ],
+    "correctAnswer": "B",
+    "explanation": "baggage allowance 是行李限额，26 比 20 多 6。预订、航站楼和延误都不以公斤表示限额。"
+  },
+  {
+    "id": "toeic-practice-w002-d3-05",
+    "content": "Part 5\n\nPassengers in rows 20 through 30 may now ___ the aircraft through the rear door.",
+    "options": [
+      "board",
+      "reserve",
+      "weigh",
+      "land"
+    ],
+    "correctAnswer": "A",
+    "explanation": "board the aircraft 是登机。按排号从后门进入的动作不是预订、称重或操纵飞机降落。"
+  },
+  {
+    "id": "toeic-practice-w002-d4-01",
+    "content": "Part 6\n\nTravel alert — A signal failure stopped all trains at noon yesterday. By the time service resumed at four, the delay ___ to four hours. We apologize for the disruption.",
+    "options": [
+      "will grow",
+      "grows",
+      "has grown",
+      "had grown"
+    ],
+    "correctAnswer": "D",
+    "explanation": "昨天下午四点是过去参照点，延误已累积至四小时，用过去完成时。其他选项以现在或未来为参照。"
+  },
+  {
+    "id": "toeic-practice-w002-d4-02",
+    "content": "Part 6\n\nAgent's message — Your first flight is running late. As a result, you may miss your ___ in Lisbon. I am checking seats on the next flight to Porto.",
+    "options": [
+      "deposit",
+      "connection",
+      "allowance",
+      "terminal"
+    ],
+    "correctAnswer": "B",
+    "explanation": "miss your connection 指错过转机。后文另查飞往波尔图的航班，排除了押金、限额和航站楼。"
+  },
+  {
+    "id": "toeic-practice-w002-d4-03",
+    "content": "Part 6\n\nRail notice — The coastal line is closed this weekend. ___. This alternative route adds twenty minutes to the journey but requires no extra ticket.",
+    "options": [
+      "Passengers should travel via Hill Junction instead",
+      "The coastal line opened in 1984",
+      "Passengers may request a printed receipt",
+      "The ticket office has new furniture"
+    ],
+    "correctAnswer": "A",
+    "explanation": "This alternative route 回指另一条路线，只有经 Hill Junction 换道的建议给出了路线。年份、家具和收据均无法衔接。"
+  },
+  {
+    "id": "toeic-practice-w002-d4-04",
+    "content": "Part 6\n\nAirline update — Yesterday our agents ___ passengers on later flights while engineers were inspecting the aircraft. All passengers reached their destinations that evening.",
+    "options": [
+      "will rebook",
+      "are rebooking",
+      "were rebooking",
+      "have rebooked"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Yesterday 和 while engineers were inspecting 表明两项动作在过去同时进行。现在进行、将来和现在完成时均不合适。"
+  },
+  {
+    "id": "toeic-practice-w002-d4-05",
+    "content": "Part 5\n\nSince the last ferry had left, the consultants stayed ___ and sailed the next morning.",
+    "options": [
+      "overnight",
+      "overdue",
+      "onward",
+      "outbound"
+    ],
+    "correctAnswer": "A",
+    "explanation": "stay overnight 表示过夜，与次晨乘船相符。逾期、向前和出境均不表示留宿一晚。"
+  },
+  {
+    "id": "toeic-practice-w002-d5-01",
+    "content": "Part 7\n\nConference guide — The organizers have arranged accommodation for speakers at Lake Hotel. Other delegates must book their own rooms. A free bus serves both groups.\n\nWho has a room arranged by the organizers?",
+    "options": [
+      "All delegates",
+      "Only bus drivers",
+      "Speakers",
+      "All bus passengers"
+    ],
+    "correctAnswer": "C",
+    "explanation": "首句明确仅为演讲嘉宾安排住宿。免费班车面向两组人，并不表示乘客均获订房，司机也未列入。"
+  },
+  {
+    "id": "toeic-practice-w002-d5-02",
+    "content": "Part 7\n\nHotel email — We had no vacancies when you called on Monday. A guest canceled this morning, so we can now offer you a single room. Please reply by 4 p.m.\n\nWhy is a room now available?",
+    "options": [
+      "The caller changed dates.",
+      "The reply deadline passed.",
+      "A new wing opened.",
+      "Another guest canceled."
+    ],
+    "correctAnswer": "D",
+    "explanation": "A guest canceled 说明空房来自退订。没有扩建或改期，四点只是回复期限。"
+  },
+  {
+    "id": "toeic-practice-w002-d5-03",
+    "content": "Part 7\n\nRoom package — Complimentary breakfast is served from 6 to 9 a.m. Laundry costs $8 per bag. The airport van costs $12 per passenger. Lunch is billed separately.\n\nWhat is included at no additional cost?",
+    "options": [
+      "One bag of laundry",
+      "A ride to the airport",
+      "A midday meal",
+      "A morning meal"
+    ],
+    "correctAnswer": "D",
+    "explanation": "complimentary 表示免费，适用于早餐。洗衣和班车有标价，午餐另计。"
+  },
+  {
+    "id": "toeic-practice-w002-d5-04",
+    "content": "Part 7\n\nReservation — Standard room, $120 per night, two nights. / Front desk note — We have upgraded your booking to a suite at no extra charge. Taxes are included.\n\nHow much is the total room charge for the stay?",
+    "options": [
+      "$240",
+      "$120",
+      "$360",
+      "$480"
+    ],
+    "correctAnswer": "A",
+    "explanation": "每晚 120 美元乘以两晚为 240 美元。升级免费且已含税，不能只算一晚或额外加价。"
+  },
+  {
+    "id": "toeic-practice-w002-d5-05",
+    "content": "Part 7\n\nHotel survey — Guests ranked a quiet workspace above all other amenities. The hotel has therefore converted the unused lounge into a business center. The gym remains unchanged.\n\nWhy did the hotel convert the lounge?",
+    "options": [
+      "To expand the gym",
+      "To add guest rooms",
+      "To meet demand for a place to work",
+      "To host evening concerts"
+    ],
+    "correctAnswer": "C",
+    "explanation": "宾客最看重安静的工作空间，therefore 把该需求与改建联系起来。健身房未改动，客房和演出均未提及。"
+  },
+  {
+    "id": "toeic-practice-w002-d6-01",
+    "content": "Part 5\n\nA staff member will escort the visitors as soon as their bus ___ tomorrow.",
+    "options": [
+      "arrives",
+      "arriving",
+      "will arrive",
+      "arrived"
+    ],
+    "correctAnswer": "A",
+    "explanation": "as soon as 引导将来时间状语从句，用一般现在时，主语 bus 为单数。不能用过去式、单独分词或普通将来式。"
+  },
+  {
+    "id": "toeic-practice-w002-d6-02",
+    "content": "Part 5\n\nThe ___ for the client seminar has changed from City Hall to the Harbor Hotel.",
+    "options": [
+      "commute",
+      "expense",
+      "interpreter",
+      "venue"
+    ],
+    "correctAnswer": "D",
+    "explanation": "两个地点之间变更的是会场 venue。通勤、口译员和开支都不能由这两个地点直接替换。"
+  },
+  {
+    "id": "toeic-practice-w002-d6-03",
+    "content": "Part 6\n\nClient visit recap — Yesterday the projector stopped working halfway through our presentation. At that moment, we ___ a demonstration of the new booking tool. The client agreed to wait.",
+    "options": [
+      "give",
+      "have given",
+      "were giving",
+      "will give"
+    ],
+    "correctAnswer": "C",
+    "explanation": "At that moment 指昨天设备故障时正在进行的演示，用过去进行时。其余时态不能表示该过去时点的进行动作。"
+  },
+  {
+    "id": "toeic-practice-w002-d6-04",
+    "content": "Part 7\n\nVisitor request — Our guests speak Spanish and need help during live negotiations. Written translations are already complete.\n\nWhich service is still needed?",
+    "options": [
+      "A driver for the guests",
+      "An interpreter for the talks",
+      "A room booking service",
+      "A translator for written files"
+    ],
+    "correctAnswer": "B",
+    "explanation": "live negotiations 需要现场口译，书面翻译已完成。原文没有交通或订房需求。"
+  },
+  {
+    "id": "toeic-practice-w002-d6-05",
+    "content": "Part 7\n\nBranch bulletin — Starting Monday, staff who commute by train can use the free station shuttle. It runs every 20 minutes from 7:00 through 9:00 a.m.\n\nWhat is the first scheduled departure after 7:25 a.m.?",
+    "options": [
+      "8:00 a.m.",
+      "7:30 a.m.",
+      "7:40 a.m.",
+      "7:25 a.m."
+    ],
+    "correctAnswer": "C",
+    "explanation": "从七点起每二十分钟一班，七点二十后是七点四十。七点二十五和七点半没有班次，八点并非最早。"
+  },
+  {
+    "id": "toeic-practice-w002-d7-01",
+    "content": "Part 5\n\nThe consultant ___ all her travel expenses last Friday, before the monthly accounts closed.",
+    "options": [
+      "records",
+      "has recorded",
+      "recorded",
+      "will record"
+    ],
+    "correctAnswer": "C",
+    "explanation": "last Friday 锁定过去，before 补充动作顺序。现在完成时不能搭配此确定过去时间，一般现在和将来也不符。"
+  },
+  {
+    "id": "toeic-practice-w002-d7-02",
+    "content": "Part 5\n\nPlease request an ___ receipt that shows the price of each meal separately.",
+    "options": [
+      "itemized",
+      "itemize",
+      "items",
+      "itemization"
+    ],
+    "correctAnswer": "A",
+    "explanation": "itemized receipt 表示列明细项的收据，过去分词作定语。动词原形、表示逐项列举的名词和复数名词不符合要求。"
+  },
+  {
+    "id": "toeic-practice-w002-d7-03",
+    "content": "Part 6\n\nFinance reminder — Several taxi claims are missing receipts. We cannot process these claims ___ the receipts arrive. Please upload them today.",
+    "options": [
+      "despite",
+      "because of",
+      "during",
+      "until"
+    ],
+    "correctAnswer": "D",
+    "explanation": "cannot…until 表示直到收据送达才能处理。空后为完整从句，其他介词或介词短语不能直接连接。"
+  },
+  {
+    "id": "toeic-practice-w002-d7-04",
+    "content": "Part 7\n\nExpense portal — Submitted on July 2. Approved on July 4. Payment pending. / Policy — Finance reimburses employees five calendar days after approval.\n\nOn what date is payment due under the policy?",
+    "options": [
+      "July 10",
+      "July 9",
+      "July 7",
+      "July 4"
+    ],
+    "correctAnswer": "B",
+    "explanation": "以七月四日批准为起点，次日算第一天，第五天是九日。七日从提交日误算，四日是批准日，十日多算一天。"
+  },
+  {
+    "id": "toeic-practice-w002-d7-05",
+    "content": "Part 7\n\nTravel policy — We reimburse actual taxi expenses up to $30 per ride. / Receipts — Monday, $24. Tuesday, $38. Both rides qualify.\n\nHow much will the employee receive for the two rides combined?",
+    "options": [
+      "$30",
+      "$62",
+      "$60",
+      "$54"
+    ],
+    "correctAnswer": "D",
+    "explanation": "逐次按实际费用与上限中较低者报销，24＋30＝54。62 未封顶，60 把上限当定额，30 只算一次。"
+  }
+]
