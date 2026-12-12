@@ -32,6 +32,11 @@
       "id": "workplace-english",
       "title": "职场英语",
       "description": "每天一段双语职场对话，学习常用替换表达和适合不同对象的语气。"
+    },
+    {
+      "id": "toeic-vocabulary",
+      "title": "托业核心词汇",
+      "description": "每天五个商务场景词汇，配词性、中文释义、常用搭配、双语例句和语法提示。"
     }
   ],
   "digests": [
