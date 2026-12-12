@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "mz54uur4c8h4i2f5qi6j6zn5d",
+      "title": "OpenAI 将 GPT-6.3 Astra 带到 Codex 和 API",
+      "summary": "新版支持直接输入音频和视频，重点改进编码、设计和指令遵循。对开发者来说，一个可以实际测试的场景是让模型结合操作录像和代码定位界面问题。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "iyvpsavu7ei1gk00zwr297h7x",
+      "title": "AMD 用编码智能体迁移 CUDA 项目，127 个移植中已有 38 个 PR 合并",
+      "summary": "截至 11 月 30 日，AMD 的 MOAT 项目完成 127 个向 HIP 的移植，向上游提交 119 个 PR，其中 38 个已合并。衡量这类自动化时，代码转换完成、提交审查和被上游接受是三个不同的里程碑。",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+    },
+    {
+      "id": "blao6mew5nsvwcp3u79bj1eyr",
+      "title": "Kimi Work 新增 30 多款办公插件，可跨应用整理会前资料",
+      "summary": "用户授权后，Kimi Work 可以从飞书、钉钉、邮箱、Notion 等不同入口汇总信息。例如准备客户会议时，可以把邮件里的需求和文档里的项目进展放在一起核对。",
+      "url": "https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ"
+    },
+    {
+      "id": "ijrofyu8r934qmeocy5r371aq",
+      "title": "Codex 和 API 新增可设置截止时间的持久模式",
+      "summary": "长任务可以设置运行期限，也可以让模型持续工作到任务完成。以代码迁移为例，启动前最好先定义哪些模块必须迁移、哪些测试必须通过，才能判断何时应该结束。",
+      "url": "https://x.com/OpenAIDevs/status/2131467829304320247"
+    },
+    {
+      "id": "uuh0lgkeousf9b3i11brtczuu",
+      "title": "Anthropic 调整对 AI 自动化研发的风险判断",
+      "summary": "Anthropic 更新了 8 月发布的评估，将 AI 自动化研发的风险从“低”改为“不确定”，另将模型目标与人类意图不一致的风险从“很低”调至“低”。“不确定”意味着证据不足，不能直接解读为高风险。",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "id": "vzn83235ldeqnp9bwwzvq7mld",
+      "title": "OpenRouter 演示用 MCP 串起调研、制图和网页开发",
+      "summary": "教程用三个模型分工制作产品落地页：Gemini 负责调研和文案，Nano Banana 输出透明背景的产品图，Claude 完成设计与前端实现。值得参考的是步骤之间交付的具体材料，例如可直接排版的透明底图片。",
+      "url": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/"
+    }
+  ]
+}
