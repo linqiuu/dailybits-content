@@ -1,0 +1,14 @@
+{
+  "date": "2026-01-01",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "example-01",
+      "title": "示例标题",
+      "summary": "一句话说明发生了什么。",
+      "insight": "解释它的影响或适用边界。",
+      "url": "https://example.org/article"
+    }
+  ]
+}

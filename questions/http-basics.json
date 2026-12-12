@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cache-01",
+    "content": "响应包含 Cache-Control: no-cache。缓存再次使用该响应之前必须做什么？",
+    "options": [
+      "先向源服务器验证",
+      "直接使用本地副本",
+      "永久删除副本",
+      "一律等待 24 小时"
+    ],
+    "correctAnswer": "A",
+    "explanation": "no-cache 允许存储，但复用前需要成功验证。禁止存储应使用 no-store。"
+  },
+  {
+    "id": "cache-02",
+    "content": "客户端发送条件 GET，服务器确认缓存的表示未变化。通常返回哪个状态码？",
+    "options": [
+      "201",
+      "304",
+      "404",
+      "500"
+    ],
+    "correctAnswer": "B",
+    "explanation": "304 Not Modified 允许使用已有表示，避免重复传输正文。"
+  }
+]

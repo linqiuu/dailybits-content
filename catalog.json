@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "http-basics",
+      "title": "HTTP 缓存小测",
+      "description": "用两道题区分重新验证和禁止存储。"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "http-notes",
+      "title": "HTTP 缓存笔记",
+      "description": "从一次条件请求理解缓存。"
+    }
+  ],
+  "digests": [
+    {
+      "id": "AI_NEWS",
+      "title": "AI 新闻",
+      "description": "模型、工具与技术进展。"
+    },
+    {
+      "id": "GITHUB_TRENDING",
+      "title": "GitHub 热榜",
+      "description": "开源项目与工程实践。"
+    }
+  ]
+}
