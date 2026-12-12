@@ -5,6 +5,11 @@
       "id": "http-basics",
       "title": "HTTP 缓存小测",
       "description": "用两道题区分重新验证和禁止存储。"
+    },
+    {
+      "id": "ai-practice",
+      "title": "AI 每日练习",
+      "description": "配合 AI 知识卡片，每天三道题，分别练习概念理解、实际应用和问题排查。"
     }
   ],
   "knowledge": [
