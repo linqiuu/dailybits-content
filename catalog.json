@@ -12,6 +12,11 @@
       "id": "http-notes",
       "title": "HTTP 缓存笔记",
       "description": "从一次条件请求理解缓存。"
+    },
+    {
+      "id": "ai-fundamentals",
+      "title": "AI 知识卡片",
+      "description": "每天用一个例子和小练习理解 AI，从大模型基础、上下文到提示工程与应用实践。"
     }
   ],
   "digests": [
