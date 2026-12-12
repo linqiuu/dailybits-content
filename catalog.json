@@ -10,6 +10,11 @@
       "id": "ai-practice",
       "title": "AI 每日练习",
       "description": "配合 AI 知识卡片，每天三道题，分别练习概念理解、实际应用和问题排查。"
+    },
+    {
+      "id": "workplace-english-practice",
+      "title": "职场英语练习",
+      "description": "每天两道场景题，练习听懂言外之意、准确表达工作安排。"
     }
   ],
   "knowledge": [
@@ -22,6 +27,11 @@
       "id": "ai-fundamentals",
       "title": "AI 知识卡片",
       "description": "每天用一个例子和小练习理解 AI，从大模型基础、上下文到提示工程与应用实践。"
+    },
+    {
+      "id": "workplace-english",
+      "title": "职场英语",
+      "description": "每天一段双语职场对话，学习常用替换表达和适合不同对象的语气。"
     }
   ],
   "digests": [

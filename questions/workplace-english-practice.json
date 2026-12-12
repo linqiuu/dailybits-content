@@ -1,0 +1,338 @@
+[
+  {
+    "id": "workplace-english-practice-w001-d1-01",
+    "content": "“Please send the poster by noon on Friday.” 哪个发送时间符合要求？",
+    "options": [
+      "Friday at 11 a.m.",
+      "Friday at 12:30 p.m.",
+      "Saturday at 9 a.m.",
+      "Friday at 3 p.m."
+    ],
+    "correctAnswer": "A",
+    "explanation": "by noon 允许提前或正午送达。周五下午和周六都已超时。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d1-02",
+    "content": "邮件回复“I'll check the link first thing tomorrow.” 对方承诺了什么？",
+    "options": [
+      "明天最后检查链接",
+      "今天下班前修好链接",
+      "明天一开始工作就检查链接",
+      "明天一定把链接修好"
+    ],
+    "correctAnswer": "C",
+    "explanation": "first thing 指优先处理，check 只承诺检查，既没说今天完成，也没保证修复。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d2-01",
+    "content": "主持人说“Just staff for now. Guests can register next week.” 今天谁可以报名？",
+    "options": [
+      "仅员工",
+      "所有人都要等到下周",
+      "员工和来宾",
+      "仅来宾"
+    ],
+    "correctAnswer": "A",
+    "explanation": "just 限定人员范围，for now 限定当前阶段。下周开放的是来宾报名，员工无需等候。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d2-02",
+    "content": "同事说“All sites are included.” 你想礼貌核实是否包括海外办公室，且不预设答案。选哪句？",
+    "options": [
+      "Let's include our overseas offices.",
+      "Just to clarify, does that include our overseas offices?",
+      "Why did you leave out our overseas offices?",
+      "I'll tell our overseas offices they're included."
+    ],
+    "correctAnswer": "B",
+    "explanation": "Just to clarify 引出的问句只求证范围。其余说法分别预设遗漏、提议扩大范围或直接认定已经包含。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d3-01",
+    "content": "“The form is ready, but we're still waiting for the photos.” 明确还在等哪件事？",
+    "options": [
+      "重写表单",
+      "收到表单修改意见",
+      "制作表单",
+      "收到照片"
+    ],
+    "correctAnswer": "D",
+    "explanation": "waiting for 表明照片尚未到手。表单已就绪，原话没有提出修改意见或重写任务。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d3-02",
+    "content": "哪句表示“按目前进度，预计可以如期上线”，同时保留不确定性？",
+    "options": [
+      "We're on track to launch on time.",
+      "We've already launched.",
+      "We've moved the launch back.",
+      "We guarantee an on-time launch."
+    ],
+    "correctAnswer": "A",
+    "explanation": "on track 描述进展。其他句子分别表示已经上线、保证准时和推迟上线。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d4-01",
+    "content": "测试员说“The page goes blank only if I attach a photo first.” 哪个对照最适合检验附件条件？",
+    "options": [
+      "只记录照片的拍摄时间",
+      "同一手机分别带照片和不带照片提交",
+      "同时换手机、表单和网络",
+      "只在电脑上查看首页"
+    ],
+    "correctAnswer": "B",
+    "explanation": "要比较附件的影响，应尽量固定其余条件。只看首页或时间没有测试提交，同时更换多个条件则难以定位差异。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d4-02",
+    "content": "同事只说“It doesn't work.” 怎样礼貌请他按顺序演示操作？",
+    "options": [
+      "Could you skip the steps and give me the result?",
+      "Could you explain why you caused this?",
+      "Could you tell me when you joined the team?",
+      "Could you walk me through what you did, step by step?"
+    ],
+    "correctAnswer": "D",
+    "explanation": "walk me through 请求逐步讲解。询问入职时间、跳过过程和预设对方有错都偏离目标。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d5-01",
+    "content": "Mia 对 Leo 说“Could you handle the badges while I set up the desk?” Leo 答“Happy to.” 谁做什么？",
+    "options": [
+      "Mia 管胸牌，Leo 布置桌台",
+      "Leo 独自做两件事",
+      "Leo 管胸牌，Mia 布置桌台",
+      "Mia 同时负责两项"
+    ],
+    "correctAnswer": "C",
+    "explanation": "you 指 Leo，I 指 Mia。Happy to 接受的是对方委托的胸牌任务，并未调换或包揽分工。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d5-02",
+    "content": "你愿意负责签到，但需要名单。哪句既明确接下任务，又提出所需支持？",
+    "options": [
+      "I'll handle check-in. Could you send me the list?",
+      "I'll send you the list for check-in.",
+      "Can you handle check-in and send the list?",
+      "I might be free. Do we have a list?"
+    ],
+    "correctAnswer": "A",
+    "explanation": "I'll handle 明确接手，随后请求对方发名单。其他选项分别转交任务、尚未承诺或把发送方向说反。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d6-01",
+    "content": "“The projector is included. We charge separately for microphones.” 哪项要额外付费？",
+    "options": [
+      "投影仪",
+      "麦克风",
+      "两项都另付费",
+      "两项都已包含"
+    ],
+    "correctAnswer": "B",
+    "explanation": "included 表示已计入，charge separately for 后面才是另收费项目，不能把两项对调或合并。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d6-02",
+    "content": "初次询价时，哪句只礼貌询问清洁费是否包含在报价内，不要求更改价格？",
+    "options": [
+      "Why have you charged us twice for cleaning?",
+      "Could you waive the cleaning fee?",
+      "Please add cleaning to the quote.",
+      "Could you confirm whether the quote includes cleaning?"
+    ],
+    "correctAnswer": "D",
+    "explanation": "confirm whether 用于核实范围。waive 是请求免除，add 是要求加入，最后一句预设重复收费。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d7-01",
+    "content": "“The room is booked. Could you follow up with the printer by three?” 三点这个期限约束什么？",
+    "options": [
+      "保证印刷商交货",
+      "联系印刷商跟进",
+      "结束工作坊",
+      "完成场地预订"
+    ],
+    "correctAnswer": "B",
+    "explanation": "by three 修饰跟进动作。场地已订，交货和活动结束时间均未承诺。"
+  },
+  {
+    "id": "workplace-english-practice-w001-d7-02",
+    "content": "场地已确认、胸牌仍在等，你承诺下午两点联系供应商。哪句交接最准确？",
+    "options": [
+      "The venue is pending. I'll deliver the badges at 2 p.m.",
+      "The venue is confirmed. The badges will arrive at 2 p.m.",
+      "Everything is ready. The supplier called at 2 p.m.",
+      "The venue is confirmed. Badges are pending. I'll call the supplier at 2 p.m."
+    ],
+    "correctAnswer": "D",
+    "explanation": "pending 表示待办，I'll call 表示将联系。其他表述改动场地状态、混淆时态或把跟进时间当作到货时间。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d1-01",
+    "content": "“Thursday works for me, provided I get a sample on Wednesday.” 对方如何看待周四交付？",
+    "options": [
+      "拒绝任何延期",
+      "无条件同意周四交付",
+      "要求周四才发样本",
+      "周三收到样本才同意周四交付"
+    ],
+    "correctAnswer": "D",
+    "explanation": "provided 引出接受方案的前提。忽略前提、改动样本日期或理解成拒绝都不准确。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d1-02",
+    "content": "你尚未获准改期。哪句以商量的语气明确提出把核对期限从周二延到周四？",
+    "options": [
+      "Would you confirm that Tuesday is still the deadline?",
+      "Could we bring the review forward from Thursday to Tuesday?",
+      "Would it be possible to move the review deadline from Tuesday to Thursday?",
+      "We've moved the review deadline to Thursday."
+    ],
+    "correctAnswer": "C",
+    "explanation": "Would it be possible 请求许可。其余分别宣布已改期、反向提前和确认原日期。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d2-01",
+    "content": "“I see the appeal, but we haven't tested returns yet.” 发言者的态度是什么？",
+    "options": [
+      "确认退货测试失败",
+      "已批准全面切换",
+      "认可方案有优点，同时指出测试缺口",
+      "认为方案毫无吸引力"
+    ],
+    "correctAnswer": "C",
+    "explanation": "see the appeal 表示理解好处，but 引出保留意见。未测试不同于测试失败，也未作批准决定。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d2-02",
+    "content": "会议上要用试点代替一次性全面切换，哪句明确提出小范围试行？",
+    "options": [
+      "Could we pilot this at one branch first?",
+      "Could we discuss the budget first?",
+      "Could we launch at every branch today?",
+      "Could we cancel the project altogether?"
+    ],
+    "correctAnswer": "A",
+    "explanation": "pilot 作动词表示试行，one branch 限定范围。全面上线、彻底取消和讨论预算都没有提出试点。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d3-01",
+    "content": "“The rollout could slip by a day if the import fails again.” 目前能确定什么？",
+    "options": [
+      "导入已再次失败",
+      "上线一定提前一天",
+      "再次导入失败可能导致一天延误",
+      "上线已经延期一天"
+    ],
+    "correctAnswer": "C",
+    "explanation": "could 表可能，if 给出条件。原句没有确认再次失败或发生延期，slip 在此指推迟。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d3-02",
+    "content": "经理问何时有新消息。你只承诺下一轮测试后汇报，不承诺修好。选哪句？",
+    "options": [
+      "I'll update you after the next test run.",
+      "I'll have it fixed before the next run.",
+      "I sent the update before the last test.",
+      "The next test will pass."
+    ],
+    "correctAnswer": "A",
+    "explanation": "update 指汇报，after 指测试后。承诺修好或通过测试超出范围，过去的汇报也没有回答下次时间。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d4-01",
+    "content": "客服说“We have a workaround, but we're still looking into the cause.” 哪项准确？",
+    "options": [
+      "暂无任何替代办法",
+      "根因已找到且修复",
+      "有替代办法，原因仍在调查",
+      "排查已经停止"
+    ],
+    "correctAnswer": "C",
+    "explanation": "workaround 允许暂时绕过问题，still looking into 指调查仍在进行，不能据此宣布修复或调查结束。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d4-02",
+    "content": "同步故障未解决。哪条公告既指明临时使用网页版，又避免误报恢复？",
+    "options": [
+      "The sync issue is resolved. Use any app.",
+      "Please use the web app for now while we investigate.",
+      "Please stop using the web app until further notice.",
+      "The web app will be retired permanently."
+    ],
+    "correctAnswer": "B",
+    "explanation": "for now 说明临时性，while we investigate 说明排查中。其余分别宣布恢复、停用网页版或永久下线。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d5-01",
+    "content": "“We'll reconcile the orders once the import is complete.” 两项工作的顺序是什么？",
+    "options": [
+      "只核对一笔订单",
+      "先核对，再开始导入",
+      "先完成导入，再核对订单",
+      "导入一开始就同步核对"
+    ],
+    "correctAnswer": "C",
+    "explanation": "once 引导时间从句，complete 是启动核对的前提。它在此不表示次数或订单数量。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d5-02",
+    "content": "你希望对方一完成导入就通知你，哪句最准确？",
+    "options": [
+      "Please let me know as soon as the import is complete.",
+      "Please remind me before the import starts.",
+      "I'll notify you when I finish the import.",
+      "Please wait until our monthly review to tell me."
+    ],
+    "correctAnswer": "A",
+    "explanation": "let me know 指请对方通知我，as soon as 强调完成后立即。其余调换通知方向、提前到开始前或推迟到月度复盘。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d6-01",
+    "content": "供应商说“We could halve the setup fee and keep the monthly rate unchanged.” 若初装费原为 600 元，月费 100 元，按提议两项分别是多少？",
+    "options": [
+      "600 元和 50 元",
+      "300 元和 50 元",
+      "0 元和 100 元",
+      "300 元和 100 元"
+    ],
+    "correctAnswer": "D",
+    "explanation": "halve 只作用于初装费，600 除以 2 得 300。月费不变，减半也不同于免除。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d6-02",
+    "content": "填空：Would you be open to ___ the setup fee if we sign a longer contract?",
+    "options": [
+      "reduces",
+      "reducing",
+      "reduced",
+      "reduce"
+    ],
+    "correctAnswer": "B",
+    "explanation": "be open to 中的 to 是介词，后接表示动作的动名词 reducing。原形、过去式和第三人称单数均不适合此处。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d7-01",
+    "content": "“If the pilot goes well, we'll set a date.” 即使试点成功，原话承诺的下一步也仅是什么？",
+    "options": [
+      "直接签署年度合同",
+      "当天立即全面上线",
+      "永久停用现有系统",
+      "确定日期"
+    ],
+    "correctAnswer": "D",
+    "explanation": "主句 set a date 只承诺确定日期。切换时间、旧系统去留和签约都未说明。"
+  },
+  {
+    "id": "workplace-english-practice-w002-d7-02",
+    "content": "纪要要同时写明“上线待试点通过、暂用旧系统、测试后同步”。哪项完全符合？",
+    "options": [
+      "Launch is confirmed. Keep using the old system for now. We'll update you after testing.",
+      "Launch depends on the pilot passing. Keep using the old system for now. We'll update you after testing.",
+      "Launch depends on the pilot passing. Keep using the old system for now. We'll update you before testing.",
+      "Launch depends on the pilot passing. Switch systems now. We'll update you after testing."
+    ],
+    "correctAnswer": "B",
+    "explanation": "depends on 保留条件，for now 说明临时安排，after testing 说明汇报时点。错误版本分别提前确认上线、要求立即切换或把汇报提前到测试前。"
+  }
+]

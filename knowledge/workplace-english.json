@@ -1,0 +1,58 @@
+[
+  {
+    "id": "workplace-english-w001-d1-01",
+    "content": "### 邮件 · 索取活动海报\n\n**A**　Could you send me the final poster by noon on Friday? We need it for the event page.\n\n请在周五中午前把海报终稿发给我，可以吗？活动页要用。\n\n**B**　Sure. I'll send it first thing Friday morning.\n\n没问题，我周五一早就发。\n\n**换个说法与语气**　Could you send me…? 礼貌、中性。熟悉的同事间可用 Can you send over…?（能把……发来吗？）。by 表示最晚期限，first thing 表示一开始就办。"
+  },
+  {
+    "id": "workplace-english-w001-d2-01",
+    "content": "### 会议 · 确认报名范围\n\n**A**　When you say the event is open to everyone, do you mean guests can sign up too?\n\n你说活动向所有人开放，是指来宾也能报名吗？\n\n**B**　Just staff for now. We'll open it up to guests next week.\n\n目前仅限员工，下周才向来宾开放。\n\n**换个说法与语气**　When you say…, do you mean…? 先复述再求证，语气温和。时间紧可说 Just to clarify, can guests register?（确认一下，来宾能报名吗？）。"
+  },
+  {
+    "id": "workplace-english-w001-d3-01",
+    "content": "### 汇报 · 区分完成与待办\n\n**A**　Are we still on track to launch the registration page tomorrow?\n\n报名页还能按计划明天上线吗？\n\n**B**　Yes. The form is ready, and we're just waiting for the final photos.\n\n能。表单已就绪，只等最后一批照片。\n\n**换个说法与语气**　on track 表示目前进展符合计划。更正式可用 We expect to launch as scheduled.（我们预计如期上线。）两种说法都给预测留有余地。"
+  },
+  {
+    "id": "workplace-english-w001-d4-01",
+    "content": "### 技术沟通 · 描述复现步骤\n\n**A**　What happens when you tap Submit on your phone?\n\n你在手机上点提交后会发生什么？\n\n**B**　The page goes blank, but only if I attach a photo first.\n\n页面会变白，但只在我先附上照片时才会这样。\n\n**换个说法与语气**　What happens when…? 是中性的排查问法。Could you walk me through the steps?（能带我过一遍操作吗？）更委婉，适合请对方详细演示。"
+  },
+  {
+    "id": "workplace-english-w001-d5-01",
+    "content": "### 协作 · 分配签到工作\n\n**A**　Could you take care of the name tags while I set up the check-in desk?\n\n我来布置签到台，你能负责名牌吗？\n\n**B**　Happy to. Could you share the latest guest list with me?\n\n乐意帮忙。能把最新的来宾名单发给我吗？\n\n**换个说法与语气**　take care of 表示负责处理。熟人之间可用 I'll handle the badges.（胸牌我来管。）Happy to 是友好的答应方式，适合接着提出所需支持。"
+  },
+  {
+    "id": "workplace-english-w001-d6-01",
+    "content": "### 商务交流 · 询问报价范围\n\n**A**　Does the room rate include a projector, or is there an extra charge?\n\n场地费包含投影仪吗，还是要另付费？\n\n**B**　The projector is included. We charge separately for microphones.\n\n投影仪包含在内，麦克风另收费。\n\n**换个说法与语气**　Does the rate include…? 中性直接。写给初次合作的场地方可用 Could you confirm whether the fee covers…?（能否确认费用是否涵盖……？），语气更客气。"
+  },
+  {
+    "id": "workplace-english-w001-d7-01",
+    "content": "### 复习 · 交接活动准备情况\n\n**A**　Is everything set for the workshop?\n\n工作坊都准备好了吗？\n\n**B**　The room is booked. I'm still waiting for the badges. Could you follow up with the printer by three?\n\n场地订好了，胸牌还没到。你能最晚三点联系印刷商跟进一下吗？\n\n**换个说法与语气**　follow up with someone 是找某人跟进。更委婉可说 Would you mind checking with the printer?（能麻烦你问问印刷商吗？）。若有硬期限，记得补上 by three。"
+  },
+  {
+    "id": "workplace-english-w002-d1-01",
+    "content": "### 邮件 · 协商延期\n\n**A**　Would it be possible to move the order export deadline from Tuesday to Thursday? We need another day to verify the totals.\n\n订单导出的截止日能从周二改到周四吗？我们还需要一天核对总额。\n\n**B**　Thursday works for me, provided I get a sample on Wednesday.\n\n周四我可以接受，前提是我周三能收到一份样本。\n\n**换个说法与语气**　Would it be possible to…? 比 Can we…? 更委婉，适合变更已有约定。provided 在这里相当于 on condition that（条件是）。"
+  },
+  {
+    "id": "workplace-english-w002-d2-01",
+    "content": "### 会议 · 有依据地提出异议\n\n**A**　Shall we switch all stores over at once?\n\n要不要让所有门店一次切换？\n\n**B**　I see the appeal, but we haven't tested returns yet. Could we start with just one store?\n\n我理解这个方案的好处，不过退货流程还没测。能否先选一家门店试用？\n\n**换个说法与语气**　I see the appeal, but… 先认可吸引力，再提出顾虑。更直接的同事间表达是 I'd prefer a pilot.（我更倾向于先试点。）"
+  },
+  {
+    "id": "workplace-english-w002-d3-01",
+    "content": "### 汇报 · 说明进度风险\n\n**A**　Is Friday's rollout at risk?\n\n周五上线有风险吗？\n\n**B**　It could slip by a day if the import fails again. I'll update you after the next run.\n\n如果导入再次失败，上线可能推迟一天。下一次运行完我会同步进展。\n\n**换个说法与语气**　could slip by a day 表示可能延后一天。正式周报可写 There is a risk of a one-day delay.（存在延误一天的风险。）用 if 说明触发条件，避免把风险说成定局。"
+  },
+  {
+    "id": "workplace-english-w002-d4-01",
+    "content": "### 技术沟通 · 说明临时办法\n\n**A**　Can the team keep processing orders while you investigate?\n\n你们排查期间，团队还能继续处理订单吗？\n\n**B**　Yes. As a workaround, use the web app for now. We're still looking into the sync issue.\n\n可以。暂时先用网页版绕过问题。我们还在排查同步故障。\n\n**换个说法与语气**　workaround 是临时替代办法。面向非技术同事可说 For now, please use the web version.（请暂时使用网页版。）please 使操作指引更客气。"
+  },
+  {
+    "id": "workplace-english-w002-d5-01",
+    "content": "### 协作 · 交接有先后依赖的任务\n\n**A**　Can your team reconcile the orders once the import is complete?\n\n导入完成后，你们团队能核对订单吗？\n\n**B**　Yes. Please let us know as soon as it's done so we can get started.\n\n可以。完成后请马上通知我们，好让我们开始核对。\n\n**换个说法与语气**　once 在这里表示一旦。给跨团队同事可说 Could you let us know when it's ready?（准备好后能告诉我们吗？），比 Ping us when it's done.（好了叫我们。）更客气。"
+  },
+  {
+    "id": "workplace-english-w002-d6-01",
+    "content": "### 商务交流 · 协商服务费\n\n**A**　If we sign up for a year, would you be open to reducing the setup fee?\n\n如果我们签一年，你们愿意考虑降低初装费吗？\n\n**B**　We could cut it in half, but the monthly rate would stay the same.\n\n初装费可以减半，但月费不变。\n\n**换个说法与语气**　Would you be open to…? 试探对方意愿，给对方留出协商空间。更直接可说 Can you offer a discount on setup?（初装费能打折吗？）to 后接动名词 reducing。"
+  },
+  {
+    "id": "workplace-english-w002-d7-01",
+    "content": "### 复习 · 写清试点决策\n\n**A**　Can we tell the stores the rollout is confirmed?\n\n可以通知门店上线已经敲定了吗？\n\n**B**　Not yet. If the pilot goes well, we'll set a date. For now, please keep using the current system.\n\n还不能。试点顺利的话，我们再定日期。目前请继续用现有系统。\n\n**换个说法与语气**　Not yet 比直接说 No 更能表达暂未决定。对外可写 The launch date is subject to a successful pilot.（上线日期取决于试点是否成功。）"
+  }
+]
