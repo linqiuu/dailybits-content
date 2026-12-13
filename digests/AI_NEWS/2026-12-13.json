@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-13",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "rzr09pozfe2kkttrojcrtdb2s",
+      "title": "Claude Code 演示交互式编程练习，留出关键步骤让用户动手",
+      "summary": "Anthropic 开发者关系团队的 Ado Kukic 演示了 Learn by Doing 模式。Claude 说明背景、任务和提示后暂停，等用户写完代码并确认，再点评并继续。演示中使用 Claude Code 2.1.269 或更高版本，运行 /output-style learning 即可开启。",
+      "url": "https://x.com/adocomplete/status/2131826423690109002"
+    },
+    {
+      "id": "f3sc75a437naq0c3l7o6bdwh2",
+      "title": "PostHog 披露安全事件，329 个第三方 AI 服务密钥被盗",
+      "summary": "PostHog 安全团队称，12 月 6 日至 8 日，攻击者入侵其内部系统，窃取了 329 个用于调用 OpenAI、Anthropic、Google 等服务的推理密钥，还查看了 321 名客户的姓名和邮箱。",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    },
+    {
+      "id": "l838nwkh4c0nd0x9o15ws8vl4",
+      "title": "开发者分享 GPT-6.3 Astra 持久模式的自检提示词",
+      "summary": "作者让模型在开始前复述任务，明确不可触碰的限制、验收标准和停止条件。执行中逐项自评并修正，最后分别提交成品、自检证据和仍需人工复核的事项。",
+      "url": "https://x.com/aiwarts/status/2131591452425912595"
+    },
+    {
+      "id": "ad7qr5798pxasn5gcbisi2a6z",
+      "title": "媒体称 OpenAI 11 月企业产品销售额比目标低 42%",
+      "summary": "据 TechCrunch 转述《华尔街日报》的报道，OpenAI 11 月未达成多数营收目标。企业客户销售额环比增长 1%，消费者业务环比增长 6%。其中 42% 指企业产品销售额与目标之间的差距。",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    }
+  ]
+}
