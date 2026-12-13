@@ -45,7 +45,7 @@
       "I'll tell our overseas offices they're included."
     ],
     "correctAnswer": "B",
-    "explanation": "Just to clarify 引出的问句只求证范围。其余说法分别预设遗漏、提议扩大范围或直接认定已经包含。"
+    "explanation": "用 Just to clarify 引出 does that include…?，可以礼貌核实范围。Let's include 是提议纳入，Why did you leave out 预设对方遗漏了海外办公室，I'll tell our overseas offices they're included 则已认定这些办公室在范围内。"
   },
   {
     "id": "workplace-english-practice-w001-d3-01",
@@ -69,7 +69,7 @@
       "We guarantee an on-time launch."
     ],
     "correctAnswer": "A",
-    "explanation": "on track 描述进展。其他句子分别表示已经上线、保证准时和推迟上线。"
+    "explanation": "on track to launch on time 表示按当前进度有望如期上线，仍有不确定性。already launched 表示已经上线，moved the launch back 表示推迟上线，guarantee 则是明确保证。"
   },
   {
     "id": "workplace-english-practice-w001-d4-01",
@@ -117,7 +117,7 @@
       "I might be free. Do we have a list?"
     ],
     "correctAnswer": "A",
-    "explanation": "I'll handle 明确接手，随后请求对方发名单。其他选项分别转交任务、尚未承诺或把发送方向说反。"
+    "explanation": "I'll handle check-in 明确接手签到，Could you send me the list? 请求对方发来名单。I'll send you the list 把发送方向说反了，Can you handle check-in 是请对方负责签到，I might be free 只说可能有空。"
   },
   {
     "id": "workplace-english-practice-w001-d6-01",
@@ -141,7 +141,7 @@
       "Could you confirm whether the quote includes cleaning?"
     ],
     "correctAnswer": "D",
-    "explanation": "confirm whether 用于核实范围。waive 是请求免除，add 是要求加入，最后一句预设重复收费。"
+    "explanation": "Could you confirm whether the quote includes cleaning? 只询问原报价是否包含清洁服务。charged us twice 预设重复收费，waive 是请求免收费用，add cleaning 是要求把清洁服务加入报价。"
   },
   {
     "id": "workplace-english-practice-w001-d7-01",
@@ -189,7 +189,7 @@
       "We've moved the review deadline to Thursday."
     ],
     "correctAnswer": "C",
-    "explanation": "Would it be possible 请求许可。其余分别宣布已改期、反向提前和确认原日期。"
+    "explanation": "Would it be possible to move…? 用商量的语气提出改期，from Tuesday to Thursday 明确从周二延至周四。Would you confirm that Tuesday is still the deadline? 是在核实原期限，bring the review forward 是把核对提前，We've moved 则表示已经改期。"
   },
   {
     "id": "workplace-english-practice-w002-d2-01",
@@ -333,6 +333,6 @@
       "Launch depends on the pilot passing. Switch systems now. We'll update you after testing."
     ],
     "correctAnswer": "B",
-    "explanation": "depends on 保留条件，for now 说明临时安排，after testing 说明汇报时点。错误版本分别提前确认上线、要求立即切换或把汇报提前到测试前。"
+    "explanation": "depends on the pilot passing 保留了试点通过这个条件，Keep using the old system for now 表示暂用旧系统，after testing 表示测试后同步。Launch is confirmed 提前确认了上线，before testing 把同步提前到测试前，Switch systems now 要求立即切换。"
   }
 ]
