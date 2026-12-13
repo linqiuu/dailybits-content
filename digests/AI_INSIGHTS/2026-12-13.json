@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "claude-code-learning-20261213",
+      "title": "Claude Code 为什么会把几行关键代码留给你写？",
+      "summary": "Claude Code 的 Learning 模式在会话中加入一组协作指令。它处理常规代码，遇到有多种合理做法的设计选择时，会用 TODO(human) 标出留给你的部分，说明任务和取舍，等待你完成后再点评并继续。比如导入客户名单时，助手可以写好文件解析，把同一邮箱出现两次时该保留哪条记录的决定留给你。",
+      "insight": "若要求保留更新时间较晚的记录，就把同一邮箱的新旧记录按两种顺序分别导入，验证两次都选中较新的一条。再让学习者独立处理一组新样本，检查能否说清取舍。输出风格无法保证模型每次都暂停，必须人工确认的改动仍应设置合并审批。",
+      "url": "https://code.claude.com/docs/en/output-styles#learning"
+    }
+  ]
+}

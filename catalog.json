@@ -54,6 +54,11 @@
       "id": "GITHUB_TRENDING",
       "title": "GitHub 热榜",
       "description": "开源项目与工程实践。"
+    },
+    {
+      "id": "AI_INSIGHTS",
+      "title": "AI 技术解读",
+      "description": "从近期 AI 动态中选取一个技术问题，用具体案例解释原理、验证方法与适用边界。"
     }
   ]
 }
