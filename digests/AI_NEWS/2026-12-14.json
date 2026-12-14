@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-14",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "ow10kqsgafqdww9560hrxw1dj",
+      "title": "Anthropic 演示用 Claude API 生成 PowerPoint 文件",
+      "summary": "Anthropic 的 Ado Kukic 演示了如何在 Messages 请求中加载 pptx 技能，让 Claude 根据要求生成可下载的演示文稿。开发者还可以加载处理 Excel、Word 和 PDF 文件的预置技能，或使用自行上传的技能。",
+      "url": "https://x.com/adocomplete/status/2132219006992142626"
+    },
+    {
+      "id": "x0elp4jpmq1w5lgk4dchajgeh",
+      "title": "数学教授评述 OpenAI 提出的扩展黎曼猜想证明",
+      "summary": "据 The Decoder 报道，OpenAI 发布的 12 篇数学论文中，有一篇约 150 页的论文尝试证明扩展黎曼猜想。数学教授 Abhishek Saha 指出，文中的论证依赖另外两篇由 AI 生成的论文，采用的理论框架与传统数论研究路径差异很大。",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    }
+  ]
+}
