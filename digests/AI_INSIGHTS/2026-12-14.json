@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-14",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "claude-pptx-file-delivery-20261214",
+      "title": "Claude API 生成了幻灯片，应用怎样拿到文件？",
+      "summary": "Anthropic 的示例把生成和下载分成两步。应用在 Messages 请求的 container 参数里指定 pptx 技能并启用代码执行工具。Claude 在容器中生成演示文稿，响应里包含文件 ID。以销售周报为例，应用还要用这个 ID 调用 Files API 下载文稿，才能把它作为邮件附件发送。",
+      "insight": "建议把“生成成功”和“附件可用”分开记录。用三笔金额已知的订单试跑，模拟下载中断，检查应用能否用原文件 ID 重试并避免重复发信。即使附件能打开，也要核对幻灯片上的总额与订单合计是否一致。",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart"
+    }
+  ]
+}
