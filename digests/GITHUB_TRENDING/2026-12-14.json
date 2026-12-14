@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-14",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "alexsjones-llmfit",
+      "title": "llmfit 帮你估算本机能跑哪些大模型",
+      "summary": "llmfit 检测处理器、内存和显存，结合模型参数量、上下文长度与量化格式，估算内存占用和生成速度。给开发机选模型时，可以先筛掉放不下的版本，再下载候选模型实测。",
+      "insight": "内存够用也可能响应太慢。用实际工作中的长文档测首个词元的等待时间和每秒生成量，再与短提示下的结果对比。",
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "id": "mervinpraison-praisonai",
+      "title": "PraisonAI 让同一套智能体任务切换到本地模型",
+      "summary": "开发者可以通过 Ollama 在本机运行智能体，保留原有任务指令，切换模型配置。团队可用同一批脱敏工单，比较本地模型与云端模型提取工单字段的准确率。",
+      "insight": "本地推理只解决模型运行位置问题。若要求全程离线，还要检查遥测和外部工具依赖，断网后重跑完整任务。",
+      "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    {
+      "id": "shiyu-coder-kronos",
+      "title": "Kronos 如何把金融行情变成模型能读的序列",
+      "summary": "Kronos 先把开盘价、最高价、最低价、收盘价和成交量等连续数据编码成分层的离散词元，再用自回归 Transformer 学习序列规律。适合研究时间序列的编码方式如何影响预测。",
+      "insight": "不同版本的分词器和上下文长度有差异。评估时按时间划分训练集和测试集，避免未来数据泄漏。历史预测误差小也不能保证实际交易盈利。",
+      "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+      "id": "abhinavxd-libredesk",
+      "title": "LibreDesk 把邮件、在线聊天和 WhatsApp 汇入客服收件箱",
+      "summary": "客服团队可以按规则给会话打标签、分派工单，也能根据客服人员的接待能力自动分配。常见回复和工单状态变更可合成一个快捷操作。",
+      "insight": "应用以单个可执行文件分发，部署时仍要规划数据库和缓存。试用自动分派前，建议模拟全员满负荷，检查新会话会在哪里等待。",
+      "url": "https://github.com/abhinavxd/libredesk"
+    },
+    {
+      "id": "dietrichgebert-ponytail",
+      "title": "Ponytail 让新审查者逐轮复查代码改动",
+      "summary": "Ponytail 的多轮审查流程每轮都让新的审查者阅读整个合并请求，编程助手逐条回应或修复。对未采纳的意见，下一轮审查者也会收到理由，减少来回讨论同一问题。",
+      "insight": "项目把合并决定留给人，审查达到十轮仍未结束时会询问用户。没有新意见也可能是审查遗漏，关键行为仍需用回归测试验证。",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "id": "koala73-worldmonitor",
+      "title": "World Monitor 的 MCP 接口把工具发现与调用分开",
+      "summary": "World Monitor 提供面向智能体的 MCP 服务。客户端可以公开查询工具清单，实际调用则需要密钥或 OAuth 授权。开发团队可先浏览工具能力，再为资讯助手配置访问权限。",
+      "insight": "接入时分别测试列出工具和执行查询。若只能看到清单，先核对授权状态。生成简报时应把查询失败与查询成功但没有新内容分开处理。",
+      "url": "https://github.com/koala73/worldmonitor"
+    }
+  ]
+}
