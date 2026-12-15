@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "deepseek-parallel-tool-ids-20261215",
+      "title": "DeepSeek 并行调用工具时，如何避免把两地库存写反？",
+      "summary": "DeepSeek 的 Chat Completion API 要求模型发出工具调用后，应用为每次调用紧接着回传一条工具消息，用 tool_call_id 标明结果属于哪次调用。例如，同时查询上海和成都两仓的库存，成都先返回，应用就应把这份库存数绑定到成都那次调用的 ID。若按完成顺序给结果分配 ID，就可能把两仓库存写反。",
+      "insight": "建议在发起查询时就把调用 ID 和仓库绑定。测试时给上海、成都分别设置 8 件和 30 件库存，轮流让两地先返回，核对每条消息的 ID、库存数和最终答复。接口能拒绝重复 ID，但两个有效 ID 互换了数据，单靠配对检查发现不了。",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/tool_calls"
+    }
+  ]
+}
