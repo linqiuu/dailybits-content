@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "u6hvs5td40v3gdd4s3frj82pj",
+      "title": "DeepSeek 更新 V4.1 Flash，增强电脑操作和并行工具调用能力",
+      "summary": "DeepSeek-V4.1-Flash-1214 已同步上线网页端、移动应用和 API。开发者仍可用 deepseek-flash 调用新版模型，调用方式和价格保持不变。",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新"
+    },
+    {
+      "id": "bmyeqhrjzv7kug05nh2vpkmmo",
+      "title": "Mac 版 ChatGPT 推出 Skydive，可用语音指挥电脑",
+      "summary": "用户可以在 ChatGPT 桌面应用中说出或输入操作要求，让 Skydive 实时点击、输入文字和切换页面。OpenAI 称，其操作速度超过此前 ChatGPT 电脑操作功能的 10 倍。",
+      "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "id": "pxpttlfermmst3y8p0twysdi8",
+      "title": "法庭文件披露 Meta 曾计划购入数百万本书供 AI 训练",
+      "summary": "据 404 Media 报道，新解封的法庭文件显示，Meta 曾计划购买纸质书，扫描后销毁原书，用扫描件为模型训练提供文本。报道披露的是采购计划，实际完成数量尚不明确。",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    },
+    {
+      "id": "oa9pxaczgofbue8lw0a2xropy",
+      "title": "苹果介绍 Siri AI 整理邮件、日程和网页的 10 种用法",
+      "summary": "苹果在 27.3 版软件更新后介绍了多种操作示例。用户可以让 Siri AI 一次整理最多 1000 封邮件，为时间冲突的日程改期，或在 Safari 中管理标签页并就网页内容提问。",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
+    },
+    {
+      "id": "znqcu4aylkpngn8lw72topfp6",
+      "title": "可灵 4.5 预览版单次可生成最长 45 秒的视频",
+      "summary": "新版支持最长 1.6 万个 token 的提示词，新增 480p 草稿模式，方便以较低成本试拍。模型还增加了 18 种对话语言，可随剧情变化生成立体声配乐。预览版已向订阅用户开放。",
+      "url": "https://x.com/Kling_ai/status/2132491106470564172"
+    },
+    {
+      "id": "q9n0abof5x8p52jx77ixuaccb",
+      "title": "Gemini 开始支持在同一会话中并行委派多项任务",
+      "summary": "用户可以在一个持续的会话里让 Gemini 查找优惠、致电当地商家或用 Google Pay 结账，实时查看进度并随时接手。谷歌也在逐步推出晨间简报和紧急事项提醒。",
+      "url": "https://x.com/GeminiApp/status/2132522045238051174"
+    },
+    {
+      "id": "c3q0k2k4aux7z1zp2mtot3kmq",
+      "title": "据报道，美国约 80 家政府机构遭遇借助 AI 工具的网络攻击",
+      "summary": "据 IT 之家援引路透社报道，攻击者借助 AI 工具，利用近期披露的微软 IIS 漏洞攻击美国联邦、州和地方政府机构。目标包括美国国家航空航天局、能源部和专利商标局。",
+      "url": "https://www.ithome.com/1/041/828.htm"
+    },
+    {
+      "id": "jzgpu4ylpv71667cqkn2damj2",
+      "title": "Claude 测试用自然语言创建手机主屏小组件",
+      "summary": "用户描述想在主屏上看到的信息，即可生成会议准备清单、发布倒计时或店铺订单概览。每个小组件可连接一个已授权的应用或网站，按需调用 Claude 提炼信息。",
+      "url": "https://claude.com/blog/make-widgets"
+    },
+    {
+      "id": "c0fwbn35w4nkyphcrn93g7c5l",
+      "title": "ChatGPT 合并 Chat 与 Work，Instant 可自动加深推理",
+      "summary": "用户可在同一对话里从简短问答转到建站、制作幻灯片或处理网页任务。遇到复杂任务时，Instant 会自动加深推理，用户也可用滑块调整思考深度。更新先向 Pro 用户开放，计划本周稍后覆盖 Plus 和 Business 用户。",
+      "url": "https://x.com/ChatGPT/status/2132537083780825269"
+    }
+  ]
+}
