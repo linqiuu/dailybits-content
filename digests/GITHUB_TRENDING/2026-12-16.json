@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-16",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "hyperframes-html",
+      "title": "HyperFrames 用 HTML 制作可反复修改的视频模板",
+      "summary": "做一组产品演示时，可以把标题、字幕和素材排成 HTML 页面，在浏览器中预览。渲染器用无头 Chrome 逐帧定位画面，再交给 FFmpeg 编码。换一套文案就能沿用同一份版式。",
+      "insight": "本地渲染需要 Node.js 22.19 或更高版本及 FFmpeg。批量导出前，先用最长的标题试渲染，检查换行后是否遮住画面。",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "id": "rusty-teams-cache",
+      "title": "Rusty Teams 让聊天窗口先显示本地记录，再同步新消息",
+      "summary": "这款非官方 Teams 客户端用 Rust 编写，支持 Windows、Linux 和 macOS。它用 SQLite 缓存和搜索聊天记录，启动时先读取缓存，再通过实时连接同步消息，适合研究桌面应用如何缩短首次显示的等待时间。",
+      "insight": "客户端依赖 Teams 网页版接口，接口变化可能影响同步。试用时可在断网期间从另一台设备发消息，重连后核对消息有无遗漏或重复。",
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "id": "skills-domain-glossary",
+      "title": "Matt Pocock 的 Skills 把需求讨论整理成项目术语表",
+      "summary": "其中的 grill-with-docs 会在追问需求时梳理业务概念，更新 GLOSSARY.md 和架构决策记录。例如，讨论退款时，可以明确“退款已受理”和“款项已到账”分别对应哪个系统事件。",
+      "insight": "术语表可能沿用讨论中的错误假设。建议请业务人员用一笔退款失败的订单逐步核对定义，再把确认过的状态变化写进验收用例。",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "id": "kronos-trading-calendar",
+      "title": "Kronos 做行情预测时，为什么还要传入未来时间戳？",
+      "summary": "Kronos 的预测接口把历史行情、历史时间戳和待预测时间戳分开接收。以五分钟行情为例，调用方提供过去的开盘价、最高价、最低价和收盘价，再列出希望预测的交易时刻，无需提供这些时刻的真实价格。",
+      "insight": "有午休的市场不能简单按五分钟连续外推。建议按交易日历生成时间戳，先检查跨午休和节假日的结果，再用留出的历史行情评估误差。预测本身不保证交易收益。",
+      "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+      "id": "hermes-terminal-backends",
+      "title": "Hermes Agent 让智能体在不同环境里执行终端任务",
+      "summary": "Hermes Agent 将终端执行环境做成可切换的后端，支持本机、Docker、SSH 和云端沙箱等选项。比如让助手批量转换文档时，可以把转换工具装在容器里，避免每台开发机都要维护同一套依赖。",
+      "insight": "切换后端时，文件路径和数据保留方式可能改变。先用几份样例文件跑通流程，重启环境后核对产物是否还在，并确认只挂载任务需要的目录。",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "id": "superpowers-failing-test",
+      "title": "Superpowers 让编程助手先用失败测试复现缺陷",
+      "summary": "这套开发技能中的测试驱动流程要求助手先写测试并观察失败，再做最小修改让测试通过，最后重构。例如修复重复计费时，可先连续提交两次同一订单，验证旧实现确实生成了两笔账单。",
+      "insight": "测试失败也可能源于环境配置。先确认失败原因是账单数量不符，修复后再补一个不同订单应分别计费的用例，防止代码把正常请求也拦掉。",
+      "url": "https://github.com/obra/superpowers"
+    }
+  ]
+}
