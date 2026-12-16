@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "nemotron-ticket-triage-20261216",
+      "title": "工单要不要加急？Nemotron 3.5 Decision 如何直接给选项打分",
+      "summary": "英伟达的 Nemotron 3.5 Decision 一次读入当前情况、问题和候选项，直接返回每个选项的概率，省去逐字生成回答的步骤。在官方示例中，面对一张反映结账出错的工单，模型给“紧急”打出 0.98，给“不紧急”打出 0.02。应用可以据此决定是否把工单送入加急队列。",
+      "insight": "示例中的 0.98 只是一张工单的模型评分，不能据此推算整体准确率。建议用人工标注的历史工单测试不同加急阈值，逐档统计漏掉的紧急工单数和误加急数。把分数接近阈值的工单交给人工复核，再用下一周的数据检查漏报率和复核工作量。",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    }
+  ]
+}
