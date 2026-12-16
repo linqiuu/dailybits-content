@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "ssgeznz3f2afa7a2dpstpjgmd",
+      "title": "Google DeepMind 发布 Lyria 4，支持只改一段旋律或一种乐器",
+      "summary": "Lyria 4 先按时间标记规划歌曲结构，再生成最长 5 分钟的 48 千赫音频。音乐人可以上传自己的录音作参考，局部修改段落或乐器，也可以转换整首歌的风格、翻译歌词。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "id": "i61lr1grz1yxgikhrvdru95ba",
+      "title": "Sakana AI 开源编程助手 Sakana Code，推出编排模型 Fugu Max v2",
+      "summary": "Sakana Code 默认使用 Fugu Max v2 协调编程任务。核心引擎和命令行工具已按 Apache 2.0 许可发布。模型 API 每百万输入、输出和缓存 token 的价格分别为 1 美元、4.5 美元和 0.1 美元。",
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "id": "dtz3ls0zx7x4abl1gnr76hhs3",
+      "title": "Apple 智能在中国上线，用户可通过 Siri 向千问提问",
+      "summary": "12 月 15 日起，符合条件的 iPhone、iPad 和 Mac 用户可在系统设置中启用千问，通过 Siri 提问，也可用视觉智能询问照片或眼前物品的相关信息。系统向千问发送问题、照片或文档前会先征得用户同意。",
+      "url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw"
+    },
+    {
+      "id": "bv46ydj3kaw23qpp6k5zebenc",
+      "title": "Anthropic 披露内部智能体协作规模，约四分之三以团队形式运行",
+      "summary": "Anthropic 的研究报告显示，截至 2026 年 10 月，其内部平台约有 4.3 万个智能体同时运行。其中约四分之三参与了由至少 10 个智能体组成的团队。",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "id": "xaqp50jp6faxjsypexkf1kgu5",
+      "title": "英伟达发布 Nemotron 3.5 Decision，直接为候选操作打分",
+      "summary": "这款 80 亿参数的决策模型接收当前状态、问题和备选项，直接返回各选项的概率，省去生成文字回答的步骤。模型支持快速和精确两种模式。英伟达报告称，在 Decision Index 测试中，单卡中位延迟约为 18 毫秒。",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+      "id": "inij3vlwkdlc1khqurrpj9uc1",
+      "title": "WorkBuddy 接入 OpenAI 的 GPT-6.3 Astra",
+      "summary": "WorkBuddy 宣布，用户已可在产品内使用 GPT-6.3 Astra。官方建议先用接近完工却迟迟未能交付的项目试用，观察模型处理剩余编码和视觉设计任务的表现。",
+      "url": "https://x.com/WorkBuddy_AI/status/2132880959481803040"
+    },
+    {
+      "id": "u049f52f35npz4qf4469ag7ts",
+      "title": "Anthropic 披露有人利用 Claude 以欺骗手段为俄军招募外籍人员",
+      "summary": "Anthropic 称，2026 年 9 月发现至少 12 个账号使用 Claude 协助这项招募活动。报告将活动追溯至一家位于莫斯科的软件公司，并披露了与 OpenAI、Meta 联手干预的情况。",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "id": "vbj99a725hztidz61bhr44jg9",
+      "title": "Google DeepMind 发布 Gemini Decision 2，决策测试得分较上代提高 13 分",
+      "summary": "据 Google DeepMind 公布的数据，Gemini Decision 2 在 Artificial Analysis 的 Decision Index 测试中得到 79 分，并列第一。该模型的端到端 API 延迟降至 120 至 170 毫秒。",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+    },
+    {
+      "id": "f2jls7x5b06no75au1d7qedp3",
+      "title": "路透社称英伟达暂停向中国出口部分 AI 芯片",
+      "summary": "据 TechCrunch 转引路透社匿名消息人士的说法，英伟达将停止向中国销售包括 L20、RTX Pro 5000 和 RTX Pro 6000D 在内的四款芯片，并取消原定 12 月发出的一小批 RTX Pro 5500。",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    }
+  ]
+}
