@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-17",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "passenger-debug",
+      "title": "Passenger 让 .NET 开发者从异常现场回看调用过程",
+      "summary": "这款跨平台 C# 和 .NET 开发环境在调试时记录调用过程。程序因未处理的异常停下后，可以沿调用链往回看，检查每一步的变量值，找出订单金额在哪次计算中首次变成了负数。",
+      "insight": "回看记录不会撤销已经写入数据库的订单。排查有外部写入的逻辑时，建议使用独立的测试库，并核对实际写入结果。",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "id": "fiber-context",
+      "title": "Go 框架 Fiber 为什么提醒开发者在异步任务中复制请求数据？",
+      "summary": "Fiber 基于 Fasthttp 构建，默认会在请求之间复用上下文返回的数据。若把请求头直接交给后台任务，等任务开始写日志时，底层缓冲区可能已经装入了另一个请求的内容。",
+      "insight": "在处理函数返回前，复制后台任务需要的字段。可以并发发送带不同请求编号的消息，再延迟写日志，检查编号是否串到其他请求上。复制也有成本，按需保留字段即可。",
+      "url": "https://github.com/gofiber/fiber"
+    },
+    {
+      "id": "trivy-sbom",
+      "title": "Trivy 帮团队核对容器镜像里实际装了哪些依赖",
+      "summary": "Trivy 把扫描目标与检查项目分开，支持容器镜像、文件系统和代码仓库。发布前可对最终镜像生成软件物料清单，列出系统软件包和应用依赖，再与上一版比较，找出随基础镜像升级引入的组件。",
+      "insight": "建议将清单与镜像摘要一起归档，方便后续追溯。清单反映扫描器识别到的组件，无法单独证明某个依赖在运行时一定会被调用。",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "id": "arxiv-hybrid-search",
+      "title": "用 arXiv 论文库比较关键词检索与混合检索",
+      "summary": "JamWithAI 的开源课程用论文检索系统演示如何搭建检索增强生成应用。课程先实现关键词搜索、过滤和相关性排序，再把论文切成片段，加入向量检索，最后接入本地语言模型生成回答。",
+      "insight": "用论文名精确查询和同义改写的研究问题各做一组测试，比较两种检索方式的前五条结果能否命中目标论文。还要检查命中片段是否包含答案所需的证据。",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    },
+    {
+      "id": "vllm-ascend-plugin",
+      "title": "vLLM Ascend 把昇腾推理适配放进硬件插件",
+      "summary": "这个社区维护的插件通过 vLLM 的硬件扩展接口接入华为昇腾 NPU，将设备适配逻辑与推理框架分开。已有 vLLM 服务的团队可以据此评估把模型部署到昇腾设备的可行性。",
+      "insight": "先查支持矩阵，确认设备、模型和软件版本兼容。再用相同的输入长度和并发量比较首字延迟、吞吐量与内存占用。短请求的结果难以代表长上下文负载。",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "id": "claude-rules-paths",
+      "title": "Claude Code 实践指南教你按文件路径加载项目规则",
+      "summary": "这份社区指南介绍了如何在 .claude/rules 目录中拆分规则，用文件头部的 paths 字段限定适用路径。前后端共用一个仓库时，可让组件规范只在助手处理匹配的前端文件时加载。",
+      "insight": "分别用前端、后端和跨目录改动测试路径匹配。规则加载后，模型仍可能漏掉要求。能用格式检查或自动化测试验证的约束，建议继续放在持续集成流程中。",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    }
+  ]
+}
