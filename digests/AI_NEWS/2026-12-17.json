@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "au5oijc16fue2ullwb7olq9b3",
+      "title": "谷歌发布两款 Gemini Live 实时音视频对话模型",
+      "summary": "谷歌推出 Gemini Live 1 和 Gemini Live Duplex 1。后者采用全双工模式，允许模型在说话的同时接收用户的语音输入。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "id": "cmx71k7ishpwnecmcqn5yih4k",
+      "title": "Google Notebook 音频概览可加入配乐，最多支持 10 位主持人",
+      "summary": "新版音频概览允许用户加入音乐和音效，并为不同声音分配角色，例如安排两人共同主持，或让主持人访谈嘉宾。谷歌正向 Pro 和 Ultra 用户的移动端及网页端推送该功能，计划未来几周逐步向免费用户开放。",
+      "url": "https://x.com/joshwoodward/status/2133262953063534669"
+    },
+    {
+      "id": "hmhbcquxkzehr7jvcn4lrdihh",
+      "title": "美国四州起诉多家 AI 企业，请求法院暂停高风险系统的开发与发布",
+      "summary": "据 TechCrunch 报道，罗德岛、肯塔基、新墨西哥和新罕布什尔四州的总检察长起诉了 OpenAI、Anthropic、Meta、DeepSeek 等企业。原告主张可依据现行法律监管前沿 AI，请求联邦法院在系统安全性得到独立验证前暂停相关开发和发布。",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    },
+    {
+      "id": "gitnosb98u9b44ladv7w93mue",
+      "title": "Vercel 详解 WebMCP 如何让智能体直接调用网页功能",
+      "summary": "WebMCP 是一项实验性浏览器接口，网页可将自身功能注册为智能体能直接调用的工具。微软和谷歌工程师通过 W3C 提出这项方案。截至 2026 年 12 月，开发者可在 Chrome 和 Edge 中通过源试用机制测试该接口。",
+      "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp"
+    },
+    {
+      "id": "lfc8mef83mg3h5azkg983pf1g",
+      "title": "Meta 发布 Muse Video 2 和 Muse Image 2，公布视频和图像生成价格",
+      "summary": "12 月 16 日，Meta 推出新一代视频与图像生成模型，支持在 Muse 应用内使用，也可通过智能体或 API 调用。Muse Video 2 的输入和输出视频均按每秒 0.08 美元计费，Muse Image 2 每张图像收费 0.01 美元。",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+    },
+    {
+      "id": "wuikq8br4a3a5hro7qrh8zccp",
+      "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
+      "summary": "Cognition 宣布将 Zellic 团队和 V12 系统纳入旗下。公司表示，此次收购旨在帮助企业应对未来 6 至 12 个月内恶意智能体可能发起的攻击。",
+      "url": "https://cognition.com/blog/zellic-joining-cognition"
+    },
+    {
+      "id": "pipqitd25lumq17n3pn8wi2rk",
+      "title": "Requesty 编码测试中，DeepSeek V4.1 Flash 1214 完成 129 项 Go 任务中的 113 项",
+      "summary": "在 Requesty 的真实 Go 后端任务测试中，该模型解决率为 87.6%，与 Claude Sonnet 5.5 和 GPT-6 Astra 在 36 款模型中并列第四。按本次测试计算，平均每解决一项任务花费 0.13 美元。",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    },
+    {
+      "id": "h3jv5wnsib4aqtf3ulkft0cjr",
+      "title": "Skydive 实测：用语音指挥电脑剪视频、改幻灯片",
+      "summary": "一名试用者分享了使用 OpenAI 桌面操作功能 Skydive 的经历。据其描述，整个过程中没有使用键盘或鼠标，便完成了纠正错字、浏览 X 记录选题、用剪映剪辑视频和修改演示文稿等任务。",
+      "url": "https://x.com/aiwarts/status/2133205921606275227"
+    },
+    {
+      "id": "isp0mdpetpp401f0jtvq2f33p",
+      "title": "谷歌与美国联邦贸易委员会达成和解，学校版 Gemini 将默认关闭",
+      "summary": "据 IT 之家报道，谷歌同意支付 10 亿美元罚款，允许家长和学校停用 AI 工具，并为学校提供不含 AI 聊天功能的搜索引擎。美国联邦贸易委员会此前指控谷歌未充分告知家长和学校，就为 13 岁以下儿童默认启用 Gemini。",
+      "url": "https://www.ithome.com/1/043/192.htm"
+    }
+  ]
+}
