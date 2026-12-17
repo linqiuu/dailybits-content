@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-18",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "openpilot-route-replay",
+      "title": "openpilot 如何用真实设备反复回放行车记录",
+      "summary": "这套驾驶辅助研究软件在测试环境中让 10 台 comma 设备持续回放行驶路线记录。开发者可以用相同的输入比较不同版本的表现，定位一次改动从哪一段路开始影响系统输出。",
+      "insight": "做回归测试时，建议分别保留常规路况和少见场景的样本。回放只能覆盖已有记录，无法验证车辆动作改变后周围交通会如何响应。项目将软件标为研究用途。",
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "id": "passenger-sql-trace",
+      "title": "Passenger 把一次网页请求和背后的 SQL 放在一起看",
+      "summary": "Passenger 的请求视图会列出 .NET 应用处理请求时执行的数据库命令、耗时和行数，并标记慢查询及可能的 N+1 问题。例如，先取出订单列表，再为每笔订单单独查询客户，就会让查询次数随订单数增加。",
+      "insight": "用 10 笔和 100 笔订单分别请求同一接口，比较 SQL 次数。改成批量查询后还要看总耗时和返回行数，避免为减少查询次数而读入过多数据。",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "id": "skills-ticket-dependencies",
+      "title": "用 to-tickets 把需求拆成带依赖关系的开发任务",
+      "summary": "Matt Pocock 的技能集可以从方案、规格说明或讨论记录中提取小任务，并明确哪些任务需要等待其他任务完成。依赖关系可以写进本地文件，也可在支持该功能的工单系统里建立关联。",
+      "insight": "拆分导出功能时，可以先做一条能下载单列数据的完整流程，再增加字段和格式。发布工单前请负责人核对依赖，避免把可以并行的工作排成串行。",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "id": "rusty-teams-keyring",
+      "title": "Rusty Teams 如何迁移本地保存的日历凭据",
+      "summary": "这款非官方 Teams 客户端按账号将 Google 日历刷新令牌存入操作系统的密钥环，访问令牌仅保存在内存中。迁移旧数据时，程序确认密钥环写入成功后，才删除日历元数据中的明文令牌。",
+      "insight": "迁移测试应覆盖密钥环锁定和多账号切换。写入失败时旧明文可能仍在，建议明确提示用户重试，并检查恢复后能否清除旧副本。",
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "id": "gemini-sdk-skills",
+      "title": "Gemini Skills 为编程助手补充新版 SDK 用法",
+      "summary": "谷歌把 Gemini API 的调用方式、模型弃用提醒和 Python、TypeScript 示例整理为可供编程助手使用的技能。维护旧项目时，可以借助这些资料检查助手生成的代码是否仍引用已弃用的模型。",
+      "insight": "技能资料和项目锁定的 SDK 版本可能不同。升级前先在测试环境发送一条最小请求，核对模型名称、参数和响应字段，再迁移批量任务。",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "id": "fiber-http-adaptor",
+      "title": "Fiber 支持逐条迁移 Go 标准库路由",
+      "summary": "Fiber 路由器可直接接收已有的 net/http 处理器。需要复用整套应用或中间件时，还可以用适配器在两种接口间转换。团队可以先迁移一个查询接口，保留其余服务的现有实现。",
+      "insight": "接口兼容不保证行为完全一致。建议将同一组请求分别发给新旧服务，对照状态码、重复响应头和超时处理，尤其要检查中间件提前结束请求的情况。",
+      "url": "https://github.com/gofiber/fiber"
+    }
+  ]
+}
