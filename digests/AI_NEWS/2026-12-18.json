@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "bjcwenk1d25weuy0sk1948562",
+      "title": "Mistral 发布 Mistral 5 Nano 和 Flash 预览版",
+      "summary": "Nano 共有 950 亿个参数，每次激活 70 亿个，可在单张英伟达 Hopper GPU 上运行。Flash 共有 4220 亿个参数，每次激活 240 亿个。Mistral 公布的 Flash 在 Artificial Analysis 智能指数上的得分为 40.4。",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "id": "n6v3xarvnu83c2ls1f7fvkutl",
+      "title": "Factory 推出 Autoresearch，让多个智能体并行验证研究假设",
+      "summary": "Factory 在 Workstreams 中加入了自主研究功能。系统由一个协调智能体拆分研究任务，安排多个智能体同时验证不同假设，并统一管理研究预算。",
+      "url": "https://factory.com/news/autoresearch"
+    },
+    {
+      "id": "xwq8fr25f0xg85saouk7kjzzx",
+      "title": "美国参议院银行委员会要求英伟达董事会成员就芯片走私指控作证",
+      "summary": "据 TechCrunch 报道，委员会两党领导人致信英伟达，要求董事长 Harvey Jones 和公司国家安全委员会成员于 2027 年 1 月出席公开听证会，回应先进 AI 芯片涉嫌被走私至中国的指控。信中称，若对方拒绝出席，委员会将发出传票。",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    },
+    {
+      "id": "jdqlqh03jora0d8chn1na926q",
+      "title": "Anthropic 公开数百条由 Claude 协助提出的生物学猜想",
+      "summary": "Anthropic 的分子生物学团队与数千个 Claude 智能体协作，分析公开的基因组和蛋白质数据，从数万个候选发现中筛出数百条猜想，汇编成 Claude Conjectures 目录。研究者可以查阅每条猜想的依据，结论仍需独立验证。",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "id": "pj7w0v8repoo9z0p9d5oa9jw1",
+      "title": "腾讯混元发布 Hy Image3.5 正式版，新增透明图和组图生成",
+      "summary": "新版图像生成与编辑模型支持视觉指代和更多语种。腾讯称，相比 9 月预览版，新版提升了画面的可控性和一致性，但在指令遵循和画面美感上仍落后于 GPT-Image 2.6-sunburst-max。通过腾讯云 API 生成一张 2K 图像，国内定价 0.2 元，国际定价 0.032 美元。",
+      "url": "https://hunyuan.tencent.com/research/100154?langVersion=zh"
+    },
+    {
+      "id": "r3mkxwa60l7tzy94mmkxcytar",
+      "title": "Thinking Machines Lab 开放实时交互模型 Inkling Interaction 试用",
+      "summary": "Inkling Interaction 支持在实时交互中并行输出。它基于 Inkling 2 系列构建，总参数量约为 4100 亿，每次激活约 116 亿个参数。",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "id": "kx01o941ddigcat4ktxoam38c",
+      "title": "Meta 向开发者开放语音对话模型 Muse Realtime Voice",
+      "summary": "Muse Realtime Voice 直接接收语音并输出语音，面向需要实时对话的 AI 智能体。Meta 已将它接入 Muse，开发者也可通过 Meta Model API、LiveKit 或 Pipecat 使用。",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice"
+    },
+    {
+      "id": "dyukb1psc5lgjgcgnhrksafx2",
+      "title": "Vercel AI Gateway 接入谷歌两款 Gemini Live 模型",
+      "summary": "开发者可通过 Vercel AI Gateway 调用 Gemini Live 1 和 Gemini Live Duplex 1。两款模型均可理解摄像头画面和屏幕内容，提供超过 2000 种声音选择，支持自动缓存上下文、借助谷歌搜索回答问题，以及为音频添加 SynthID 水印。",
+      "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway"
+    },
+    {
+      "id": "tv5vn7rq37oez6a83ntirjoms",
+      "title": "Muse Video 2 在 Artificial Analysis 六项视频榜单中取得五项第一",
+      "summary": "据评测机构 Artificial Analysis 公布的结果，Meta 的 Muse Video 2 在其六项视频榜单中的五项居首。在根据文字生成带声音视频的评测中，该模型的 Elo 评分领先第二名超过 50 分。",
+      "url": "https://x.com/ArtificialAnlys/status/2133359406905761985"
+    }
+  ]
+}
