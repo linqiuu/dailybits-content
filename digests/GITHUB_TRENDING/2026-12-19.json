@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "anarlog-local-notes",
+      "title": "Anarlog 把会议记录保存在本机，支持导出 Markdown",
+      "summary": "Anarlog 无需让机器人加入会议就能录音，支持在本机转写。笔记和转写文本存入本地 SQLite 数据库，录音单独保存为文件。需要 AI 整理纪要时，可以连接兼容 OpenAI 接口的本地服务。",
+      "insight": "笔记存在本机，调用外部模型时仍可能传出文本。对保密会议，建议先用模拟录音断网测试转写和摘要流程，并在录音前征得参会者同意。",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "id": "cinetic-frame-preview",
+      "title": "Cinetic 让编程助手逐帧预览产品演示动画",
+      "summary": "Cinetic 为编程助手提供脚本编写、画面设计和动画制作指南。项目示例展示了如何修改一个单词的配色，先渲染单帧检查颜色，再播放字形跳动和墨迹飞溅的完整片段。",
+      "insight": "制作多语言演示时，可先挑最长的文案检查画面是否溢出。单帧看不出字幕停留时间和转场节奏，仍需播放片段复核。配套本地工具依赖 Python 和 FFmpeg。",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "id": "physicsnemo-domain-parallel",
+      "title": "PhysicsNeMo 让多块 GPU 分担一个高分辨率仿真样本",
+      "summary": "英伟达的 PhysicsNeMo 基于 PyTorch，支持网格、点云和图等科学数据。在天气预测等任务中，如果一张高分辨率网格就占满单卡显存，可用 ShardTensor 按空间区域拆分样本，交给多块 GPU 协同计算。",
+      "insight": "建议先用单卡能处理的小网格对照运行，核对分区交界处的预测误差。再放大网格，记录峰值显存和每步耗时，评估跨卡通信开销。",
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    {
+      "id": "unitycatalog-multi-engine",
+      "title": "Unity Catalog 让不同计算引擎共享数据目录",
+      "summary": "Unity Catalog 集中登记数据表、非结构化资产和 AI 相关资源。它兼容 Hive 元存储接口和 Iceberg REST 目录接口，适合需要让多种计算引擎查找同一批表的团队。",
+      "insight": "建议选一张含分区和空值的测试表，分别从两个引擎读取，核对字段类型、过滤结果与权限。能查到同一张表，并不保证两端对所有数据类型的处理一致。",
+      "url": "https://github.com/unitycatalog/unitycatalog"
+    },
+    {
+      "id": "php-src-test-workers",
+      "title": "PHP 源码测试如何排查只在并行运行时出现的失败",
+      "summary": "PHP 解释器源码编译完成后，可用 make test 运行测试。默认并行执行，最多使用 10 个检测到的逻辑处理器。维护者可以指定测试目录，也可把并发数调到 1，逐条执行。",
+      "insight": "若整套测试偶尔失败，可对同一目录分别串行和并行运行多次。仅并行时失败，值得检查共享临时文件和端口冲突。一次串行通过仍不足以确定原因。",
+      "url": "https://github.com/php/php-src"
+    },
+    {
+      "id": "superpowers-git-worktrees",
+      "title": "Superpowers 让编程助手在独立工作目录里开工",
+      "summary": "这套开发技能在计划获批后，使用 Git worktree 为新分支创建独立工作目录，完成项目初始化，并在改动前运行测试。这样既能保留当前目录里未完成的工作，也能提前发现已有的测试失败。",
+      "insight": "工作目录彼此分开，两个分支仍可能连接同一个测试数据库。并行开发前，建议为每个工作目录分配独立的数据库和服务端口，避免互相干扰。",
+      "url": "https://github.com/obra/superpowers"
+    }
+  ]
+}
