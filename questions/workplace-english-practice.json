@@ -334,5 +334,173 @@
     ],
     "correctAnswer": "B",
     "explanation": "depends on the pilot passing 保留了试点通过这个条件，Keep using the old system for now 表示暂用旧系统，after testing 表示测试后同步。Launch is confirmed 提前确认了上线，before testing 把同步提前到测试前，Switch systems now 要求立即切换。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d1-01",
+    "content": "邮件写道 “Please disregard the script in my previous email. The corrected copy is attached here.” 配音员应当使用哪份稿件？",
+    "options": [
+      "上一封邮件的原稿",
+      "两份稿件合并后的版本",
+      "本邮件随附的修订稿",
+      "下一封邮件将发送的稿件"
+    ],
+    "correctAnswer": "C",
+    "explanation": "disregard 要求忽略旧稿，attached here 指当前附件。邮件既未要求合并，也没说还要等下一封。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d1-02",
+    "content": "你发现上午的录音稿有误，想委婉请外部录音师改用本邮件附件。哪句准确表达替换关系？",
+    "options": [
+      "Could you use the attached script in place of this morning's copy?",
+      "Could you use this morning's copy in place of the attachment?",
+      "Could you keep the attachment as a backup only?",
+      "Could you compare the two scripts before I choose one?"
+    ],
+    "correctAnswer": "A",
+    "explanation": "use X in place of Y 表示用 X 替代 Y。对调两份文件会让对方继续用旧稿，留作备份和比较版本都没有要求换稿。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d2-01",
+    "content": "主持人说 “Before we settle on a narrator, could we hear from the curators?” 会议处于什么阶段？",
+    "options": [
+      "已选好配音员，正在通知策展人",
+      "策展人已否决所有候选人",
+      "主持人要求策展人亲自录音",
+      "尚未选定配音员，主持人想先请策展人发言"
+    ],
+    "correctAnswer": "D",
+    "explanation": "before we settle on 表示作决定之前，hear from 是听取意见。话中没有宣布人选、否决候选人或要求策展人配音。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d2-02",
+    "content": "希望馆方评价第二段试音的语速，不暗示快慢，也不要求表决。哪句合适？",
+    "options": [
+      "Wasn't the second sample a bit too fast?",
+      "How did the pace of the second sample feel to you?",
+      "Shall we vote on the second sample now?",
+      "What did you think of the pitch in the second sample?"
+    ],
+    "correctAnswer": "B",
+    "explanation": "How did ... feel 是开放式提问，pace 指语速。反问预设过快，vote 要求表决，pitch 问的是音高。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d3-01",
+    "content": "“We spot-checked 12 of the 50 tracks. Three of those 12 need to be recorded again.” 哪项可以直接写入汇报？",
+    "options": [
+      "全部 50 段中只有 3 段需重录",
+      "抽查的 12 段中有 3 段需重录",
+      "已经重录了 3 段",
+      "剩下 38 段都需重录"
+    ],
+    "correctAnswer": "B",
+    "explanation": "those 12 限定了统计范围，need to 表示仍需处理。未抽查的 38 段情况未知，不能推断总体，也不能把待办写成已完成。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d3-02",
+    "content": "共 30 段录音，只抽听了 6 段，这 6 段都没听到杂音。哪句汇报既准确又写明了抽查范围？",
+    "options": [
+      "All thirty tracks were free of background noise.",
+      "We checked thirty tracks and cleared six.",
+      "We found noise in six of the thirty tracks.",
+      "We heard no background noise in the six tracks we sampled out of thirty."
+    ],
+    "correctAnswer": "D",
+    "explanation": "sampled out of thirty 交代了样本与总量，no background noise 对应未听到杂音。声称全部无杂音或已检查全部录音的说法扩大了检查范围，found noise 则颠倒了结果。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d4-01",
+    "content": "“The click is audible in the original file as well as in the app. We haven't traced the cause yet.” 哪项是已确认的事实？",
+    "options": [
+      "原文件和应用播放时都能听到咔嗒声",
+      "已定位为应用单独引入的噪声",
+      "已证实麦克风故障",
+      "应用内的噪声已修复"
+    ],
+    "correctAnswer": "A",
+    "explanation": "as well as 表明两处都有声音，haven't traced 表示尚未查明原因。不能认定是应用或麦克风故障，也没有证据表明已经修复。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d4-02",
+    "content": "技术人员怀疑录音启动得太晚，但尚未验证。哪句明确提出这一假设，同时保留不确定性？",
+    "options": [
+      "We've confirmed that the recording started late.",
+      "We can rule out a late start to the recording.",
+      "One possibility is that the recording started late.",
+      "Could you start the next recording earlier?"
+    ],
+    "correctAnswer": "C",
+    "explanation": "One possibility 表明这只是可能的解释。confirmed 是确认，rule out 是排除，最后一句提出下次的操作请求，没有说明此次故障的假设。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d5-01",
+    "content": "同事答应代班并说 “I'll flag anything that needs your call.” 在讨论谁来拍板的语境里，哪项符合他的承诺？",
+    "options": [
+      "替你决定所有争议事项",
+      "逐一打电话通知所有参会者",
+      "只记录已经作出决定的事项",
+      "标出需要你做决定的事项"
+    ],
+    "correctAnswer": "D",
+    "explanation": "flag 在此指特别标明，your call 指由你决定。代班人没有接手决策权，也没有承诺打电话。待决事项与已决事项不同。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d5-02",
+    "content": "你只请同事代为参加上午 10 点到 11 点的审听会，下午由你亲自汇报。哪句符合安排？",
+    "options": [
+      "Could you cover the review for me from ten to eleven this morning? I'll give the afternoon update.",
+      "Could you cover the review and give the afternoon update for me?",
+      "I'll cover the morning review for you. Could you give the update?",
+      "Could you move the review from ten to eleven? I'll give the afternoon update."
+    ],
+    "correctAnswer": "A",
+    "explanation": "cover ... for me 表示替我参加，后句明确下午由本人汇报。另三项分别多交了汇报任务、颠倒了代班关系、把代班改成了调整时间。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d6-01",
+    "content": "权利方说 “The license covers on-site playback only. We'll need to review any online use separately.” 目前能确认哪项？",
+    "options": [
+      "官网播放和现场播放都已获批",
+      "只要片段够短就能直接上网",
+      "只获准现场播放，网上使用要另行审核",
+      "权利方已永久禁止网上使用"
+    ],
+    "correctAnswer": "C",
+    "explanation": "only 限定为现场播放，review separately 表明网上使用还要审核。没有短片豁免条款，也未给出最终拒绝决定。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d6-02",
+    "content": "你想正式询问许可是否涵盖在官网发布 30 秒音频，尚未决定发布。哪句最准确？",
+    "options": [
+      "Could you confirm that our 30-second clip is now live on our website?",
+      "Could you confirm whether our license covers posting a 30-second clip on our website?",
+      "Could you extend our license to cover all online recordings?",
+      "Could you confirm whether we can play a 30-second clip in the gallery?"
+    ],
+    "correctAnswer": "B",
+    "explanation": "whether ... covers 询问现有许可范围，on our website 指明渠道。确认已上线、要求扩大许可和询问馆内播放均偏离目的。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d7-01",
+    "content": "交接中写着 “The two clips we reviewed sound fine. Please hold off on posting them until we have written approval.” 下一步应怎么做？",
+    "options": [
+      "音质已过关，立即发布两段",
+      "口头同意后即可发布",
+      "重新录制两段再直接发布",
+      "暂缓发布这两段，等取得书面批准"
+    ],
+    "correctAnswer": "D",
+    "explanation": "hold off on 表示暂缓，until 指明要等到获得书面批准。音质合格不能代替授权，口头同意不符合 written，原文也没要求重录。"
+  },
+  {
+    "id": "workplace-english-practice-w003-d7-02",
+    "content": "周复习：你只抽听了 5 段，发现其中 1 段有杂音，原因未明。官网发布仍须等书面许可。哪条英文交接保留了全部限制？",
+    "options": [
+      "One of the five clips we sampled has background noise. The cause is unclear. Please wait for written permission before posting online.",
+      "One of the five clips we sampled has background noise. The microphone caused it. Please wait for written permission before posting online.",
+      "One of the five clips we sampled has background noise. The cause is unclear. Verbal permission is enough to post online.",
+      "All five clips we sampled have background noise. The cause is unclear. Please wait for written permission before posting online."
+    ],
+    "correctAnswer": "A",
+    "explanation": "One of the five 说明抽样中有一段异常，unclear 保留原因未明，written permission 要求书面许可。其他选项分别擅自认定麦克风故障、把书面许可降为口头同意、把一段误报为五段。"
   }
 ]

@@ -54,5 +54,33 @@
   {
     "id": "workplace-english-w002-d7-01",
     "content": "### 复习 · 写清试点决策\n\n**A**　Can we tell the stores the rollout is confirmed?\n\n可以通知门店上线已经敲定了吗？\n\n**B**　Not yet. If the pilot goes well, we'll set a date. For now, please keep using the current system.\n\n还不能。试点顺利的话，我们再定日期。目前请继续用现有系统。\n\n**换个说法与语气**　Not yet 比直接说 No 更能表达暂未决定。对外可写 The launch date is subject to a successful pilot.（上线日期取决于试点是否成功。）"
+  },
+  {
+    "id": "workplace-english-w003-d1-01",
+    "content": "### 邮件 · 撤回旧版录音稿\n\n**A**　I spotted a typo in the audio guide script I sent this morning. Could you disregard that copy and use the attached version instead?\n\n我发现今早发的导览录音稿有个笔误。能否忽略那一版，改用这封邮件的附件？\n\n**B**　Of course. I'll send the revised script to the narrator.\n\n没问题。我会把修订稿发给配音员。\n\n**换个说法与语气**　熟人之间可说 Please ignore my earlier attachment.（请忽略上一个附件。）对外写 Could you please use this version in place of the earlier one? 更委婉，也指明了替换关系。"
+  },
+  {
+    "id": "workplace-english-w003-d2-01",
+    "content": "### 会议 · 邀请还没发言的人补充意见\n\n**A**　Before we settle on a voice, I'd like to hear from the museum team. How does the second sample sound to you?\n\n选定配音之前，我想听听馆方的意见。你们觉得第二段试音怎么样？\n\n**B**　The tone is right, but the pace feels a little rushed.\n\n语气合适，不过语速感觉有点赶。\n\n**换个说法与语气**　Any thoughts?（有什么想法吗？）适合熟悉的小组。对外可用 We'd welcome your feedback on the pace.（希望听听您对语速的意见。）点明想讨论的方面，方便对方回应。"
+  },
+  {
+    "id": "workplace-english-w003-d3-01",
+    "content": "### 汇报 · 说清抽查范围\n\n**A**　Did you check the pronunciation of every exhibit name?\n\n每件展品的名称读音都核对过了吗？\n\n**B**　We spot-checked ten of the forty recordings. Two of those ten need another take.\n\n我们抽查了四十段录音中的十段。抽查的十段里有两段需要重录。\n\n**换个说法与语气**　口头可说 We checked a sample of ten.（我们抽查了十段。）正式汇报可用 Of the ten recordings reviewed, two require a retake. 限定已检查的范围，避免把抽查结论说成全量结果。"
+  },
+  {
+    "id": "workplace-english-w003-d4-01",
+    "content": "### 技术沟通 · 把听到的现象和猜测分开\n\n**A**　Is the player cutting off the first word of track six?\n\n是播放器把第六段的第一个词截掉了吗？\n\n**B**　The first word is missing from the source file too. That suggests the issue may be in the recording, but we haven't confirmed the cause.\n\n源文件里也缺第一个词。这说明录音环节可能有问题，但原因还没确认。\n\n**换个说法与语气**　熟悉的同事间可说 It might be the recording.（可能是录音的问题。）跨团队沟通用 One possibility is that the recording started late.（一种可能是录音启动晚了。）比直接指责录音人员更审慎。"
+  },
+  {
+    "id": "workplace-english-w003-d5-01",
+    "content": "### 协作 · 请同事临时代班\n\n**A**　Could you cover for me during the sound check from two to three? I'll be back for the final review.\n\n两点到三点试音时，你能替我顶一下吗？最后审听时我会回来。\n\n**B**　Sure. I'll take notes and flag anything that needs your call.\n\n可以。我会记下来，标出需要你拍板的事项。\n\n**换个说法与语气**　Can you fill in for me?（能替我一下吗？）适合同事。Would you be able to cover the sound check? 更客气。这里 needs your call 指需要你做决定。"
+  },
+  {
+    "id": "workplace-english-w003-d6-01",
+    "content": "### 商务交流 · 确认录音使用许可\n\n**A**　Our agreement covers playback inside the museum. Would we need separate permission to post a clip on our website?\n\n协议允许在馆内播放。把片段放到官网上还需要另行许可吗？\n\n**B**　Yes. Please send us the clip length and the proposed dates so we can review the request.\n\n需要。请发来片段时长和计划使用的日期，以便我们审核申请。\n\n**换个说法与语气**　内部可以问 Are we cleared to post this?（我们获准发布了吗？）对权利方用 Could you confirm whether our license covers online use? 更正式，先核实授权范围。"
+  },
+  {
+    "id": "workplace-english-w003-d7-01",
+    "content": "### 复习 · 交接审听结果和授权边界\n\n**A**　Can I tell the web team the clips are ready to go live?\n\n我能告诉网站团队这些片段可以上线了吗？\n\n**B**　Not quite. The three clips we checked sound fine, but we're still waiting for written permission to post them. Please hold off on publishing.\n\n还不行。我们听过的三段音频听起来都没问题，但还在等网上发布的书面许可。请暂缓发布。\n\n**换个说法与语气**　Please hold off on publishing. 是礼貌且明确的暂停请求。正式交接可写 Please wait for written approval before posting the clips.（请等到书面批准后再发布片段。）把恢复操作的条件说清楚。"
   }
 ]
