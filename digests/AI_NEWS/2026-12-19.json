@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-19",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "abk23wtff8x00mztbp95ucjyr",
+      "title": "谷歌发布 Gemini Helium，面向高并发工作流和并行智能体",
+      "summary": "据谷歌测试，Gemini Helium 在默认思考档位下达到 Gemini Hydrogen 的最高智能评分，同时减少了超过 40% 的输出 token。谷歌将高负载工作流和多个子智能体并行执行任务列为主要应用场景。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "id": "e2ftdpvgpfmdh5cdxotbyqdfg",
+      "title": "谷歌研究团队质疑欧盟搜索数据共享方案的匿名化效果",
+      "summary": "Google Research 在论文《How Not to Anonymize Search Logs》中评估了欧盟委员会为落实《数字市场法》搜索数据共享要求而提出的匿名化措施。研究团队认为，现有方案不足以保护搜索用户的隐私。",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+    },
+    {
+      "id": "bn3fzoj4n12voxwsfkzn5mdjg",
+      "title": "卡兹克分享用 GPT-6.3 Astra 和 Blender 复原圆明园的建模流程",
+      "summary": "作者介绍了如何拆分建筑模块、自动检查性能，以及先用低精度画面预览再做精细渲染。据其记录，在这次项目中使用实例化技术后，Blender 采样时的内存占用从 33 GB 降至 2 GB。文章也说明了复原工作所依赖的圆明园研究成果。",
+      "url": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ"
+    },
+    {
+      "id": "jhlk8z7oqi6pyf1e8mwhn54sy",
+      "title": "OpenAI 发布 GPT-Live-1.2，ChatGPT 语音对话可同时听、说和看",
+      "summary": "GPT-Live-1.2 原生支持全双工视频对话，能在说话时继续接收用户语音和摄像头画面。OpenAI 已将它设为 ChatGPT Plus、Pro、Business 和 Enterprise 用户的默认语音模型。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "w2tm1yd5j8y17f085qas7n8aq",
+      "title": "谷歌披露多智能体系统 Cogentic 在数学证明研究中的进展",
+      "summary": "Google Research 介绍了 Cogentic 如何参与数学和理论计算机科学开放问题的研究。该系统结合 Gemini 4 Argon、Carbon 和 Neon 三款模型，团队报告的进展涉及数论和博弈论等领域。",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+    },
+    {
+      "id": "qevzbvp3o1jsc3ov820uxlxt0",
+      "title": "OpenAI 介绍 ChatGPT 如何为不同回答生成交互界面",
+      "summary": "OpenAI 在工程文章中介绍了 ChatGPT 回答系统的更新。名为 Intelligent UI 的系统可以根据每次回答的内容生成相应的交互界面，让用户直接在回答中进行操作。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "id": "yl0qhg7xs4nbcewrrdxk5wb7r",
+      "title": "Meta 开放 Muse Glimmer 1.5 权重，支持单张消费级 GPU 本地运行",
+      "summary": "Muse Glimmer 1.5 是一款拥有 300 亿参数的稠密多模态模型，权重以 Apache 2.0 许可发布。Meta 称，该模型在智能体任务和编程测试中的表现达到了此前需要数千亿参数模型才能取得的水平。",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+      "id": "z3ii94hqkgmqb189a044npmpf",
+      "title": "Neel Nanda 宣布从谷歌离职，呼吁放缓 AI 开发、加快安全研究",
+      "summary": "据 Jan Leike 转发的声明，Neel Nanda 此前在谷歌领导可解释性团队三年。他担心安全与可解释性研究难以跟上 AI 的发展速度，计划转向为安全研究争取更多时间的工作。",
+      "url": "https://x.com/janleike/status/2134043129854714321"
+    }
+  ]
+}
