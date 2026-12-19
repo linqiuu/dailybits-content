@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-19",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "chatgpt-local-ui-state-20261219",
+      "title": "在 ChatGPT 回答里拖动滑块，为什么图表能跟着变？",
+      "summary": "据 OpenAI 的工程文章，模型用 JSX 描述界面组件，用 JavaScript 编写交互逻辑。服务端把回答编译成程序，客户端运行程序并记录当前状态。以文中的日落模拟器为例，拖动滑块会改变选中的日期，客户端找出需要更新的部分，让方位读数和图中的日落位置随之变化。",
+      "insight": "建议让日期标签、方位读数和图形共用同一个日期变量。测试时从年初拖到年末再拖回，检查同一天的读数和位置能否复现。界面联动正确只说明显示一致，示例中的方位角是近似值。若用于摄影选址，还应按拍摄地点和日期查天文历表核对。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    }
+  ]
+}
