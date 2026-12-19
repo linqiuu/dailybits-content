@@ -838,5 +838,425 @@
     ],
     "correctAnswer": "D",
     "explanation": "逐次按实际费用与上限中较低者报销，24＋30＝54。62 未封顶，60 把上限当定额，30 只算一次。"
+  },
+  {
+    "id": "toeic-practice-w003-d1-01",
+    "content": "Part 5\n\nThe list of pumps requested by the procurement officers ___ two portable models.",
+    "options": [
+      "includes",
+      "include",
+      "including",
+      "to include"
+    ],
+    "correctAnswer": "A",
+    "explanation": "主语中心词是单数 list，pumps 和 officers 都在修饰成分中。用 includes，原形不一致，分词和不定式不能独立作谓语。"
+  },
+  {
+    "id": "toeic-practice-w003-d1-02",
+    "content": "Part 5\n\nThe engineer entered the maximum load in the section marked “Technical ___.”",
+    "options": [
+      "Specify",
+      "Specifications",
+      "Specifically",
+      "Specified"
+    ],
+    "correctAnswer": "B",
+    "explanation": "技术规格栏的名称需要名词 specifications。其余是动词原形、副词和过去分词，不能在此作栏目名称的中心词。"
+  },
+  {
+    "id": "toeic-practice-w003-d1-03",
+    "content": "Part 5\n\nEnter the number of cartons you need in the field labeled “Order ___.”",
+    "options": [
+      "Origin",
+      "Quantity",
+      "Frequency",
+      "Value"
+    ],
+    "correctAnswer": "B",
+    "explanation": "number of cartons 指箱数，所以填 quantity。其余分别表示来源、频率和金额，都不是箱数。"
+  },
+  {
+    "id": "toeic-practice-w003-d1-04",
+    "content": "Part 5\n\nA site visit will help us ___ the cost of removing the old tanks.",
+    "options": [
+      "estimated",
+      "estimation",
+      "estimating",
+      "estimate"
+    ],
+    "correctAnswer": "D",
+    "explanation": "help us 后可接动词原形 estimate，表示帮助估算。过去式、名词和动名词都不符合这里的结构。"
+  },
+  {
+    "id": "toeic-practice-w003-d1-05",
+    "content": "Part 5\n\nThe spending limit is $900. At $860 including tax, the purchase is ___ budget.",
+    "options": [
+      "over",
+      "beyond",
+      "above",
+      "within"
+    ],
+    "correctAnswer": "D",
+    "explanation": "860 美元低于 900 美元的上限，within budget 表示在预算内。其余三项都表示超出预算。"
+  },
+  {
+    "id": "toeic-practice-w003-d2-01",
+    "content": "Part 5\n\nWe asked the supplier ___ the serial number on each box.",
+    "options": [
+      "prints",
+      "to print",
+      "printed",
+      "printing"
+    ],
+    "correctAnswer": "B",
+    "explanation": "ask someone to do 表示请某人做某事。这里要用 to print，不能直接接第三人称单数、过去式或动名词。"
+  },
+  {
+    "id": "toeic-practice-w003-d2-02",
+    "content": "Part 5\n\nPlease send a written quotation ___ the supply of 200 seat covers.",
+    "options": [
+      "at",
+      "into",
+      "for",
+      "from"
+    ],
+    "correctAnswer": "C",
+    "explanation": "quotation for 引出报价涉及的货物或服务。from 引出报价方，at 和 into 都不能在此引出供货项目。"
+  },
+  {
+    "id": "toeic-practice-w003-d2-03",
+    "content": "Part 5\n\nOur sales desk responds ___ every inquiry within one business day.",
+    "options": [
+      "on",
+      "by",
+      "of",
+      "to"
+    ],
+    "correctAnswer": "D",
+    "explanation": "respond to an inquiry 表示答复询问。by 可引出方式或期限，on 和 of 不能在此连接 respond 和询问对象。"
+  },
+  {
+    "id": "toeic-practice-w003-d2-04",
+    "content": "Part 5\n\nEach of the fabric samples ___ a label showing its country of origin.",
+    "options": [
+      "has",
+      "have",
+      "having",
+      "to have"
+    ],
+    "correctAnswer": "A",
+    "explanation": "主语中心词 Each 表示每一个，用单数谓语 has。samples 在介词短语中，不能据此选 have。having 和 to have 不能独立作谓语。"
+  },
+  {
+    "id": "toeic-practice-w003-d2-05",
+    "content": "Part 5\n\nThe supplier assured us that the price would remain ___ through June.",
+    "options": [
+      "validity",
+      "validly",
+      "validate",
+      "valid"
+    ],
+    "correctAnswer": "D",
+    "explanation": "remain 在此为系动词，形容词 valid 描述价格有效。其余是名词、副词和动词，不能在此描述价格状态。"
+  },
+  {
+    "id": "toeic-practice-w003-d3-01",
+    "content": "Part 5\n\nThe bid ___ offers the shortest delivery time is also the most expensive.",
+    "options": [
+      "that",
+      "what",
+      "whose",
+      "whom"
+    ],
+    "correctAnswer": "A",
+    "explanation": "先行词 bid 指物，从句缺主语，用 that。what 不接已有先行词，whose 后需名词，whom 指人且作宾语。"
+  },
+  {
+    "id": "toeic-practice-w003-d3-02",
+    "content": "Part 5\n\nOf the three proposals, only the one submitted by North Mill ___ all the criteria we use to evaluate bids.",
+    "options": [
+      "meet",
+      "meets",
+      "meeting",
+      "to meet"
+    ],
+    "correctAnswer": "B",
+    "explanation": "主语核心是单数 one，submitted by North Mill 只是后置修饰。meet 与单数不一致，meeting 和 to meet 缺少限定谓语。"
+  },
+  {
+    "id": "toeic-practice-w003-d3-03",
+    "content": "Part 5\n\nA 5 percent discount applies to orders of 60 units ___ more.",
+    "options": [
+      "or",
+      "but",
+      "nor",
+      "yet"
+    ],
+    "correctAnswer": "A",
+    "explanation": "60 units or more 包含 60 件及以上。but 和 yet 表转折，nor 用于否定并列，都无法表达这个下限。"
+  },
+  {
+    "id": "toeic-practice-w003-d3-04",
+    "content": "Part 5\n\nThe new printer's output is comparable ___ that of our current model.",
+    "options": [
+      "from",
+      "as",
+      "by",
+      "to"
+    ],
+    "correctAnswer": "D",
+    "explanation": "comparable to 表示与某物相当，that 代指 output。from、as、by 均不构成这里所需的比较搭配。"
+  },
+  {
+    "id": "toeic-practice-w003-d3-05",
+    "content": "Part 5\n\nThe bids exclude installation. ___, we must set aside extra funds to have the machines installed.",
+    "options": [
+      "Nevertheless",
+      "Otherwise",
+      "Instead",
+      "Therefore"
+    ],
+    "correctAnswer": "D",
+    "explanation": "报价不含安装费，因此要另留安装预算。Therefore 表结果，其余分别引出让步、相反条件和替代方案，均不符合因果关系。"
+  },
+  {
+    "id": "toeic-practice-w003-d4-01",
+    "content": "Part 6\n\nContract notice — We have agreed on the final wording. The contract must ___ by both directors before production begins. Please return both copies to Legal.",
+    "options": [
+      "be signed",
+      "sign",
+      "be signing",
+      "signed"
+    ],
+    "correctAnswer": "A",
+    "explanation": "合同接受签署动作，by 引出签署人，情态动词后用 be signed。两个主动形式颠倒动作关系，单独 signed 缺少 be。"
+  },
+  {
+    "id": "toeic-practice-w003-d4-02",
+    "content": "Part 6\n\nMemo to buyers — The old agreement did not specify who would remove the crates. We added a clause ___ requires the seller to collect them. Please highlight it for new staff.",
+    "options": [
+      "that",
+      "where",
+      "whom",
+      "whose"
+    ],
+    "correctAnswer": "A",
+    "explanation": "从句 requires 前缺主语，指代 clause 的 that 正合适。where 作状语，whom 是宾格，whose 后缺被修饰的名词。"
+  },
+  {
+    "id": "toeic-practice-w003-d4-03",
+    "content": "Part 6\n\nNegotiation update — The vendor requested payment in advance. We negotiated a compromise. ___ The remaining 70 percent is due on delivery.",
+    "options": [
+      "We will pay the entire amount today.",
+      "No payment will be made until delivery.",
+      "The vendor has withdrawn its offer entirely.",
+      "We will pay 30 percent when we order."
+    ],
+    "correctAnswer": "D",
+    "explanation": "remaining 70 percent 说明另有三成先付。全额预付或交货前不付款都不符合比例，撤回报价也无法解释已商定的付款安排。"
+  },
+  {
+    "id": "toeic-practice-w003-d4-04",
+    "content": "Part 6\n\nService bulletin — Your warranty covers parts but not labor. The replacement motor is free. ___, you will see a charge for the technician's time on your bill.",
+    "options": [
+      "Similarly",
+      "For example",
+      "However",
+      "In other words"
+    ],
+    "correctAnswer": "C",
+    "explanation": "电机免费与人工收费形成对比，用 However。人工收费既非电机免费的同类情况，也不是它的例子或改述。"
+  },
+  {
+    "id": "toeic-practice-w003-d4-05",
+    "content": "Part 5\n\nUnder our policy, an agreement becomes legally binding only after both parties ___ it.",
+    "options": [
+      "signs",
+      "signing",
+      "sign",
+      "to sign"
+    ],
+    "correctAnswer": "C",
+    "explanation": "after 后有复数主语 both parties，需要谓语 sign。signs 是单数形式，另两项不能独立作从句谓语。"
+  },
+  {
+    "id": "toeic-practice-w003-d5-01",
+    "content": "Part 7\n\nPurchase order 84 — Ship 24 desks to Elm Street.\nAmendment to order 84 — Send six of the desks to Pine Street instead. All other instructions stand.\n\nHow many desks should go to Elm Street?",
+    "options": [
+      "6",
+      "18",
+      "24",
+      "30"
+    ],
+    "correctAnswer": "B",
+    "explanation": "修订通知用 instead 将原订单中的 6 张改送别处，原址还收 24−6＝18 张。6 是改送量，24 是原总量，30 误作追加。"
+  },
+  {
+    "id": "toeic-practice-w003-d5-02",
+    "content": "Part 7\n\nDispatch policy — Orders paid for before noon leave the warehouse the same business day. Later payments move dispatch to the next business day. We operate Monday through Friday, with no holidays this month.\nPayment record — Friday, 12:20 p.m.\n\nWhen will the order leave the warehouse?",
+    "options": [
+      "Friday",
+      "Monday",
+      "Saturday",
+      "Sunday"
+    ],
+    "correctAnswer": "B",
+    "explanation": "中午十二点二十分已过截止时间，须等下一个工作日。周末不营业，所以是周一，不是付款当天或周末。"
+  },
+  {
+    "id": "toeic-practice-w003-d5-03",
+    "content": "Part 7\n\nShipment update — We sent the lamp bases yesterday. The shades are still being packed. To spare you a second delivery fee, we will cover the cost of sending the shades.\n\nWhat will the seller pay for?",
+    "options": [
+      "Shipping the shades",
+      "Shipping the bases",
+      "Assembling the lamps",
+      "Replacing damaged shades"
+    ],
+    "correctAnswer": "A",
+    "explanation": "cover the cost of sending the shades 明确指灯罩运费。底座已经寄出，文中没有承诺支付底座运费、组装费或损坏赔偿。"
+  },
+  {
+    "id": "toeic-practice-w003-d5-04",
+    "content": "Part 7\n\nReceiving instructions — Drivers must call the dock supervisor on arrival. If a truck is more than 30 minutes late, the carrier must notify the purchasing office before the truck arrives.\n\nA truck is running 45 minutes late. Whom must the carrier notify in advance?",
+    "options": [
+      "The dock supervisor",
+      "The driver",
+      "The purchasing office",
+      "The supplier"
+    ],
+    "correctAnswer": "C",
+    "explanation": "迟到 45 分钟超过 30 分钟门槛，承运商要提前通知采购办公室。码头主管由司机到达时联系，另两者不是指定接收方。"
+  },
+  {
+    "id": "toeic-practice-w003-d5-05",
+    "content": "Part 7\n\nTracking record — Origin: Dayton. Transfer point: Lima. Final destination: Toledo.\nLatest scan — Departed Lima at 6 a.m. No delivery scan yet.\n\nWhat does the record establish?",
+    "options": [
+      "The shipment was delivered at six.",
+      "The shipment originated in Toledo.",
+      "The shipment has left the transfer point.",
+      "The shipment is awaiting pickup in Dayton."
+    ],
+    "correctAnswer": "C",
+    "explanation": "Departed Lima 表明已离开中转点。六点是离站时间，Toledo 是目的地，货物也已离开起点 Dayton。"
+  },
+  {
+    "id": "toeic-practice-w003-d6-01",
+    "content": "Part 5\n\nThe manager asked the receiving clerk to inspect the cartons before ___ the delivery note.",
+    "options": [
+      "signs",
+      "signing",
+      "signed",
+      "to sign"
+    ],
+    "correctAnswer": "B",
+    "explanation": "before 在此是介词，后接动名词 signing，执行检查和签字的都是收货员。signs 缺主语，signed 无法主动支配宾语，before 后也不接 to sign。"
+  },
+  {
+    "id": "toeic-practice-w003-d6-02",
+    "content": "Part 5\n\nPlease separate the ___ units from those that passed the safety test.",
+    "options": [
+      "defectively",
+      "defective",
+      "defectiveness",
+      "defects"
+    ],
+    "correctAnswer": "B",
+    "explanation": "空格修饰 units，需要形容词 defective 表示有缺陷的。副词不能直接修饰名词，另两个名词也不能表达这些设备未达标的属性。"
+  },
+  {
+    "id": "toeic-practice-w003-d6-03",
+    "content": "Part 6\n\nClaims guide — We insure all furniture during transport. Desks ___ in transit must be reported within 48 hours. Please attach photographs to your report.",
+    "options": [
+      "damage",
+      "damaging",
+      "damaged",
+      "were damaged"
+    ],
+    "correctAnswer": "C",
+    "explanation": "damaged in transit 是过去分词短语，等于 that were damaged in transit。damage 和 damaging 表主动，直接填 were damaged 会和 must be reported 形成两个没有连接的谓语。"
+  },
+  {
+    "id": "toeic-practice-w003-d6-04",
+    "content": "Part 7\n\nPacking list — 16 cartons, 12 mugs per carton.\nInspection log — Fifteen cartons were full. The last held nine mugs, two of which were chipped.\n\nCounting chipped mugs as received, what was the shortage in units?",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "9"
+    ],
+    "correctAnswer": "A",
+    "explanation": "最后一箱应有 12 只，实收 9 只，缺 3 只。破损的 2 只也计入实收，不能合并为缺 5 只。9 是末箱实收量。"
+  },
+  {
+    "id": "toeic-practice-w003-d6-05",
+    "content": "Part 7\n\nDock notice — Reject any delivery with a broken security seal. If only the outer label is torn, accept the goods and request a new label.\nDriver's note — The label is torn, but the seal is intact.\n\nWhat should the clerk do?",
+    "options": [
+      "Reject the entire delivery.",
+      "Replace the security seal before accepting the goods.",
+      "Return the goods for repacking.",
+      "Accept the goods and ask for another label."
+    ],
+    "correctAnswer": "D",
+    "explanation": "intact 表示封条完好，仅标签破损，符合接收并索取新标签的规定。拒收条件未满足，也无需换封条或退回重装。"
+  },
+  {
+    "id": "toeic-practice-w003-d7-01",
+    "content": "Part 5\n\nThe invoices that arrived with the replacement parts ___ now ready for review.",
+    "options": [
+      "is",
+      "being",
+      "are",
+      "to be"
+    ],
+    "correctAnswer": "C",
+    "explanation": "主语是复数 invoices，that arrived ... 是定语从句。主句用 are，is 数不符，being 和 to be 不能独立作谓语。"
+  },
+  {
+    "id": "toeic-practice-w003-d7-02",
+    "content": "Part 5\n\nPlease verify ___ the amount on the invoice matches the amount on the purchase order before paying.",
+    "options": [
+      "despite",
+      "whether",
+      "during",
+      "unless"
+    ],
+    "correctAnswer": "B",
+    "explanation": "verify whether 引出有待核实的问题，即两笔金额是否相符。despite 和 during 不能直接带这个完整从句，unless 引出例外条件，无法提供要核实的内容。"
+  },
+  {
+    "id": "toeic-practice-w003-d7-03",
+    "content": "Part 6\n\nAccounts memo — The invoice lists 32 boxes, but our signed delivery note lists 30. ___ Please put the invoice on hold until the vendor replies.",
+    "options": [
+      "Both documents show the same quantity.",
+      "The vendor has already resolved the matter in full.",
+      "We have paid the invoice in full and closed the file.",
+      "We have asked the vendor to explain the discrepancy."
+    ],
+    "correctAnswer": "D",
+    "explanation": "32 与 30 不符，且下文要等供应商回复，因此已要求对方解释差异。数量一致、已解决或已付款结案都与上下文冲突。"
+  },
+  {
+    "id": "toeic-practice-w003-d7-04",
+    "content": "Part 7\n\nInvoice — 25 stools at $40 each. Delivery fee: $60.\nCredit note — Deduct the full price of three returned stools. The delivery fee is unchanged. No tax applies.\n\nHow much is due after the deduction?",
+    "options": [
+      "$880",
+      "$1,060",
+      "$940",
+      "$120"
+    ],
+    "correctAnswer": "C",
+    "explanation": "保留 22 张凳子，22×40＋60＝940 美元。880 漏了运费，1060 未扣退货，120 仅为抵扣额。"
+  },
+  {
+    "id": "toeic-practice-w003-d7-05",
+    "content": "Part 7\n\nTerms — Settle the balance within ten calendar days after the corrected invoice arrives. Count the following day as day one.\nLog — Original invoice received April 2. Correction requested April 4. Corrected invoice received April 9.\n\nWhat is the last day for payment?",
+    "options": [
+      "April 19",
+      "April 12",
+      "April 14",
+      "April 18"
+    ],
+    "correctAnswer": "A",
+    "explanation": "更正发票 4 月 9 日收到，10 日是第一天，19 日是第十天。12 日和 14 日用了错误的起算事件，18 日把收件日算成第一天。"
   }
 ]
