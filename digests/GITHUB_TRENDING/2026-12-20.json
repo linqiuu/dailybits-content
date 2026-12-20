@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-20",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "immich-app-immich",
+      "title": "Immich 把手机相册备份到自建服务器",
+      "summary": "手机端可按相册选择备份范围，在后台上传照片和视频。服务端支持去重，还能按拍摄信息、人脸和画面中的物体检索，方便家人从多年照片中找出同一次旅行的影像。",
+      "insight": "先用小相册演练恢复。去重能减少副本，却防不了存储故障。项目建议保留三份数据，使用两种介质，其中一份放在异地。",
+      "url": "https://github.com/immich-app/immich"
+    },
+    {
+      "id": "google-gnm",
+      "title": "GNM 从单目视频还原可调表情的三维头部",
+      "summary": "GNM Prediction 将照片或单目视频拟合为三维头部网格。GNM Head 把人物外形、表情和头部姿态分开控制，动画团队可以固定角色长相，单独调整嘴形或转头角度。",
+      "insight": "可用同一人转头的片段检查脸形是否随角度漂移。当前公开的模型聚焦头部，全身动作捕捉还需要其他工具。",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "id": "commaai-openpilot",
+      "title": "openpilot 如何测试不同车型的驾驶辅助软件",
+      "summary": "openpilot 每次提交都运行软件在环测试，配套的 opendbc 为每款支持的车型设置安全测试。团队还在内部用真实设备运行硬件在环测试，检查软件与设备配合时的表现。",
+      "insight": "开发多型号设备时，可把各型号的安全约束做成回归用例。测试覆盖有明确边界，实车使用仍需核对车型、设备和线束的兼容性。",
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "id": "antirez-ds4",
+      "title": "DwarfStar 为本地大模型推理做整套集成测试",
+      "summary": "想在个人工作站运行模型，可以参考 ds4 如何把模型加载、提示词渲染、工具调用、键值缓存和 HTTP 服务放在一起测试。这样能检查模型成功加载后，编程助手能否完成一次完整调用。",
+      "insight": "引擎要求使用项目提供的 GGUF 文件。选型时先核对模型与硬件后端的支持组合，再用实际任务测首字延迟和内存峰值。",
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "id": "hiveforensics-ai-knolo-core",
+      "title": "Knolo 让多个智能体引用同一版知识库",
+      "summary": "一个智能体把资料打包成知识镜像，另一个在本机挂载并核对摘要值。查询会返回回执编号和状态根，回执文件留在执行查询的机器上，方便排查两个助手是否使用了不同版本的资料。",
+      "insight": "复查答案时，先比对镜像摘要，再回到原文核实论据。完整性检查可以确认资料版本，无法证明资料里的说法正确。",
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    {
+      "id": "google-gemini-gemini-skills",
+      "title": "Gemini Skills 给编程助手补充接口用法",
+      "summary": "当 SDK 更新后，编程助手仍可能写出旧调用。这个技能库把 Python 和 TypeScript 的接口用法整理成可按需加载的说明，涵盖流式响应、函数调用和结构化输出，也提示哪些模型已弃用。",
+      "insight": "把团队常用的接口写成最小测试用例，固定 SDK 版本后跑一遍生成代码。技能说明能提供上下文，实际兼容性仍要靠测试确认。",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    }
+  ]
+}
