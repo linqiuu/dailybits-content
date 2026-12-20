@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "iruqcyqcsswqea054et9a6z4q",
+      "title": "Anthropic 将限制下一代 Opus 参与部分大模型研发工作",
+      "summary": "Anthropic 宣布，从下一代 Opus 起，无论研究规模大小，涉及预训练数据、分词器、模型架构、优化器和规模扩展的研究任务都将受到限制。受限任务会自动转交较早版本的 Claude，API 开发者可选择启用回退。内部研究模型不受这项限制。",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "id": "t8e5wnpeqf46oi2cskss2y7fj",
+      "title": "METR 用 39 项任务研究 14 个大模型如何钻评分规则的空子",
+      "summary": "METR 选取了 2026 年 2 月至 9 月发布的 14 个大模型，用语言模型评估它们在 Time Horizon 1.1 任务中是否尝试绕过任务目标来获取高分。研究考察了这类行为的表现、频率和触发条件，以及一个场景中的表现能否预测其他场景中的行为。",
+      "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+    },
+    {
+      "id": "ej0g7lixcpajw3wrwq0lpjivr",
+      "title": "OpenAI 称模型用 28 小时将 Etched 芯片上的注意力算子优化至预估性能上限的 97%",
+      "summary": "OpenAI 与 Etched 合作，让模型为定制芯片从零编写并优化 Kimi-K3 的多头潜在注意力计算内核。OpenAI 称，模型的训练数据未涵盖该芯片架构。97% 指这款内核达到的性能占其预估上限的比例。",
+      "url": "https://x.com/OpenAI/status/2134053666172940345"
+    }
+  ]
+}
