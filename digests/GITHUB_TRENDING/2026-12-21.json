@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-21",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "fastrepl-anarlog",
+      "title": "Anarlog 在本机整理会议，哪些内容仍会联网？",
+      "summary": "Anarlog 直接采集设备音频，无需机器人入会。社区版可在本机转写，把笔记存入 SQLite，再接入 Ollama 等本地模型服务生成摘要，适合希望自行管理会议记录的团队。",
+      "insight": "本地保存笔记不代表所有功能都离线。登录后在聊天中使用网页搜索，搜索词仍会发往外部服务。处理敏感会议前，建议关闭联网搜索并检查转写和摘要所用的服务。",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "id": "ag-ui-protocol-ag-ui",
+      "title": "AG-UI 用统一事件流展示智能体的工作进度",
+      "summary": "同一个智能体接入网页和终端时，两端都要处理逐步生成的文字、工具调用和人工确认。AG-UI 把这些变化表示为带类型的事件，客户端据此更新界面。1.0 版从同一份 JSON Schema 生成多种语言的 SDK。",
+      "insight": "协议统一了消息格式，具体交互仍需应用实现。可用同一段事件记录回放测试，检查两端能否在等待确认时暂停，并在收到结果后恢复。",
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "id": "1jehuang-jcode",
+      "title": "jcode 如何测出多开一个编程会话要用多少内存？",
+      "summary": "jcode 让并行编程会话共用一个后台进程。项目在 Linux 上把共享进程也计入总量，测量 10 个会话与单个会话的内存差，再除以 9，估算每个新增会话的平均开销。",
+      "insight": "测试采用按比例分摊共享内存的 PSS 指标。五轮对话使用预设模型回复和真实工具，适合比较程序版本。规划并发容量时，还需用实际代码库和长对话复测。",
+      "url": "https://github.com/1jehuang/jcode"
+    },
+    {
+      "id": "debpalash-voicestudio",
+      "title": "VoiceStudio 为多语言视频配音保留原有时间节奏",
+      "summary": "制作培训视频的多语言版本时，VoiceStudio 可在本机翻译并生成与原片时间对齐的配音。用户可在模型管理器中更换引擎，配合本地接口和受监控的文件夹批量处理素材。",
+      "insight": "软件与模型权重各有许可。项目说明默认 OmniVoice 权重限非商业使用。接商业项目时，先核对所选模型的授权，再抽查语速快的片段是否同步。",
+      "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+      "id": "google-research-harness2",
+      "title": "Harness² 固定模型权重，比较不同工具和提示配置",
+      "summary": "面对陌生任务，Harness² 先提出几种修改方案，让智能体在同一任务上试跑，再比较执行过程，组合出新的配置。它还把采纳的方案和有证据支持的经验保留下来，供后续任务参考。",
+      "insight": "试跑阶段无需标准答案，行为差异本身却不能证明结果更好。建议用未参与调整的任务对照原配置，同时记录完成率、调用成本和额外耗时。",
+      "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "id": "leonxlnx-cinetic",
+      "title": "Cinetic 帮产品演示片找出值得保留的停顿",
+      "summary": "Cinetic 为编程助手提供动效制作和剪辑检查工具。粗剪完成后，可以把节奏最平缓与最密集的片段并排播放，再单独试听音效，判断画面切换是否给观众留足了阅读时间。",
+      "insight": "节奏分析能定位变化较少的片段，却无法判断观众是否已经读懂。可让同事静音看一遍功能演示，复述操作步骤后再决定是否缩短停顿。",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    }
+  ]
+}
