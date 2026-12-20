@@ -429,7 +429,7 @@
       "Could you start the next recording earlier?"
     ],
     "correctAnswer": "C",
-    "explanation": "One possibility 表明这只是可能的解释。confirmed 是确认，rule out 是排除，最后一句提出下次的操作请求，没有说明此次故障的假设。"
+    "explanation": "One possibility 表明录音启动过晚只是一种假设。confirmed 表示已确认，rule out 表示排除。Could you start the next recording earlier? 请求下次提早开始录音，没有提出此次故障的可能原因。"
   },
   {
     "id": "workplace-english-practice-w003-d5-01",
