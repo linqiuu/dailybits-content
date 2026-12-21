@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-22",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "deepseek-ai-3fs",
+      "title": "DeepSeek 3FS 为推理缓存增加专用读写通道",
+      "summary": "3FS 用 SSD 和 RDMA 网络为训练与推理集群提供共享存储。在 vnext 分支中，专用客户端通过数据块接口直接访问存储服务，改变了此前把注意力计算产生的键值缓存存成普通文件的做法。",
+      "insight": "这项改动有分支限制。评估时可固定模型和请求集，分别测量两种读写路径的缓存加载耗时和首字延迟，避免只看存储吞吐量。",
+      "url": "https://github.com/deepseek-ai/3FS"
+    },
+    {
+      "id": "huskerminion-techo5",
+      "title": "TECHO5 让旧智能屏接入家里的 Home Assistant",
+      "summary": "TECHO5 用 Alpine Linux 把部分 Echo 设备改造成家庭语音终端，语音请求交给用户自己的 Home Assistant 处理。设备可以同时监听两个唤醒词，分别交给不同的助手，方便家人共用一块屏幕。",
+      "insight": "项目仍由爱好者维护，支持情况取决于具体机型。已有安卓平板的用户可先用 TECHO5 Panel 应用体验，验证常用语音指令和设备控制是否可用。",
+      "url": "https://github.com/HuskerMinion/techo5"
+    },
+    {
+      "id": "google-gnm",
+      "title": "Google 发布 GNM Body 预览版，统一建模身体、头部和双手",
+      "summary": "GNM Body 把身体、头部和双手放进同一个三维模型，允许分别调整骨骼、软组织形态、面部表情和关节姿势。做角色动画时，可以固定体型，观察同一角色抬手和转头时的形态变化。",
+      "insight": "全身模型尚处于预览阶段。仓库提供的单目预测工具目前针对头部，若要从视频恢复全身姿态，还需另行验证相关工具。",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "id": "zhulinsen-daily-stock-analysis",
+      "title": "用自选股清单生成跨市场日报",
+      "summary": "daily_stock_analysis 可从表格或剪贴板导入自选股，汇集行情和新闻，生成可回看的报告并定时推送。它将行情源和新闻搜索服务分开配置，便于分别排查报价缺失和新闻检索失败。",
+      "insight": "各市场的数据覆盖范围不同。比较多地上市公司时，先核对交易日期、币种和原始公告，避免把行情缺失当成价格没有变化。",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+    },
+    {
+      "id": "scenario-labs-skills",
+      "title": "Scenario Skills 把生成素材的成本和质量放在一起比较",
+      "summary": "设计团队挑选图像模型时，可以给候选模型同一份需求，统一输入，先估算各方案的成本，再把生成结果拼成对照图，结合实际费用和等待时间选型。",
+      "insight": "技能库采用 MIT 许可，调用 Scenario 服务仍需认证。建议先写下构图和细节要求，再按合格图片数量计算每张可用素材的成本。",
+      "url": "https://github.com/scenario-labs/skills"
+    },
+    {
+      "id": "mengto-skills",
+      "title": "把网页上的水墨画拆成能单独动的图层",
+      "summary": "MengTo 把交互网页中的动效做法整理成编程助手可用的技能。以 Folvra 为例，作者把插画拆成带透明背景的 PNG 图层，让不同部分独立运动，鼠标悬停时逐步显出墨迹。",
+      "insight": "触屏用户未必能触发悬停。若图层包含重要信息，建议提供点击入口，并在手机上检查大图加载时间和滚动流畅度。",
+      "url": "https://github.com/MengTo/Skills"
+    }
+  ]
+}
