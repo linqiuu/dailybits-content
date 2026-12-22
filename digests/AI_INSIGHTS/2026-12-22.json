@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-22",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "claude-3d-builds-stress-test",
+      "title": "Claude 设计的壁挂外壳，打印前能看出哪里容易弯吗？",
+      "summary": "Claude 3D Builds 测试版能根据草图、关键尺寸和制作方式生成可修改的三维模型。用户可以对模型施加模拟载荷，初步估计哪些部位容易弯曲或断裂。以 Anthropic 展示的壁挂式 LED 显示屏外壳为例，可以先拆开模型查看各部件如何嵌合，再用应力测试找出可能变形的位置。",
+      "insight": "建议保留原版，只改变挂耳厚度，在相同固定方式和载荷下比较两版的变形位置。再用计划采用的材料和打印方向制作样件，实测同一位置的挠度。仿真适合筛选方案，涉及承重或安全时仍须做实物测试。",
+      "url": "https://claude.com/blog/claude-3d-builds"
+    }
+  ]
+}
