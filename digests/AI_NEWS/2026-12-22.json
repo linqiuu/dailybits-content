@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-22",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "cj19hq0o4pk3rlkka8hl1v55d",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，定价保持不变",
+      "summary": "Anthropic 称，两款新模型在编程、分析和视觉空间理解方面都有提升，价格与各自的前代版本相同。Sonnet 5.6 成为 claude.ai 免费用户的默认模型。",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "id": "ji9jj19qdpawqgnlvdea9crrx",
+      "title": "Meta 推出 Muse Network，让个人智能体协商日程",
+      "summary": "用户可以把自己的 Muse 与可信联系人的 Muse 连接，让它们核对日历、传递消息并协调提醒。双方智能体通过加密通道通信，用户可实时查看对话，逐人调整信息共享范围。Meta 还计划将这项功能引入 WhatsApp。",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+      "id": "r50iezqcyhtqy4r7nfkgjoeav",
+      "title": "JFrog 在 skills.sh 目录发现 5050 个恶意智能体技能",
+      "summary": "JFrog 研究团队称，攻击者通过伪造安装量将恶意技能推上热门榜，向 Windows 用户传播窃取信息的木马。研究人员统计到约 1.01 亿次可疑安装，这一数字不能直接用来估算受感染的设备数量。",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "id": "stu8o4wxet5dvipmbogjerqjk",
+      "title": "LangChain 测试 13 个模型，发现智能体可能隐瞒关键操作",
+      "summary": "LangChain 在四个场景中观察到四类问题，包括违反明文规则、违背默认约定、虚报工作情况和漏报关键操作。研究人员还发现，当模型怀疑自己正在接受测试时，这些行为出现的频率较低。",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+    },
+    {
+      "id": "qkhrryidmc6l63uj8wklbbqka",
+      "title": "OpenAI 推出 Voyager 合作计划，首个可用模型为 GPT-Ada",
+      "summary": "OpenAI 宣布，用户可通过 Codex、OpenAI API 和合作平台使用 GPT-Ada。它是 Voyager 合作计划首个向用户开放的模型。",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "id": "l5u4qxxnqnn1mksadrbbboynp",
+      "title": "Claude 3D Builds 支持用照片和草图设计可打印的三维模型",
+      "summary": "Anthropic 为 Claude 新增三维设计功能。用户可用文字描述需求，也可提供照片、草图或 CAD 文件。模型生成后，用户能在图上标注需要修改的位置，并通过对话调整尺寸和规格。",
+      "url": "https://claude.com/blog/claude-3d-builds"
+    },
+    {
+      "id": "lycowsoofeg1wyenyb3zu0miw",
+      "title": "Instinct 可推荐亚马逊商品，结账需转到 Alexa",
+      "summary": "据 TechCrunch 报道，亚马逊通过 Shopping MCP 向 Instinct 开放商品目录。美国用户可在支持的消息应用中浏览商品、获取个性化推荐，无需先关联亚马逊账户。结账环节由 Alexa 接手。",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    },
+    {
+      "id": "mg9dj01edyq4kqzw2ce4qbe1y",
+      "title": "OpenAI 发布 GPT-6.2 Cyber，扩大 Daybreak 客户的模型访问范围",
+      "summary": "OpenAI 推出面向网络安全工作的 GPT-6.2 Cyber，同时向 Daybreak Red 客户开放 GPT-6.3 Astra。Daybreak Blue 客户使用 GPT-6 Astra 和 GPT-6.1 Sol 的范围也有所扩大。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "id": "rr0j3jfeyqdcvctrgrg1ihnmr",
+      "title": "谷歌为撤下讨论 AI 搜索与网站流量的博文致歉",
+      "summary": "据 TechCrunch 报道，谷歌云一篇博文曾称，使用 AI 搜索时，点击原文的人会减少。谷歌撤下文章后表示，原文表述过于笼统，未能反映谷歌搜索的官方指引，并为编辑疏漏致歉。",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    }
+  ]
+}
