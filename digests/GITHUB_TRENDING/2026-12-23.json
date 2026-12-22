@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-23",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "alibaba-open-code-review",
+      "title": "阿里开源代码评审工具，把多语言资源文件放在一起检查",
+      "summary": "Open Code Review 先用确定的规则筛选变更文件，再把相关文件分组，交给各自独立的子智能体并行评审。例如，中英文消息文件放在同一组，评审时就能对照检查两种语言是否都新增了同一个提示。",
+      "insight": "分组也可能拆散有关联的改动。试用时可准备两组已知问题，一组漏翻译，一组跨模块修改接口，分别检查工具能否发现。",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "id": "nvidia-noca",
+      "title": "NOCA 让研究人员从一个终端比较多台桌面上的智能体表现",
+      "summary": "研究团队可以让不同的规划模型和执行模型在独立测试机上完成同一任务，再检查操作记录、工具审批和最终结果。例如，比较几种组合能否把浏览器里的表格准确填入桌面应用。",
+      "insight": "OpenShell 沙箱限制智能体的文件和网络访问，目标机上的操作仍使用目标机的用户会话。建议另设低权限测试账户，使用模拟数据，并在每轮实验前恢复相同的桌面环境。",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "id": "hkuds-vibe-trading",
+      "title": "Vibe-Trading 用模拟成交检查策略能否按预期执行",
+      "summary": "项目提供回测、策略比较和模拟交易工具。示例用收盘信号决定次日开盘的订单，再按近期平均成交量限制订单规模，比较目标持仓与模拟成交结果，并计入手续费和滑点。",
+      "insight": "先用未参与调参的数据评估策略，再改变成交量上限和滑点假设，观察结果是否稳定。模拟成交无法保证真实市场中的成交价格或收益。",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "id": "vitejs-vite",
+      "title": "Vite 开发时支持模块热更新，发布时如何打包？",
+      "summary": "Vite 的开发服务器利用浏览器原生 ES 模块提供热更新，方便开发者修改组件后立即查看效果。生产构建则使用 Rolldown 打包代码，生成可部署的静态资源。",
+      "insight": "开发环境能正常刷新，仍可能在部署后遇到资源路径问题。建议在与线上相同的子目录下预览构建产物，逐一打开懒加载页面，检查脚本和样式是否加载成功。",
+      "url": "https://github.com/vitejs/vite"
+    },
+    {
+      "id": "twbs-bootstrap",
+      "title": "Bootstrap 6 开发分支用一套 CSS 适配两种书写方向",
+      "summary": "为同时支持中文和阿拉伯文的页面做布局时，Bootstrap 6 开发分支利用 CSS 逻辑属性，让间距等样式随文档方向变化。将页面方向设为从右到左，就能复用同一套样式表。",
+      "insight": "默认分支正在开发第 6 版，维护第 5 版的团队应查阅 v5-dev 分支。切换方向后还需检查自定义样式中写死的左右边距和箭头图标。",
+      "url": "https://github.com/twbs/bootstrap"
+    },
+    {
+      "id": "google-skills",
+      "title": "Google 把 BigQuery 迁移拆成可单独选用的智能体技能",
+      "summary": "Google 的技能库覆盖多种云服务。迁移数据仓库时，团队可以按需选择元数据提取、SQL 翻译和迁移验证等技能，还能把安装范围限定在当前项目，让不同项目使用各自需要的工具说明。",
+      "insight": "翻译后的 SQL 能执行，仍可能因日期边界或空值处理产生不同结果。建议在新旧系统上运行同一批样例，核对行数、分组金额和异常记录。",
+      "url": "https://github.com/google/skills"
+    }
+  ]
+}
