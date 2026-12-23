@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-23",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "glimmer-local-global-attention",
+      "title": "滑动窗口只有 2048 个 token，Muse Glimmer 1.5 怎么读百万 token 的长文？",
+      "summary": "据 vLLM 团队介绍，Muse Glimmer 1.5 的 52 层分成 13 组，每组三层滑动窗口注意力、一层全局注意力。生成下一个词时，滑窗层只直接查看最近 2048 个 token，减少计算量，全局层则能回看更早的内容。例如，合同开头定义了“工作日”，几万字后的付款条款又用到它，全局层仍可直接关联这两处。",
+      "insight": "可把同一条“工作日”定义分别放在长文开头、中间和末尾，固定总长度和付款问题，比较各组的日期计算正确率与原文引用准确率。上下文容量说明能放入多少内容，不能保证模型每次都能找到并正确使用远处的定义。",
+      "url": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5"
+    }
+  ]
+}
