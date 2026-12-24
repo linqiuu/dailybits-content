@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-24",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "mlflow-mlflow",
+      "title": "mlflow/mlflow  ⭐ 【29,467 / +14】",
+      "summary": "MLflow 把智能体的调用追踪、提示词管理和效果评估放在一起。客服助手更换提示词后出现答非所问时，开发者可以对照两版的调用记录，定位偏差最先出现在哪一步。",
+      "url": "https://github.com/mlflow/mlflow"
+    },
+    {
+      "id": "pydantic-pydantic",
+      "title": "pydantic/pydantic  ⭐ 【30,144 / +34】",
+      "summary": "Pydantic 用 Python 类型注解声明输入字段和嵌套结构，在运行时校验外部数据。接收订单接口的请求时，可以把明细解析成模型对象，并定位哪一行的数量不符合约束。",
+      "url": "https://github.com/pydantic/pydantic"
+    },
+    {
+      "id": "apache-kafka",
+      "title": "apache/kafka  ⭐ 【34,448 / +17】",
+      "summary": "Kafka 把业务事件按主题分区写入日志，各消费组独立记录读取进度。订单系统只需发布一次付款事件，库存和财务服务就能各自处理，报表任务还可以回放历史事件重新统计。",
+      "url": "https://github.com/apache/kafka"
+    },
+    {
+      "id": "solidjs-solid",
+      "title": "solidjs/solid  ⭐ 【37,186 / +1】",
+      "summary": "Solid 把界面模板编译成真实 DOM 节点，用细粒度响应机制跟踪哪些计算依赖哪份状态。行情表里单个报价变化时，只有依赖该价格的单元格和汇总计算需要更新。",
+      "url": "https://github.com/solidjs/solid"
+    },
+    {
+      "id": "sveltejs-svelte",
+      "title": "sveltejs/svelte  ⭐ 【90,232 / +24】",
+      "summary": "Svelte 在构建时把声明式组件编译成更新页面节点的 JavaScript。制作报价计算器时，开发者在组件中写出数量、单价与总额的关系，编译器生成同步更新页面的代码。",
+      "url": "https://github.com/sveltejs/svelte"
+    },
+    {
+      "id": "golang-go",
+      "title": "golang/go  ⭐ 【138,397 / +45】",
+      "summary": "Go 用轻量级协程并发执行任务，通过通道传递结果。编写批量文件处理服务时，可以启动固定数量的工作协程从队列取文件，限制同时打开的文件数，再集中汇总处理结果。",
+      "url": "https://github.com/golang/go"
+    },
+    {
+      "id": "dmlc-xgboost",
+      "title": "dmlc/xgboost  ⭐ 【29,163 / +5】",
+      "summary": "XGBoost 通过逐轮增加决策树修正已有模型的预测偏差，支持并行建树和分布式训练。处理大规模表格数据时，可接入现有 Spark 集群，利用历史订单特征预测履约延迟。",
+      "url": "https://github.com/dmlc/xgboost"
+    },
+    {
+      "id": "vllm-project-vllm",
+      "title": "vllm-project/vllm  ⭐ 【99,418 / +55】",
+      "summary": "vLLM 用分页方式管理大模型推理中的键值缓存，并通过连续批处理让新请求加入正在运行的批次。长报告生成和短问答共用一组显卡时，短请求无需等整批长任务结束才有机会执行。",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "id": "n8n-io-n8n",
+      "title": "n8n-io/n8n  ⭐ 【215,132 / +139】",
+      "summary": "n8n 在可视化画布上连接外部服务，遇到复杂的数据转换时可以插入自定义代码。例如接收工单后，用脚本统一不同渠道的字段，再按优先级分派任务并通知对应值班组。",
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    {
+      "id": "electron-electron",
+      "title": "electron/electron  ⭐ 【124,510 / +17】",
+      "summary": "Electron 把 Chromium 和 Node.js 集成到桌面应用中。团队开发跨平台日志查看器时，可以用网页组件绘制时间线，由主进程读取本地文件，通过进程间通信把结果交给界面。",
+      "url": "https://github.com/electron/electron"
+    },
+    {
+      "id": "eslint-eslint",
+      "title": "eslint/eslint  ⭐ 【27,776 / +4】",
+      "summary": "ESLint 将代码解析成抽象语法树，再用可插拔规则检查特定语法结构。团队淘汰旧接口时，可以编写规则识别调用表达式，在代码审查前标出仍在使用旧接口的位置。",
+      "url": "https://github.com/eslint/eslint"
+    },
+    {
+      "id": "ruvnet-ruview",
+      "title": "ruvnet/RuView  ⭐ 【110,056 / +649】",
+      "summary": "RuView 从 ESP32 传感器采集无线信道状态信息，分析信号随时间变化的模式来识别人员活动。做智能家居实验时，可以在不采集视频的情况下检测房间内是否有人移动。",
+      "url": "https://github.com/ruvnet/RuView"
+    }
+  ]
+}
