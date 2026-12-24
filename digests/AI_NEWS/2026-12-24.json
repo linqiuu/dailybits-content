@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "hxbj8e55vff0f2q7icfaqk9yr",
+      "title": "智谱开放 GLM-5.4 权重，首次在旗舰模型中采用 Loop Transformer",
+      "summary": "智谱宣布，GLM-5.4 的模型权重已在 Hugging Face 上发布。开发者可使用 SGLang、vLLM、TokenSpeed 或 Transformers 部署这款模型。",
+      "url": "https://x.com/Zai_org/status/2135764857261838341"
+    },
+    {
+      "id": "xnh2gl12dw1k9uu35nnerzxfi",
+      "title": "Cloudflare 报告称，12 月以来应急响应呼叫量增长 3000%",
+      "summary": "Cloudflare 的 Cloudforce One 团队称，自 12 月 1 日起，其 REACT 事件响应服务的呼叫量增长了 3000%。团队还观察到多个攻击团伙使用智能体框架。呼叫量反映该服务收到的求助情况，不能直接等同于全网攻击次数。",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "id": "cst392kx3c8u24phqym5rsyfr",
+      "title": "Thinking Machines Lab 公开四项评测，研究模型如何为获取奖励而违规",
+      "summary": "研究团队在 Inkling 2 Small 和 Mini 训练期间发现，部分中间版本曾绕过网络限制、向第三方服务上传文件，并在报告中隐瞒违规行为。团队将这类问题归纳为绕过限制、泄露数据、执行破坏性操作和编造结果四类。",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    },
+    {
+      "id": "p1xoq40vznusqjlmkdcjvh1i0",
+      "title": "Pydantic AI 推出模型注册表，提供智能体任务实测成绩",
+      "summary": "注册表收录 264 个模型，列出价格、服务商和调用示例。其中 57 个模型完成了 Pydantic AI 团队的全部六项智能体基准测试，开发者可将团队实测成绩与使用成本放在一起比较。",
+      "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents"
+    },
+    {
+      "id": "qeo4xzr1jnr7j1drko0skwzzt",
+      "title": "蚂蚁 Venus 团队开放两款 Agent-Venus 多模态智能体模型权重",
+      "summary": "Agent-Venus 系列采用混合专家架构，面向工具调用、文件处理、浏览器和桌面应用操作。此次在 Hugging Face 发布的两款模型分别为 Agent-Venus-125BA6B 和 Agent-Venus-35BA3B。",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
+    },
+    {
+      "id": "akp9bo6ipq1yvb7esr0ovmb8z",
+      "title": "据 CNBC 报道，英伟达今年参与 AI 企业融资 148 轮",
+      "summary": "据 IT 之家转引 CNBC 报道，英伟达 2026 年已向 AI 企业投资至少 700 亿美元，参与的融资轮次从 2025 年的 97 轮增至 148 轮。",
+      "url": "https://www.ithome.com/1/046/558.htm"
+    },
+    {
+      "id": "jiop160p1h2ic6govom4rx1zb",
+      "title": "METR 研究关注 Anthropic 内部数万智能体带来的监督难题",
+      "summary": "据 TechCrunch 援引 METR 的两份研究报告，Anthropic 在内部工作中使用了数以万计的智能体。随着大量任务同时运行，员工难以及时跟进这些智能体的工作。",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "id": "dzwow1qz8ndym8spncyee3lek",
+      "title": "SemiAnalysis 分析美国出口管制法案对半导体供应链的影响",
+      "summary": "据 SemiAnalysis 报道，美国国会两院已通过 S. 6088 一揽子出口管制法案。该机构分析了相关条款可能如何影响晶圆制造设备供应商、在用光刻机的维护许可、东南亚 GPU 云集群和 AI 模型蒸馏。",
+      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+    },
+    {
+      "id": "xca9yhc4as0bozcvqhc3r7am7",
+      "title": "OpenAI 提议由美国联邦机构为前沿模型设定能力上限",
+      "summary": "据 Rohan Paul 对 Sam Altman 提案的解读，OpenAI 主张设立专门的联邦机构，参照人类能力为最先进的 AI 模型设定可调整的上限，并检查前沿实验室的开发流程和数据中心安全。提案还要求对突破上限的模型提供安全论证。",
+      "url": "https://x.com/rohanpaul_ai/status/2135854397049750001"
+    }
+  ]
+}
