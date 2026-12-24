@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-24",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "pydantic-code-mode-billing",
+      "title": "让智能体写程序调用工具，核账会更准吗？",
+      "summary": "Pydantic AI 的代码模式让模型编写调用工具的 Python 程序，再由 Monty 执行。例如，核对一批退款时，程序可以逐笔查询订单，按订单号汇总退款金额，筛出累计退款超过实付金额的记录。Pydantic 团队在四项涉及工具的基准测试中对比了代码模式与常规工具调用，发现不同模型的得分有升有降。",
+      "insight": "建议用同一批脱敏账单测试两种模式，固定模型、工具和调用上限，每个案例重复跑三次。逐笔核对异常订单号和精确到分的差额，再比较单次成本。只核对总额可能漏掉相互抵消的错账，单次跑通也难以说明结果稳定。",
+      "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents"
+    }
+  ]
+}
