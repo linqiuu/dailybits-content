@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-26",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "horizon-profile-scoring",
+      "title": "Horizon 如何让技术长文和发布快讯各有一套评分标准？",
+      "summary": "Horizon 先为每篇文章选一套编辑规则，再让模型按这套规则打分。每套规则都能单独设置入选门槛和摘要格式。例如，同一次数据库升级的发布公告可以突出兼容性变化，迁移复盘则可以按问题、解决方案和经验来写。这样，复盘即使没有新消息，也能凭实用价值入选。",
+      "insight": "建议用一批人工标注过的快讯和复盘做对照，固定模型和入选总数，比较统一评分与分类评分各自选中了多少篇值得读的复盘。若仍有漏选，先查文章被分到哪一类。复盘一旦被当成快讯，调低复盘的入选门槛也无济于事。",
+      "url": "https://github.com/Thysrael/Horizon/blob/main/docs/profiles.md"
+    }
+  ]
+}
