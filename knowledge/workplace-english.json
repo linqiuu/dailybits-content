@@ -82,5 +82,33 @@
   {
     "id": "workplace-english-w003-d7-01",
     "content": "### 复习 · 交接审听结果和授权边界\n\n**A**　Can I tell the web team the clips are ready to go live?\n\n我能告诉网站团队这些片段可以上线了吗？\n\n**B**　Not quite. The three clips we checked sound fine, but we're still waiting for written permission to post them. Please hold off on publishing.\n\n还不行。我们听过的三段音频听起来都没问题，但还在等网上发布的书面许可。请暂缓发布。\n\n**换个说法与语气**　Please hold off on publishing. 是礼貌且明确的暂停请求。正式交接可写 Please wait for written approval before posting the clips.（请等到书面批准后再发布片段。）把恢复操作的条件说清楚。"
+  },
+  {
+    "id": "workplace-english-w004-d1-01",
+    "content": "### 邮件 · 确认订货单位\n\n**A**　Could you clarify whether the 24 on the order refers to boxes or individual filters?\n\n能否确认一下，订单上的 24 指的是箱数还是滤芯个数？\n\n**B**　That's 24 boxes, with six filters per box.\n\n是 24 箱，每箱 6 个滤芯。\n\n**换个说法与语气**　Could you clarify whether ...? 语气客气，适合给供应商写信。熟悉的同事之间可简写为 Just checking—is that 24 boxes or 24 filters?（确认一下，是 24 箱还是 24 个滤芯？）"
+  },
+  {
+    "id": "workplace-english-w004-d2-01",
+    "content": "### 会议 · 说清触发补货的临界值\n\n**A**　When you say we're running low, what number do you have in mind?\n\n你说库存偏低，具体指多少？\n\n**B**　Let's reorder when we're down to ten boxes, not when we drop below ten.\n\n建议库存降到 10 箱就补货，别等到不足 10 箱。\n\n**换个说法与语气**　Let's ... 是邀请大家一起决定。主持人可用 Shall we set the reorder point at ten boxes?（我们把补货点定在 10 箱好吗？）征求意见。down to ten 包含到达 10 箱的那一刻。"
+  },
+  {
+    "id": "workplace-english-w004-d3-01",
+    "content": "### 汇报 · 区分账面库存与可用库存\n\n**A**　How many boxes can we ship today?\n\n今天有多少箱可以发货？\n\n**B**　We have 40 on hand, but eight are set aside for repairs. That leaves 32 available to ship.\n\n手上有 40 箱，其中 8 箱留作维修用，还能发 32 箱。\n\n**换个说法与语气**　set aside 日常自然。正式汇报可说 Eight boxes are reserved for repairs.（有 8 箱预留给维修用。）向客户报数时直接说 We can ship 32 boxes today. 更清楚。"
+  },
+  {
+    "id": "workplace-english-w004-d4-01",
+    "content": "### 技术沟通 · 保留条码开头的零\n\n**A**　Why does the export show 731 instead of 00731?\n\n为什么导出结果显示的是 731，而非 00731？\n\n**B**　The export treats the code as a number. Could we export it as text to keep the leading zeros?\n\n导出时系统把编码当成了数字。能否按文本导出，保留开头的零？\n\n**换个说法与语气**　Could we ...? 适合一起商量方案。验收要求可直接写 Preserve all leading zeros in the exported code.（导出的编码须保留开头所有的零。）指令式更适合规格说明。"
+  },
+  {
+    "id": "workplace-english-w004-d5-01",
+    "content": "### 协作 · 各自清点后再核对\n\n**A**　Should I send you my count before you start?\n\n你开始前，要我把我数的结果发给你吗？\n\n**B**　I'd rather count the boxes independently. Let's compare notes afterward.\n\n我想先独立清点箱数，之后我们再核对结果吧。\n\n**换个说法与语气**　I'd rather ... 委婉表达自己的偏好。明确约定流程可用 Please keep the counts separate until we're both done.（请等我们都数完再合并核对结果。）语气更直接。"
+  },
+  {
+    "id": "workplace-english-w004-d6-01",
+    "content": "### 商务交流 · 协商分批交货\n\n**A**　Would you be able to ship 12 boxes now and the balance next week?\n\n能否现在发 12 箱，余下的下周发？\n\n**B**　Yes, we can split the shipment at no extra charge.\n\n可以，我们能分批发货，不另收费。\n\n**换个说法与语气**　Would you be able to ...? 给对方留有协商余地。熟悉的业务伙伴之间可以说 Can you send the rest next week?（剩下的能下周发吗？）这里 the balance 指剩余货物。"
+  },
+  {
+    "id": "workplace-english-w004-d7-01",
+    "content": "### 复习 · 核对分批订单还有多少未发\n\n**A**　The order was for 20 boxes of six. Has the whole order shipped?\n\n订单是 20 箱，每箱 6 个。全部发出了吗？\n\n**B**　We've shipped 72 filters so far. The remaining eight boxes are due to go out on Friday.\n\n目前已发出 72 个滤芯。剩余 8 箱预计周五发出。\n\n**换个说法与语气**　对外说明计划时可用 We expect to ship the rest on Friday.（我们预计周五发出余货。）语气比 We guarantee delivery by Friday.（我们保证最迟周五送达。）更审慎。发出和送达也是两个时间点。"
   }
 ]

@@ -502,5 +502,173 @@
     ],
     "correctAnswer": "A",
     "explanation": "One of the five 说明抽样中有一段异常，unclear 保留原因未明，written permission 要求书面许可。其他选项分别擅自认定麦克风故障、把书面许可降为口头同意、把一段误报为五段。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d1-01",
+    "content": "供应商回复 “The order is for 15 cartons of eight, not 15 individual units.” 应在系统中登记多少件货物？",
+    "options": [
+      "15 件",
+      "8 件",
+      "120 件",
+      "23 件"
+    ],
+    "correctAnswer": "C",
+    "explanation": "15 cartons of eight 指 15 箱，每箱 8 件，相乘得 120。单用箱数或每箱件数都少算了，把两者相加也无法换算总件数。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d1-02",
+    "content": "订单上只写了 36。你要客气地询问这是箱数还是件数，不预设答案。哪句符合要求？",
+    "options": [
+      "Could you confirm that we're getting 36 cases?",
+      "Could you clarify whether 36 means cases or individual units?",
+      "How many units are in each case?",
+      "Please change the quantity to 36 units."
+    ],
+    "correctAnswer": "B",
+    "explanation": "whether 引出两种可能。confirm that 预设了箱数，in each case 询问每箱容量，change 要求修改订单。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d2-01",
+    "content": "会上约定 “Place an order as soon as stock drops to six packs.” 库存依次从 8 包降为 7、6、5 包，应在哪个库存量首次下单？",
+    "options": [
+      "6 包",
+      "8 包",
+      "7 包",
+      "5 包"
+    ],
+    "correctAnswer": "A",
+    "explanation": "as soon as 和 drops to 表示一降到 6 包就下单。8 包和 7 包尚未到点，5 包已经错过首次触发时机。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d2-02",
+    "content": "你在会上提议“库存严格少于 12 箱才补货”，并希望同事表态。哪句准确？",
+    "options": [
+      "Shall we reorder at 12 boxes or fewer?",
+      "Shall we reorder as soon as we reach 12 boxes?",
+      "Shall we order 12 boxes each time?",
+      "Shall we reorder only when stock falls below 12 boxes?"
+    ],
+    "correctAnswer": "D",
+    "explanation": "below 排除 12。or fewer 连同 12 一起算，reach 12 在到达时就触发，order 12 boxes 说的是订货量。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d3-01",
+    "content": "仓管说 “We have 56 units on hand, including 11 reserved for service calls.” 除预留品外均可销售，今天能卖多少件？",
+    "options": [
+      "56 件",
+      "45 件",
+      "67 件",
+      "11 件"
+    ],
+    "correctAnswer": "B",
+    "explanation": "including 表明 11 件已算在 56 件内。扣除预留得 45，直接报总数会多算，另加预留会重复计算，单报预留量则答非所问。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d3-02",
+    "content": "仓库现有 30 箱，5 箱留给培训，剩下的都可以发。哪句汇报准确且没有把可发说成已发？",
+    "options": [
+      "We have 30 boxes available to ship plus five for training.",
+      "We've shipped 25 boxes and kept five for training.",
+      "Of the 30 boxes on hand, five are set aside for training. We can ship 25.",
+      "We can ship five boxes. The other 25 are for training."
+    ],
+    "correctAnswer": "C",
+    "explanation": "Of the 30 表示预留包含在总数内，can ship 表示可发。plus 把总数变成 35，have shipped 表示已发，for training 前的 25 则颠倒了分配。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d4-01",
+    "content": "测试要求 “Keep the leading zeros exactly as entered.” 输入编码 00408，哪个导出值通过这项测试且完整保留编码？",
+    "options": [
+      "408",
+      "0408",
+      "40800",
+      "00408"
+    ],
+    "correctAnswer": "D",
+    "explanation": "00408 保留了开头两个零和原有数字顺序。408 去掉两个零，0408 少一个零，40800 把零放到了末尾。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d4-02",
+    "content": "你想用商量的口吻提议把商品编码按文本导出，同时让库存数量保持数值类型。哪句合适？",
+    "options": [
+      "Could we export item codes as text and keep quantities numeric?",
+      "Could we export quantities as text and keep item codes numeric?",
+      "Could we export both fields as text?",
+      "Could we keep both fields numeric?"
+    ],
+    "correctAnswer": "A",
+    "explanation": "item codes as text 能保留编码格式，quantities numeric 方便计算。互换类型会弄反用途，两个字段都转文本或都保留数值也无法同时满足要求。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d5-01",
+    "content": "搭档说 “Let's each finish our own count before we compare notes.” 你已经数完，搭档还在数。现在怎么做符合约定？",
+    "options": [
+      "马上把自己的总数告诉搭档",
+      "请搭档停止清点，直接沿用你的数字",
+      "先保存自己的结果，等搭档数完再核对",
+      "把两人的当前数字相加作为最终结果"
+    ],
+    "correctAnswer": "C",
+    "explanation": "each finish 要求双方各自完成，compare notes 指之后交换结果。提前报数、让对方停数或提前合计都破坏了约定流程。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d5-02",
+    "content": "同事想先看你的盘点表。你希望委婉表达自己倾向于先各自清点，再一起看差异。哪句合适？",
+    "options": [
+      "I'd rather we shared our totals before counting.",
+      "I'd rather we counted separately first and then went over any differences together.",
+      "I'd rather we counted together and submitted one figure.",
+      "I'd rather we skipped the comparison altogether."
+    ],
+    "correctAnswer": "B",
+    "explanation": "counted separately first 表示先独立清点，went over any differences together 表示共同核对。提前共享、共同计数或省去核对都改变了流程。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d6-01",
+    "content": "订单为 50 箱。供应商写道 “We'll dispatch 18 boxes today and the balance on Tuesday.” 周二安排的是什么？",
+    "options": [
+      "收取剩余 32 箱的货款",
+      "送达全部 50 箱",
+      "发出剩余 32 箱",
+      "再发出 18 箱"
+    ],
+    "correctAnswer": "C",
+    "explanation": "dispatch 指发出，the balance 在这里承接货物，50 减 18 得 32。邮件没说收款或送达，也没说两批等量。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d6-02",
+    "content": "想询问分两次发货是否要加钱，同时暂不授权发货。哪句符合要求？",
+    "options": [
+      "Would there be an extra charge for two shipments? Please wait for our approval before dispatching.",
+      "Please ship in two batches and bill us for any extra charges.",
+      "Could you send both batches today at no extra charge?",
+      "We've approved the split shipment. What will it cost?"
+    ],
+    "correctAnswer": "A",
+    "explanation": "询问 extra charge 后要求 wait for our approval，保留了决定权。要求直接发货并计费、请求当天免费发出或声明已批准都没有要求等待授权。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d7-01",
+    "content": "周复习：客户问 “Has everything gone out?” 订单共 16 箱，每箱 5 件，已发 50 件，余货预计周四发出。哪句同时说对数量和进度？",
+    "options": [
+      "We've shipped six boxes and expect to send the remaining ten on Thursday.",
+      "We've shipped ten boxes and guarantee delivery of the rest by Thursday.",
+      "We've shipped all 16 boxes, including six on Thursday.",
+      "We've shipped ten boxes and expect to send the remaining six on Thursday."
+    ],
+    "correctAnswer": "D",
+    "explanation": "50 除以 5 得 10 箱，余 6 箱。expect to send 保留预计发出的含义。调换箱数、保证周四送达或声称全发完都不符合事实。"
+  },
+  {
+    "id": "workplace-english-practice-w004-d7-02",
+    "content": "周复习：供应商写 “We've dispatched the first batch. The balance is due to go out on Monday at no extra charge.” 客户问能否保证周一收齐。根据邮件应怎样答复？",
+    "options": [
+      "首批已送达，余货保证周一送达。",
+      "首批已发，余货预计周一发出且不加收费用，无法据此保证周一收齐。",
+      "余货已发出，周一只需支付尾款。",
+      "首批已发，余货预计周一发出，分批费另计。"
+    ],
+    "correctAnswer": "B",
+    "explanation": "dispatched 只确认已发出，due to go out 说明预计发货时间，无法据此承诺到货。balance 指余货，at no extra charge 排除了另收分批费。"
   }
 ]
