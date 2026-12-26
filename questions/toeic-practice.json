@@ -1258,5 +1258,425 @@
     ],
     "correctAnswer": "A",
     "explanation": "更正发票 4 月 9 日收到，10 日是第一天，19 日是第十天。12 日和 14 日用了错误的起算事件，18 日把收件日算成第一天。"
+  },
+  {
+    "id": "toeic-practice-w004-d1-01",
+    "content": "Part 5\n\nThe branch has an immediate ___ for a payroll clerk.",
+    "options": [
+      "opening",
+      "opened",
+      "openly",
+      "opens"
+    ],
+    "correctAnswer": "A",
+    "explanation": "an immediate 后需要单数名词，opening 指职位空缺。openly 是副词，opens 和 opened 是动词形式，不能充当这里的中心名词。"
+  },
+  {
+    "id": "toeic-practice-w004-d1-02",
+    "content": "Part 5\n\nThe agency plans to ___ both positions in the local newspaper.",
+    "options": [
+      "advertisement",
+      "advertise",
+      "advertised",
+      "advertising"
+    ],
+    "correctAnswer": "B",
+    "explanation": "plan to 后接动词原形 advertise。advertisement 是名词，advertising 和 advertised 都不是原形。"
+  },
+  {
+    "id": "toeic-practice-w004-d1-03",
+    "content": "Part 5\n\nAfter six months of temporary work, Rosa accepted a ___ position at the bank.",
+    "options": [
+      "permanence",
+      "permanency",
+      "permanently",
+      "permanent"
+    ],
+    "correctAnswer": "D",
+    "explanation": "修饰 position 表示长期性质用形容词 permanent。permanently 是副词，permanence 和 permanency 都是表示持久性的抽象名词。"
+  },
+  {
+    "id": "toeic-practice-w004-d1-04",
+    "content": "Part 5\n\nOne of the receptionist's main ___ is to greet visitors.",
+    "options": [
+      "dutifully",
+      "dutiful",
+      "duty",
+      "duties"
+    ],
+    "correctAnswer": "D",
+    "explanation": "one of 表示多项中的一项，后接复数名词 duties。单数 duty 不合结构，dutiful 和 dutifully 分别是形容词和副词。"
+  },
+  {
+    "id": "toeic-practice-w004-d1-05",
+    "content": "Part 5\n\nTo apply ___ either of the two internships, use the form below.",
+    "options": [
+      "with",
+      "by",
+      "for",
+      "from"
+    ],
+    "correctAnswer": "C",
+    "explanation": "apply for 后接所申请的岗位。from 可引出地点，with 可引出所用材料，by 可引出方式或期限，都不能在这里引出申请目标。"
+  },
+  {
+    "id": "toeic-practice-w004-d2-01",
+    "content": "Part 5\n\nThe list of minimum qualifications ___ on the second page of the notice.",
+    "options": [
+      "appears",
+      "appear",
+      "to appear",
+      "appearing"
+    ],
+    "correctAnswer": "A",
+    "explanation": "主语中心词 list 是单数，一般现在时用 appears。复数 qualifications 在介词短语中，不能决定谓语形式。分词和不定式不能单独作谓语。"
+  },
+  {
+    "id": "toeic-practice-w004-d2-02",
+    "content": "Part 5\n\nApplicants who ___ a degree in accounting may skip the introductory course.",
+    "options": [
+      "holds",
+      "hold",
+      "holding",
+      "to hold"
+    ],
+    "correctAnswer": "B",
+    "explanation": "who 指代复数 Applicants，从句用 hold。holds 与复数不符，保留 who 时不能只用 holding 或 to hold 作谓语。"
+  },
+  {
+    "id": "toeic-practice-w004-d2-03",
+    "content": "Part 5\n\nBy the time she applied last May, Lina ___ five years of relevant experience.",
+    "options": [
+      "has gained",
+      "had gained",
+      "is gaining",
+      "will gain"
+    ],
+    "correctAnswer": "B",
+    "explanation": "积累经验发生在去年五月申请之前，过去完成时 had gained 表示过去的过去。将来时、现在完成时和现在进行时都不符合该过去参照点。"
+  },
+  {
+    "id": "toeic-practice-w004-d2-04",
+    "content": "Part 5\n\nNo applicant will advance to the next round unless both essential certificates ___ submitted by Friday.",
+    "options": [
+      "is",
+      "be",
+      "being",
+      "are"
+    ],
+    "correctAnswer": "D",
+    "explanation": "both certificates 是复数，条件从句用一般现在时的被动形式 are submitted。is 与复数不符，be 和 being 不能在此独立承担限定谓语。"
+  },
+  {
+    "id": "toeic-practice-w004-d2-05",
+    "content": "Part 5\n\nThe language test is intended to determine ___ or not candidates are proficient in written English.",
+    "options": [
+      "which",
+      "whose",
+      "whether",
+      "what"
+    ],
+    "correctAnswer": "C",
+    "explanation": "whether 与 or not 呼应，引出是否熟练的判断。which 和 what 询问选择或内容，whose 表示所属，都不表达这里的是非判断。"
+  },
+  {
+    "id": "toeic-practice-w004-d3-01",
+    "content": "Part 5\n\nEach applicant must provide the committee ___ two writing samples.",
+    "options": [
+      "into",
+      "at",
+      "of",
+      "with"
+    ],
+    "correctAnswer": "D",
+    "explanation": "provide someone with something 表示向某人提供某物。of、at、into 都不能在这个结构中连接接收者和所提供的材料。"
+  },
+  {
+    "id": "toeic-practice-w004-d3-02",
+    "content": "Part 5\n\nPlease attach your résumé ___ the email rather than pasting it into the message.",
+    "options": [
+      "on",
+      "to",
+      "for",
+      "among"
+    ],
+    "correctAnswer": "B",
+    "explanation": "attach a file to an email 表示将文件附在邮件中。on、for 和 among 都不符合 attach 在此处的搭配。"
+  },
+  {
+    "id": "toeic-practice-w004-d3-03",
+    "content": "Part 5\n\nYour portfolio should consist ___ three examples of your own work.",
+    "options": [
+      "of",
+      "to",
+      "at",
+      "by"
+    ],
+    "correctAnswer": "A",
+    "explanation": "consist of 表示由哪些部分组成。by、at 和 to 不能引出该结构中的组成部分。"
+  },
+  {
+    "id": "toeic-practice-w004-d3-04",
+    "content": "Part 5\n\nPlease enclose a copy of your license ___ your signed application when you mail it.",
+    "options": [
+      "against",
+      "through",
+      "between",
+      "with"
+    ],
+    "correctAnswer": "D",
+    "explanation": "enclose a copy with an application 指将复印件随申请材料寄出。between 需要界定两者，against 和 through 都不表达随附关系。"
+  },
+  {
+    "id": "toeic-practice-w004-d3-05",
+    "content": "Part 5\n\nThe portal will not let you submit an application until you have filled ___ all required fields.",
+    "options": [
+      "away",
+      "across",
+      "in",
+      "over"
+    ],
+    "correctAnswer": "C",
+    "explanation": "fill in the fields 表示填写各栏。over、away 和 across 与 fill 搭配都不能表示填写表格栏位。"
+  },
+  {
+    "id": "toeic-practice-w004-d4-01",
+    "content": "Part 6\n\nRecruitment update — Our recruiters will ___ applications this week. They will look for a design degree and two years of agency experience. These criteria are equally important. We have reserved just four interview slots. However, we may add two more if several candidates receive identical scores.\n\nIf you are shortlisted, you will receive an email listing the available times. Please choose one of the times in the message. Use the link in the email to register your choice within 24 hours.",
+    "options": [
+      "screens",
+      "screened",
+      "screening",
+      "screen"
+    ],
+    "correctAnswer": "D",
+    "explanation": "will 后用原形 screen，表示初筛申请。过去式、现在分词和第三人称单数形式均不能直接跟在 will 后。"
+  },
+  {
+    "id": "toeic-practice-w004-d4-02",
+    "content": "Part 6\n\nRecruitment update — Our recruiters will screen applications this week. They will look for a design degree and two years of agency experience. ___ are equally important. We have reserved just four interview slots. However, we may add two more if several candidates receive identical scores.\n\nIf you are shortlisted, you will receive an email listing the available times. Please choose one of the times in the message. Use the link in the email to register your choice within 24 hours.",
+    "options": [
+      "These criteria",
+      "This criterion",
+      "One criterion",
+      "Each criterion"
+    ],
+    "correctAnswer": "A",
+    "explanation": "前文列出两项标准，谓语又是 are，需复数 These criteria。criterion 是单数，搭配 this、each 或 one 都要求单数谓语。"
+  },
+  {
+    "id": "toeic-practice-w004-d4-03",
+    "content": "Part 6\n\nRecruitment update — Our recruiters will screen applications this week. They will look for a design degree and two years of agency experience. These criteria are equally important. We have reserved just four interview slots. ___, we may add two more if several candidates receive identical scores.\n\nIf you are shortlisted, you will receive an email listing the available times. Please choose one of the times in the message. Use the link in the email to register your choice within 24 hours.",
+    "options": [
+      "Similarly",
+      "However",
+      "Therefore",
+      "For example"
+    ],
+    "correctAnswer": "B",
+    "explanation": "已经有四个面试名额，却可能增加两个，前后形成转折。However 引出计划的变化，增加名额不是原有四个名额的必然结果、例子或同类比较。"
+  },
+  {
+    "id": "toeic-practice-w004-d4-04",
+    "content": "Part 6\n\nRecruitment update — Our recruiters will screen applications this week. They will look for a design degree and two years of agency experience. These criteria are equally important. We have reserved just four interview slots. However, we may add two more if several candidates receive identical scores.\n\nIf you are shortlisted, you will receive an email listing the available times. ___ Use the link in the email to register your choice within 24 hours.",
+    "options": [
+      "Interviews have been canceled for this position.",
+      "Our team accepts applications only by mail.",
+      "Please choose one of the times in the message.",
+      "No reply to the invitation is needed."
+    ],
+    "correctAnswer": "C",
+    "explanation": "后文要求用链接登记所选时段，choose one of the times 为 your choice 提供明确指代。不用回复和取消面试均与预约要求冲突，邮寄申请与选时段无关。"
+  },
+  {
+    "id": "toeic-practice-w004-d4-05",
+    "content": "Part 5\n\nOnly candidates ___ for the final interview will be asked to bring identification.",
+    "options": [
+      "to shortlist",
+      "shortlist",
+      "shortlisted",
+      "shortlisting"
+    ],
+    "correctAnswer": "C",
+    "explanation": "候选人是被选入名单的一方，shortlisted 相当于 who have been shortlisted。shortlist、shortlisting 和 to shortlist 在此都没有表达所需的被动关系。"
+  },
+  {
+    "id": "toeic-practice-w004-d5-01",
+    "content": "Part 7\n\nSubject: Junior designer position\n\nWe would like to invite you to meet our interview panel online on Thursday. Please reply by noon on Tuesday with your availability, listing every slot you can attend: 9 a.m., 11 a.m., or 2 p.m. We will email you your assigned time and a video link on Wednesday.\n\nPlease prepare a five-minute talk about a project you completed. No slides are needed. The panel will spend the remaining 20 minutes asking you questions.\n\nWhy did the recruiter send the email?",
+    "options": [
+      "To request a new résumé",
+      "To arrange an interview",
+      "To announce a hiring decision",
+      "To offer a permanent job"
+    ],
+    "correctAnswer": "B",
+    "explanation": "invite you to meet our interview panel 表明目的是约面试。尚未宣布录用结果或发出工作邀请，也未要求更新简历。"
+  },
+  {
+    "id": "toeic-practice-w004-d5-02",
+    "content": "Part 7\n\nSubject: Junior designer position\n\nWe would like to invite you to meet our interview panel online on Thursday. Please reply by noon on Tuesday with your availability, listing every slot you can attend: 9 a.m., 11 a.m., or 2 p.m. We will email you your assigned time and a video link on Wednesday.\n\nPlease prepare a five-minute talk about a project you completed. No slides are needed. The panel will spend the remaining 20 minutes asking you questions.\n\nWhat should recipients do by noon on Tuesday?",
+    "options": [
+      "Indicate all the times they can attend",
+      "Submit a slide deck",
+      "Check in at the studio",
+      "Select a project for the company to fund"
+    ],
+    "correctAnswer": "A",
+    "explanation": "reply by noon on Tuesday 要求回复所有可参加的时段。无需幻灯片，面试在线进行，介绍项目也不涉及申请资助。"
+  },
+  {
+    "id": "toeic-practice-w004-d5-03",
+    "content": "Part 7\n\nSubject: Junior designer position\n\nWe would like to invite you to meet our interview panel online on Thursday. Please reply by noon on Tuesday with your availability, listing every slot you can attend: 9 a.m., 11 a.m., or 2 p.m. We will email you your assigned time and a video link on Wednesday.\n\nPlease prepare a five-minute talk about a project you completed. No slides are needed. The panel will spend the remaining 20 minutes asking you questions.\n\nWhich part of the interview should candidates prepare for in advance?",
+    "options": [
+      "A written language test",
+      "A tour of the studio",
+      "A brief talk about their own work",
+      "A group design competition"
+    ],
+    "correctAnswer": "C",
+    "explanation": "prepare a five-minute talk about a project you completed 指提前准备个人项目介绍。流程中没有笔试、参观或小组比赛。"
+  },
+  {
+    "id": "toeic-practice-w004-d5-04",
+    "content": "Part 7\n\nSubject: Junior designer position\n\nWe would like to invite you to meet our interview panel online on Thursday. Please reply by noon on Tuesday with your availability, listing every slot you can attend: 9 a.m., 11 a.m., or 2 p.m. We will email you your assigned time and a video link on Wednesday.\n\nPlease prepare a five-minute talk about a project you completed. No slides are needed. The panel will spend the remaining 20 minutes asking you questions.\n\nIf the interview begins at 2 p.m. and runs for the full scheduled time, when will it end?",
+    "options": [
+      "2:30 p.m.",
+      "2:20 p.m.",
+      "2:05 p.m.",
+      "2:25 p.m."
+    ],
+    "correctAnswer": "D",
+    "explanation": "介绍占 5 分钟，问答占 20 分钟，共 25 分钟。只算其中一环会得到 2:05 或 2:20，材料没有另加 5 分钟。"
+  },
+  {
+    "id": "toeic-practice-w004-d5-05",
+    "content": "Part 7\n\nSubject: Junior designer position\n\nWe would like to invite you to meet our interview panel online on Thursday. Please reply by noon on Tuesday with your availability, listing every slot you can attend: 9 a.m., 11 a.m., or 2 p.m. We will email you your assigned time and a video link on Wednesday.\n\nPlease prepare a five-minute talk about a project you completed. No slides are needed. The panel will spend the remaining 20 minutes asking you questions.\n\nHow will candidates learn which slot they have been assigned?",
+    "options": [
+      "From the panel at the end of the interview",
+      "On a notice board at the studio",
+      "In a follow-up email on Wednesday",
+      "In a phone call on Tuesday"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Wednesday 的邮件会给出 assigned time 和视频链接。周二是回复期限，现场公告和面试后通知都不符合安排。"
+  },
+  {
+    "id": "toeic-practice-w004-d6-01",
+    "content": "Part 5\n\nBefore contacting either of your references, we will ask for ___ permission.",
+    "options": [
+      "your",
+      "yourself",
+      "you",
+      "yours"
+    ],
+    "correctAnswer": "A",
+    "explanation": "permission 前用形容词性物主代词 your。you 是人称代词，yours 独立使用，yourself 是反身代词，都不能在此限定名词。"
+  },
+  {
+    "id": "toeic-practice-w004-d6-02",
+    "content": "Part 5\n\nThe starting salary is higher ___ the amount stated in the original advertisement.",
+    "options": [
+      "that",
+      "so",
+      "as",
+      "than"
+    ],
+    "correctAnswer": "D",
+    "explanation": "比较级 higher 用 than 引出比较对象。as 用于同级比较结构，so 和 that 都不能在这里连接两个比较对象。"
+  },
+  {
+    "id": "toeic-practice-w004-d6-03",
+    "content": "Part 6\n\nRevised offer — Your starting salary remains unchanged. ___, we have added a monthly travel allowance to your benefits package. Please sign the revised letter if you wish to accept.",
+    "options": [
+      "Otherwise",
+      "Nevertheless",
+      "In addition",
+      "Instead"
+    ],
+    "correctAnswer": "C",
+    "explanation": "保留原薪资且另给交通补贴，两项待遇是相加关系。In addition 表示补充，Instead 表示替代，Nevertheless 表示转折，Otherwise 表示否则。"
+  },
+  {
+    "id": "toeic-practice-w004-d6-04",
+    "content": "Part 7\n\nFrom: Recruiting Team\nMay we contact both references now? We would also appreciate a response to our written offer by Friday.\n\nReply: You may call my former supervisor today. Please wait for my written consent before contacting my current employer. I'm still considering the offer and will let you know by Friday.\n\nWhat has the applicant authorized the recruiter to do immediately?",
+    "options": [
+      "Call a former supervisor",
+      "Publish the applicant's salary",
+      "Contact the current employer",
+      "Accept the offer on the applicant's behalf"
+    ],
+    "correctAnswer": "A",
+    "explanation": "may call my former supervisor today 明确允许今天联系前主管。现雇主须等另行同意，代为接受录用和公开薪资均未获授权。"
+  },
+  {
+    "id": "toeic-practice-w004-d6-05",
+    "content": "Part 7\n\nFrom: Recruiting Team\nMay we contact both references now? We would also appreciate a response to our written offer by Friday.\n\nReply: You may call my former supervisor today. Please wait for my written consent before contacting my current employer. I'm still considering the offer and will let you know by Friday.\n\nWhat can be concluded about the offer at the time of the reply?",
+    "options": [
+      "The applicant has accepted it in writing.",
+      "The applicant has yet to make a decision.",
+      "The company has withdrawn it.",
+      "The applicant has turned it down."
+    ],
+    "correctAnswer": "B",
+    "explanation": "still considering 和 will let you know by Friday 表示仍在考虑。尚未拒绝或书面接受，也没有公司撤回邀请的消息。"
+  },
+  {
+    "id": "toeic-practice-w004-d7-01",
+    "content": "Part 5\n\nEvery new hire ___ required to report to reception before entering the training room.",
+    "options": [
+      "are",
+      "is",
+      "being",
+      "have"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Every new hire 是单数，被动结构用 is required。are 与单数不符，being 不能独立作谓语，have required 既不符合主谓一致也不是所需的被动形式。"
+  },
+  {
+    "id": "toeic-practice-w004-d7-02",
+    "content": "Part 5\n\nDuring the probationary period, new employees meet ___ their mentors every Friday.",
+    "options": [
+      "onto",
+      "toward",
+      "with",
+      "among"
+    ],
+    "correctAnswer": "C",
+    "explanation": "meet with someone 表示与某人会面。among 指在群体中，toward 和 onto 表示方向或移动，都不能在此引出会面对象。"
+  },
+  {
+    "id": "toeic-practice-w004-d7-03",
+    "content": "Part 6\n\nWelcome to North Pier Books. Please report to the security desk at 8:30. ___ you have collected your badge, take the elevator to the third floor for orientation. You will need the badge to operate the elevator.",
+    "options": [
+      "Once",
+      "Despite",
+      "Because of",
+      "During"
+    ],
+    "correctAnswer": "A",
+    "explanation": "you have collected your badge 是完整从句，Once 引导时间从句。Despite、During、Because of 都是介词或介词短语，不能直接接这里的完整从句。"
+  },
+  {
+    "id": "toeic-practice-w004-d7-04",
+    "content": "Part 7\n\nOrientation schedule for Omar\n8:45 a.m. — Report to the west entrance to collect your badge, then go straight to Room 3 for orientation.\n9:00 a.m. — Orientation begins. The session lasts one hour.\nMeet your mentor in the cafeteria 15 minutes after the session ends.\n\nUpdate: Orientation has moved from Room 3 to Room 8. All times and other locations remain unchanged.\n\nWhere should Omar go immediately after picking up his badge?",
+    "options": [
+      "The west entrance",
+      "The cafeteria",
+      "Room 3",
+      "Room 8"
+    ],
+    "correctAnswer": "D",
+    "explanation": "更新通知把培训地点从 3 室改到 8 室。西入口是领证地点，餐厅是培训结束后见导师的地点。"
+  },
+  {
+    "id": "toeic-practice-w004-d7-05",
+    "content": "Part 7\n\nOrientation schedule for Omar\n8:45 a.m. — Report to the west entrance to collect your badge, then go straight to Room 3 for orientation.\n9:00 a.m. — Orientation begins. The session lasts one hour.\nMeet your mentor in the cafeteria 15 minutes after the session ends.\n\nUpdate: Orientation has moved from Room 3 to Room 8. All times and other locations remain unchanged.\n\nWhen should Omar meet his mentor?",
+    "options": [
+      "10:15 a.m.",
+      "8:45 a.m.",
+      "9:00 a.m.",
+      "10:00 a.m."
+    ],
+    "correctAnswer": "A",
+    "explanation": "培训 9 点开始，持续 60 分钟，10 点结束，再过 15 分钟是 10:15。8:45 是报到时间，9 点和 10 点分别是培训起止时间。"
   }
 ]
