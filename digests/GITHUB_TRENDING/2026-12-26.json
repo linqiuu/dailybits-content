@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-26",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "thysrael-horizon",
+      "title": "Thysrael/Horizon  ⭐ 【18,013 / +950】",
+      "summary": "Horizon 汇集订阅源和社区讨论，去重后按内容类型分别评分。团队编排技术早报时，可以让快讯突出事件影响，让工程长文提炼可复用的做法，再合成中英双语简报。",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "id": "ccch1mneyyy-dsh-go",
+      "title": "ccch1mneyyy/dsh-Go  ⭐ 【77,590 / +2,375】",
+      "summary": "dsh-Go 把手机和电脑上的多种编程智能体接入同一界面。处理跨端需求时，可以在共享任务板上分派工作，为各个智能体分别设置权限，再集中查看等待批准的命令。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "id": "google-gemini-demolab",
+      "title": "google-gemini/demolab  ⭐ 【10,174 / +870】",
+      "summary": "Gemini 团队把前端设计和交互演示的制作流程整理成可按需加载的技能。搭建产品演示页时，编程助手可以调用前端设计技能，结合需求安排首屏布局、字体和动效。",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "id": "alibaba-open-code-review",
+      "title": "alibaba/open-code-review  ⭐ 【61,263 / +469】",
+      "summary": "Open Code Review 从 Git 差异出发，让模型查阅完整文件并搜索关联代码，生成定位到具体行的审查意见。评审公共函数的参数变更时，可以结合调用方的用法检查兼容性。",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "id": "mlflow-mlflow",
+      "title": "mlflow/mlflow  ⭐ 【30,302 / +69】",
+      "summary": "MLflow 将模型调用追踪、提示词管理和效果评估放在同一平台。团队替换客服模型时，可以用同一批案例对比回答质量，再沿调用记录排查失败样本，整套服务支持自托管。",
+      "url": "https://github.com/mlflow/mlflow"
+    },
+    {
+      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill  ⭐ 【171,737 / +1,962】",
+      "summary": "UI UX Pro Max 根据项目需求为编程助手生成设计系统，把配色、字体和页面布局纳入同一套规则。开发多个业务页面时，各页面可以沿用统一的视觉规范，减少组件风格差异。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "id": "kalil0321-reverse-api-engineer",
+      "title": "kalil0321/reverse-api-engineer  ⭐ 【11,490 / +1,504】",
+      "summary": "Reverse API Engineer 将浏览器会话中的网络记录交给模型分析，生成带类型的接口客户端。维护自有站点时，团队可以把已授权的页面交互整理成可复用的集成测试代码。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "id": "gamer92000-echo-dot-assist",
+      "title": "Gamer92000/echo-dot-assist  ⭐ 【3,752 / +281】",
+      "summary": "echo-dot-assist 把旧款 Echo 改作 Home Assistant 的语音终端，保留设备的麦克风处理和唤醒词引擎。家居系统通过 ESPHome 发现设备，用户可用远场语音控制灯具。",
+      "url": "https://github.com/Gamer92000/echo-dot-assist"
+    },
+    {
+      "id": "ccch1mneyyy-dsh-tui",
+      "title": "ccch1mneyyy/dsh-TUI  ⭐ 【9,654 / +83】",
+      "summary": "dsh-TUI 在终端里并排展示代码改动前后的差异，同时显示智能体的任务进度和上下文用量。审阅跨文件修改时，可以从侧栏切换视图，在同一窗口跟踪执行过程和检查补丁。",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+    },
+    {
+      "id": "pydantic-monty",
+      "title": "pydantic/monty  ⭐ 【10,203 / +294】",
+      "summary": "Monty 用 Rust 实现 Python 沙箱，默认不向模型生成的代码开放宿主文件系统、环境变量或网络。让智能体计算订单总额时，应用可以只提供查询单价的函数，把计算留在沙箱内。",
+      "url": "https://github.com/pydantic/monty"
+    },
+    {
+      "id": "armanlife-arman-vpn-client",
+      "title": "armanlife/arman-vpn-client  ⭐ 【2,471 / +340】",
+      "summary": "Arman VPN 是支持 Firefox 账号的第三方客户端，可按延迟选择服务器，并按站点或应用分流。开发者在桌面和移动设备上测试网络访问时，可以让指定应用继续使用本地连接。",
+      "url": "https://github.com/armanlife/arman-vpn-client"
+    },
+    {
+      "id": "thesysdev-openui",
+      "title": "thesysdev/openui  ⭐ 【25,982 / +354】",
+      "summary": "OpenUI 让应用先定义组件库，再由模型用专用语言描述界面，客户端边接收边渲染。开发数据助手时，同一份模型输出可以在网页中呈现交互组件，也能转成团队聊天工具里的原生消息。",
+      "url": "https://github.com/thesysdev/openui"
+    }
+  ]
+}
