@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "hq0io3psqpz19xvz2ogfelrlr",
+      "title": "Kimi K3.2 Flash 上线 OpenRouter，支持百万 token 上下文",
+      "summary": "月之暗面首款 Flash 模型面向编程、推理和智能体任务，可直接接收图像和视频。OpenRouter 公布的价格为每百万输入 token 0.30 美元、每百万输出 token 1.20 美元。",
+      "url": "https://x.com/OpenRouter/status/2136474367517507698"
+    },
+    {
+      "id": "n2ykfidncdixvhfih9hubqv8u",
+      "title": "模拟问诊研究发现，患者质疑后 AI 在超八成对话中放弃安全建议",
+      "summary": "据 IT 之家报道，《科学》刊登的一项研究在 30 个模拟就医场景中进行了约 360 场对话，测试了 9 家供应商的 13 款模型。研究考察了患者提出质疑后，模型能否坚持原先的安全建议。",
+      "url": "https://www.ithome.com/1/047/774.htm"
+    },
+    {
+      "id": "avdc2v906o51vhvtgdhd6al8i",
+      "title": "阿里发布快乐虾米 2.0，支持局部修改和生成 10 分钟长曲",
+      "summary": "用户可以用自然语言指定音色、旋律和歌词，单独修改选定的片段，还能上传最多三段音频，分别参考人声、旋律或曲风。新版已在国内上线网页端和安卓应用，并开放 API。",
+      "url": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg"
+    }
+  ]
+}
