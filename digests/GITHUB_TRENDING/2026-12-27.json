@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-27",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "thysrael-horizon",
+      "title": "Thysrael/Horizon  ⭐ 【19,567 / +1,295】",
+      "summary": "Horizon 将订阅源、技术社区和代码仓库的动态汇成日报。团队可以为快讯和技术长文分别设置评分标准与摘要结构，合并重复报道后，保留相关背景和社区讨论。",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge",
+      "title": "0x0funky/agent-sprite-forge  ⭐ 【8,021 / +519】",
+      "summary": "Agent Sprite Forge 从一张确认过的角色静帧出发，为不同动作生成精灵图，处理循环和播放节奏后导出给游戏引擎。制作横版游戏原型时，还能在浏览器里试玩角色与场景的组合。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill  ⭐ 【172,969 / +1,280】",
+      "summary": "UI UX Pro Max 为编程助手提供设计系统生成器，根据项目需求选配色、字体和布局。开发预约网站时，可以先确定整站的设计规范，再让助手按同一套规则实现服务列表和预约表单。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "id": "google-or-tools",
+      "title": "google/or-tools  ⭐ 【15,297 / +247】",
+      "summary": "OR-Tools 把约束求解、线性规划和车辆路径算法放进同一套工具。为配送车队排路线时，开发者可以用 Python 描述车辆容量、送达时间窗和行驶成本，交给底层求解器安排停靠顺序。",
+      "url": "https://github.com/google/or-tools"
+    },
+    {
+      "id": "kalil0321-reverse-api-engineer",
+      "title": "kalil0321/reverse-api-engineer  ⭐ 【12,851 / +1,377】",
+      "summary": "Reverse API Engineer 让模型读取浏览器保存的 HAR 网络记录，生成带类型的接口客户端。团队为自有网站补集成测试时，可以从实际业务操作中整理请求，减少手写多种语言调用代码的工作。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "id": "anthropics-claude-code-action",
+      "title": "anthropics/claude-code-action  ⭐ 【11,012 / +251】",
+      "summary": "Claude Code Action 把代码问答、评审和修改接入 GitHub 工作流。维护者可以在合并请求评论中点名助手解释改动，也可以给工作流写明检查要求，让它自动审阅新提交。",
+      "url": "https://github.com/anthropics/claude-code-action"
+    },
+    {
+      "id": "thesysdev-openui",
+      "title": "thesysdev/openui  ⭐ 【26,773 / +910】",
+      "summary": "OpenUI 根据应用已有的组件库生成模型提示，客户端收到模型输出的界面描述后可逐步渲染。开发工单助手时，同一份输出能在网页上显示为交互组件，也能在团队聊天工具中显示为原生消息。",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "id": "alibaba-open-code-review",
+      "title": "alibaba/open-code-review  ⭐ 【61,876 / +437】",
+      "summary": "Open Code Review 让模型结合完整文件和仓库搜索结果审查 Git 改动，把意见定位到具体代码行。接手没有近期提交记录的老项目时，也可以按目录逐个检查完整文件。",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "id": "google-gemini-demolab",
+      "title": "google-gemini/demolab  ⭐ 【10,768 / +736】",
+      "summary": "Gemini DemoLab 把调研、前端设计和交互演示整理成可按需加载的智能体技能。制作技术专题页时，可以先让多个助手并行查证一手资料，再把核实过的内容做成可视化图表。",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "id": "future-agi-future-agi",
+      "title": "future-agi/future-agi  ⭐ 【6,468 / +698】",
+      "summary": "Future AGI 记录智能体每次运行的调用步骤，评估结果并标出失败环节。客服团队可以从真实对话提取测试场景，让模拟用户重复提问，比较修改前后同类问题的处理效果。",
+      "url": "https://github.com/future-agi/future-agi"
+    },
+    {
+      "id": "sergebulaev-linkedin-skills",
+      "title": "sergebulaev/linkedin-skills  ⭐ 【7,260 / +214】",
+      "summary": "LinkedIn Skills 为 Claude Code 和 Codex 提供领英写作工具。团队发布技术文章后，可以按作者平时的语气起草帖子、评论和回复，待本人审核通过后再发布。",
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "id": "meta-astryx",
+      "title": "meta/astryx  ⭐ 【37,829 / +230】",
+      "summary": "Astryx 提供带类型的 React 组件和预编译样式，支持品牌主题与深色模式。团队定制后台界面时，可以直接组合组件的内部构件，也可以把单个组件的源码导入项目自行维护。",
+      "url": "https://github.com/meta/astryx"
+    }
+  ]
+}
