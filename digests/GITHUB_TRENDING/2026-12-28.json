@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-28",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "thysrael-horizon",
+      "title": "Thysrael/Horizon  ⭐ 【20,990 / +1,578】",
+      "summary": "Horizon 汇集订阅源和社区讨论，合并重复报道，再按内容类型打分。编排团队早报时，可以让产品快讯解释变化带来的影响，让工程长文提炼能用在项目里的做法。",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge",
+      "title": "0x0funky/agent-sprite-forge  ⭐ 【8,945 / +770】",
+      "summary": "Agent Sprite Forge 把二维游戏美术制作拆成编程助手可调用的技能。开发者用文字描述角色、动作和地图，就能为浏览器游戏原型制作成套素材，并在试玩时检查动作与场景是否协调。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "id": "panniantong-agent-reach",
+      "title": "Panniantong/Agent-Reach  ⭐ 【126,637 / +1,925】",
+      "summary": "Agent Reach 让编程助手读取多个平台的内容，包括视频字幕和播客转写稿。调研一项新技术时，可以让助手从演讲字幕中提取实现细节，再与开发者社区的讨论逐项比对。",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "id": "sergebulaev-linkedin-skills",
+      "title": "sergebulaev/linkedin-skills  ⭐ 【8,030 / +679】",
+      "summary": "LinkedIn Skills 把领英发帖、评论和回复写作整合进编程助手。维护者发布新版后，可以按自己的表达习惯起草更新介绍，再逐条审核给读者的回复，确认后才发布。",
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "id": "google-or-tools",
+      "title": "google/or-tools  ⭐ 【15,942 / +645】",
+      "summary": "OR-Tools 提供约束规划、线性规划和路径优化算法。为仓库设计装箱方案时，可以用 Python 描述货物尺寸和箱体容量，交给底层求解器搜索满足约束且用箱较少的组合。",
+      "url": "https://github.com/google/or-tools"
+    },
+    {
+      "id": "opendatalab-mineru",
+      "title": "opendatalab/MinerU  ⭐ 【87,144 / +962】",
+      "summary": "MinerU 能校正扫描件的倾斜和透视变形，识别正文、表格与公式，导出 Markdown 或结构化数据。将设备手册接入知识库时，可以保留页码和内容块信息，方便从回答回查原图。",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "id": "google-gemini-demolab",
+      "title": "google-gemini/demolab  ⭐ 【11,288 / +505】",
+      "summary": "Gemini DemoLab 把资料调研和前端设计流程封装成可复用的智能体技能。制作交互式技术报告时，可以让多个助手分别检索和核实一手资料，再根据报告内容设计页面布局与动效。",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "id": "openai-whisper",
+      "title": "openai/whisper  ⭐ 【116,273 / +249】",
+      "summary": "Whisper 用特殊标记告诉同一个语音模型要识别语种、转写原话还是翻译。处理多语种访谈时，可以先识别录音语言，再按需要生成原语言文字稿或英文译稿。",
+      "url": "https://github.com/openai/whisper"
+    },
+    {
+      "id": "yushui2022-moltskin-browser",
+      "title": "yushui2022/Moltskin-Browser  ⭐ 【1,138 / +227】",
+      "summary": "Moltskin 是基于 Chromium 的本地浏览器，每个窗口使用独立的配置目录。测试人员在自有应用中并排检查不同角色的界面时，可以把各窗口的浏览数据分开保存。",
+      "url": "https://github.com/yushui2022/Moltskin-Browser"
+    },
+    {
+      "id": "heyputer-everything",
+      "title": "HeyPuter/everything  ⭐ 【14,398 / +1,465】",
+      "summary": "Everything 把电子表格、文档编辑器、演示工具等开源应用放在同一个代码仓库中。团队评估在线办公组件时，可以单独运行某个应用，结合演示页面和源码核对编辑功能。",
+      "url": "https://github.com/HeyPuter/everything"
+    },
+    {
+      "id": "agegr-pi-web",
+      "title": "agegr/pi-web  ⭐ 【9,511 / +196】",
+      "summary": "Pi Web 与本地 pi 编程助手共用配置和会话文件。排查一次代码修改时，可以在浏览器里从较早的消息创建独立会话，尝试另一种实现，同时查看文件差异和上下文用量。",
+      "url": "https://github.com/agegr/pi-web"
+    },
+    {
+      "id": "lusor-ai-lusor",
+      "title": "lusor-ai/lusor  ⭐ 【1,712 / +46】",
+      "summary": "Lusor 让开发者通过脚本或智能体操作真实的苹果和安卓手机。做移动应用回归测试时，可以用固定脚本复现已知流程，遇到界面变化再交给智能体处理，设备可选本地真机或云手机。",
+      "url": "https://github.com/lusor-ai/lusor"
+    }
+  ]
+}
