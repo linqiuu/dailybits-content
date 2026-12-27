@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-27",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "ling-33-flash-indexer",
+      "title": "Ling-3.3-flash 的 4∶1 压缩发生在哪一步？",
+      "summary": "据蚂蚁百灵披露，Ling-3.3-flash 每组安排 7 层 KDA 和 1 层压缩稀疏注意力（CSA）。稀疏注意力要先筛选值得关注的位置，模型在负责筛选的索引器里按 4∶1 压缩序列。以一段 12 万 token 的日志为例，按比例估算，索引器面对的序列约有 3 万个位置。应用仍可提交完整日志。",
+      "insight": "建议在同一份长日志的不同位置分别插入一条已知故障记录，让模型返回错误码和时间戳，逐次比对原文。再固定硬件和并发量，测首字延迟与每秒生成量。索引器序列缩短到四分之一，不能据此推算整次请求快了四倍。",
+      "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash"
+    }
+  ]
+}
