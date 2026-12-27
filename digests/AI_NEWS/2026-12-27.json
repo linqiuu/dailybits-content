@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-27",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "qcsp74eyqq8qx2fomz2ixaruq",
+      "title": "蚂蚁百灵开源 Ling-3.3-flash，原生支持百万 token 上下文",
+      "summary": "蚂蚁百灵发布并开源多模态模型 Ling-3.3-flash。该模型的上下文窗口可容纳 100 万个 token，总参数量约为 5600 亿，激活参数量约为 250 亿。",
+      "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash"
+    },
+    {
+      "id": "nczv80kvj37s3kd3smmzp4cq9",
+      "title": "Addy Osmani 分享用 Claude Code 处理大型任务的 12 条技巧",
+      "summary": "Addy Osmani 建议把启动和测试应用的步骤写成可复用的技能，给 Claude Code 设定完整目标，并让它动手前先提问。验收时，可让独立的子智能体质疑结论，再让 Claude 说明哪些改动最难回滚。文中还提供了适用于桌面端和云端的提示词示例。",
+      "url": "https://x.com/addyosmani/status/2136723307953262903"
+    }
+  ]
+}
