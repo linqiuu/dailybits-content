@@ -861,7 +861,7 @@
       "Specified"
     ],
     "correctAnswer": "B",
-    "explanation": "技术规格栏的名称需要名词 specifications。其余是动词原形、副词和过去分词，不能在此作栏目名称的中心词。"
+    "explanation": "技术规格栏的名称需要名词 specifications。Specify 是动词原形，Specifically 是副词，Specified 是过去分词，都不能在此作栏目名称的中心词。"
   },
   {
     "id": "toeic-practice-w003-d1-03",
@@ -873,7 +873,7 @@
       "Value"
     ],
     "correctAnswer": "B",
-    "explanation": "number of cartons 指箱数，所以填 quantity。其余分别表示来源、频率和金额，都不是箱数。"
+    "explanation": "number of cartons 指箱数，所以填 quantity。Origin 指来源，Frequency 指频率，Value 指订单金额，都不是箱数。"
   },
   {
     "id": "toeic-practice-w003-d1-04",
@@ -957,7 +957,7 @@
       "valid"
     ],
     "correctAnswer": "D",
-    "explanation": "remain 在此为系动词，形容词 valid 描述价格有效。其余是名词、副词和动词，不能在此描述价格状态。"
+    "explanation": "remain 在此为系动词，形容词 valid 描述价格有效。validity 是名词，validly 是副词，validate 是动词，都不能在此描述价格状态。"
   },
   {
     "id": "toeic-practice-w003-d3-01",
@@ -1017,7 +1017,7 @@
       "Therefore"
     ],
     "correctAnswer": "D",
-    "explanation": "报价不含安装费，因此要另留安装预算。Therefore 表结果，其余分别引出让步、相反条件和替代方案，均不符合因果关系。"
+    "explanation": "报价不含安装费，因此要另留安装预算。Therefore 表结果，Nevertheless 表转折，Otherwise 表示否则，Instead 引出替代做法，均不符合这里的因果关系。"
   },
   {
     "id": "toeic-practice-w003-d4-01",
