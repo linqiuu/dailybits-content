@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "ik7fiy5fvsmmbswgnp4yo40tn",
+      "title": "Google DeepMind 开始为 Gemini 部署密码分析防护",
+      "summary": "Google DeepMind 更新了生成式 AI 使用政策，禁止利用模型削弱广泛使用的密码系统的安全性。相关防护已开始在 Carbon 和 Neon 上部署，仍允许开发者借助模型开展后量子密码迁移和软件加固。",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "id": "f8vjtnt0nj67d65oi8j1wfk7q",
+      "title": "Greg Brockman 称 OpenAI 数学仓库公布了完整 BSD 猜想的证明",
+      "summary": "Greg Brockman 转引消息称，OpenAI 的 math 仓库于 12 月 25 日更新，内容包括 Birch 和 Swinnerton-Dyer 猜想完整形式的证明及相关理论进展。该消息未说明证明是否已通过独立评审。",
+      "url": "https://x.com/gdb/status/2137109245749575957"
+    },
+    {
+      "id": "jpn8ed6cf833qc6c9c329g4a9",
+      "title": "Addy Osmani 建议让编程智能体把错误检查提前",
+      "summary": "Addy Osmani 建议，智能体出错后，先找出最早能发现这类问题的环节。例如，漏掉权限校验时，可补写能捕获此类遗漏的测试并接入持续集成。能用类型系统或静态检查规则识别的问题，还可以在运行测试前发现。",
+      "url": "https://x.com/addyosmani/status/2137071457217786299"
+    },
+    {
+      "id": "w9m0euhjf1378mz2wduqduhak",
+      "title": "Boris Cherny 用历史故障检验 Claude Code 生成的检查规则",
+      "summary": "Boris Cherny 分享了一项在 Claude Code 代码库中的试验。他让智能体回顾历史缺陷和回归问题，优先用类型和静态检查规则预防复发。据他估算，智能体运行一夜后生成的规则可防住约 30% 至 40% 的历史故障，低于设定的 90% 目标。",
+      "url": "https://x.com/bcherny/status/2136982002243101156"
+    }
+  ]
+}
