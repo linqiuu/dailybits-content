@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "ga3x7qdwdbj0we6zu7q1yti6g",
+      "title": "字节跳动向受邀企业开放 SeedWorld 世界模型预览版",
+      "summary": "字节跳动 Seed 团队发布 SeedWorld 1.0 Preview。目前仅受邀企业合作伙伴可以试用，其他有意参与的企业可登记加入候补名单。",
+      "url": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83"
+    },
+    {
+      "id": "k9rqtkr4c4kxj6337f2ishzdw",
+      "title": "谷歌披露两款 Gemini 4 模型的代码副本被盗",
+      "summary": "谷歌称，12 月 24 日至 25 日，托管 Gemini 模型的独立云端测试环境遭入侵。攻击者获取了两款已公开模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "id": "k55eqka5lifst04fhybptbqcy",
+      "title": "Manus 公开跨任务模型评估方法",
+      "summary": "Manus 将深度研究、网站开发、数据分析等六类任务拆成多个独立维度，分别设置指标并由智能体自动评判。团队还用经过匿名化处理的生产数据，检验这些指标能否反映模型在实际使用中的表现。",
+      "url": "https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks"
+    },
+    {
+      "id": "k8hn8oclherk5nylat44sszat",
+      "title": "Anthropic 就 Claude 应用的设备指纹检测致歉",
+      "summary": "Anthropic 的 Addy Osmani 承认，反欺诈检测代码采集信息的范围超出必要限度，测试也缺乏透明度。该功能已对所有用户关闭。公司表示将加强发布前的变更审查，并提高反欺诈测试的透明度。",
+      "url": "https://x.com/addyosmani/status/2137782466043654191"
+    },
+    {
+      "id": "f9bqpycre6kmwidi69uyb7nb5",
+      "title": "数字生命卡兹克分享团队如何用 AI 辅助制作短视频",
+      "summary": "团队从脚本设计和粗剪讲起，介绍如何制作 AI 视频素材、用代码实现动态效果，以及怎样在精剪和配乐阶段将这些素材整合成片。",
+      "url": "https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ"
+    },
+    {
+      "id": "c06cywlt7okar4np0pzwc8w8x",
+      "title": "日媒称 DeepSeek 等企业深化与华为昇腾的技术合作",
+      "summary": "据《日经中文网》报道，DeepSeek、月之暗面和稀宇科技等企业正围绕华为昇腾芯片开展技术共享。报道称，DeepSeek 在训练 V4.1 Flash 时同时使用了英伟达和华为的芯片。",
+      "url": "https://www.ithome.com/1/049/101.htm"
+    }
+  ]
+}
