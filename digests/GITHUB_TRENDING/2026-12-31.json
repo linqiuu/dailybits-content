@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-31",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "cursor-plugins",
+      "title": "cursor/plugins  ⭐ 【32,610 / +2,631】",
+      "summary": "Cursor 官方把每个插件放在独立目录，用清单声明插件信息。想让编程助手记住团队约定时，持续学习插件可以从会话记录中筛选重要结论，逐步更新 AGENTS.md。",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge",
+      "title": "0x0funky/agent-sprite-forge  ⭐ 【14,735 / +2,252】",
+      "summary": "这套技能让编程智能体根据文字描述制作二维游戏角色、动作和地图。做浏览器游戏原型时，可以先生成主角的整套动作，再放进可玩的场景里检查动画衔接。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "id": "mattpocock-skills",
+      "title": "mattpocock/skills  ⭐ 【362,351 / +1,703】",
+      "summary": "这套工程技能把开发流程拆成可单独选用的小任务。团队想保留自己的工作方式时，可以将技能文件复制到项目中按需修改，也可以用插件安装并自动接收更新。",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "id": "openbmb-voxcpm",
+      "title": "OpenBMB/VoxCPM  ⭐ 【46,671 / +487】",
+      "summary": "VoxCPM 用自回归扩散架构直接生成连续的语音表示，省去把语音编码成离散符号的步骤。制作多语言旁白时，可以用文字描述设计音色，也可以提供参考语音。",
+      "url": "https://github.com/OpenBMB/VoxCPM"
+    },
+    {
+      "id": "pbakaus-impeccable",
+      "title": "pbakaus/impeccable  ⭐ 【133,977 / +1,077】",
+      "summary": "这套界面设计技能让编程助手在生成页面后继续审视视觉层次和设计细节。改版已有网站时，可以先让助手评析当前界面，再调整版式，最后对改动后的页面做审查。",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "id": "bittersecurity-decepticon",
+      "title": "BitterSecurity/Decepticon  ⭐ 【32,047 / +2,028】",
+      "summary": "Decepticon 是面向安全团队的智能体项目。核对开源版本的交付范围时，需要区分正式版与主分支的开发进度。当前发行版提供终端界面，桌面客户端仍未发布。",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "id": "infiniflow-ragflow",
+      "title": "infiniflow/ragflow  ⭐ 【97,195 / +626】",
+      "summary": "RAGFlow 将文档解析、检索和智能体工作流结合起来。为产品文档搭建问答系统时，可以通过站点地图导入网页，再把知识库内容组织成维基、图谱或时间线。",
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "id": "thisnick-agent-wechat",
+      "title": "thisnick/agent-wechat  ⭐ 【5,774 / +978】",
+      "summary": "Agent WeChat 作者已暂停开发，移除发行版下载，并暂停处理问题和合并请求。作者称部分用户在 12 月 27 日反馈账号受限，公告没有说明具体原因或恢复时间。",
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "id": "coreyhaines31-marketingskills",
+      "title": "coreyhaines31/marketingskills  ⭐ 【69,905 / +409】",
+      "summary": "这套营销技能把文案撰写、搜索引擎优化、转化率优化和数据分析拆成独立任务。准备上线产品落地页时，可让编程助手先检查页面文案，再规划如何跟踪用户转化。",
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "id": "opendatalab-mineru",
+      "title": "opendatalab/MinerU  ⭐ 【89,686 / +487】",
+      "summary": "MinerU 将扫描件、办公文档和网页转为 Markdown 或结构化 JSON，分别提取表格、公式和插图。处理长篇技术报告时，可以分段读取，并将引用定位到原页或具体内容块。",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "title": "firecrawl/firecrawl  ⭐ 【226,364 / +504】",
+      "summary": "Firecrawl 能把网页转成适合智能体读取的 Markdown。为桌面助手接入网页资料时，本地版提供 MCP 服务和本机接口，云端版还可搜索网页并查询公司披露文件等资料。",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "id": "obra-superpowers",
+      "title": "obra/superpowers  ⭐ 【346,103 / +580】",
+      "summary": "Superpowers 用一组可组合的技能引导编程智能体先澄清需求，分段展示设计，等用户确认后再拆解实施计划。开发涉及多个模块的功能时，可以在动手改代码前逐项确认范围。",
+      "url": "https://github.com/obra/superpowers"
+    }
+  ]
+}
