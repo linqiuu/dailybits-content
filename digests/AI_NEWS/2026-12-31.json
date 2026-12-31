@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "z8lm7o7bg4mrtkf71o04uf91n",
+      "title": "阿里发布 Qwen-Image-3.5，单次可用 10 张参考图生成或编辑图像",
+      "summary": "Qwen-Image-3.5 支持根据文字或图片生成图像，也能连续多轮修改同一张图。模型可直接生成带透明通道的 RGBA 图像，并在画面中渲染数十种语言的文字。团队展示了对同一角色连续换装 500 次的编辑案例。",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+    },
+    {
+      "id": "dg6k2mbxim94urdp4dbep230k",
+      "title": "纽约时报称 SpaceX 曾用 Claude 的回答训练 Grok",
+      "summary": "据 The Decoder 转述《纽约时报》的调查，SpaceX 团队曾用一年多时间对比 Grok 和 Claude 的回答，有时直接将 Claude 的回复用于训练 Grok。报道称，Anthropic 高管提出异议后，SpaceX 切断了相关访问，并叫停了涉及数百人的训练项目。",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+    },
+    {
+      "id": "zlwrepw8293fqyoxp0jnn5ywr",
+      "title": "Redwood Research 分析训练技术泄露会如何影响模型追赶速度",
+      "summary": "研究团队假设模型权重没有泄露，分别估算代码、数据处理流程和算法经验外泄对追赶时间的影响。在其设定的严重泄露情景中，追赶方可能只需数月就能赶上，长期差距也接近于零。这些是情景估算，并非实际观测结果。",
+      "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the"
+    },
+    {
+      "id": "tvbzozjbetq1x5qccrsou9myx",
+      "title": "面壁智能开源全双工多模态模型 MiniCPM-o 5.5",
+      "summary": "MiniCPM-o 5.5 采用混合专家架构，总参数量为 350 亿，每个词元激活约 30 亿参数。模型在输出语音时仍能接收实时音视频输入，并把推理和工具调用纳入同一交互过程。",
+      "url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw"
+    },
+    {
+      "id": "mzti8kcgslisw4ahi68natth8",
+      "title": "蚂蚁发布千亿参数视觉语言模型 LLaDA3.0-Air-Preview",
+      "summary": "这款模型采用 Self-Spec 自投机解码技术。模型先用块扩散并行生成一组候选词元，再通过一次自回归计算验证候选结果，起草和验证由同一模型完成，无需另配草稿模型。",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+    },
+    {
+      "id": "m4i6sdwo9kool7dr5cmnz7uim",
+      "title": "Kimi K3.2 Flash 上线 Fireworks 无服务器推理服务",
+      "summary": "开发者可以通过 Fireworks 的托管服务调用月之暗面的 Kimi K3.2 Flash。该模型支持百万词元的上下文窗口，可接收文本和图像输入，也支持调用外部工具。",
+      "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/"
+    }
+  ]
+}
