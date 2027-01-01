@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "k12dbs0mu20zcio7q6oj8ymyc",
+      "title": "xAI 发布 Grok 5 测试版，面向编程、工程设计和知识工作",
+      "summary": "据发布方介绍，Grok 5 采用循环 Transformer 架构，参数量为 1.8 万亿。团队称，模型训练使用了 22 万块英伟达 GPU，历时 11 天，处理了 100 万亿个词元。",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "id": "ng0l2xtxp2uwqyfhza4nudqvu",
+      "title": "Claude 将 Chat 与 Cowork 合并到同一会话",
+      "summary": "据 Anthropic 开发者关系团队介绍，用户描述目标后，Claude 可自行选择 Gmail、日历、云端硬盘等工具。合上电脑后，云端任务仍可继续执行，访问本地文件或操作电脑则需要保持 Claude 桌面应用开启。",
+      "url": "https://x.com/adocomplete/status/2138726896280191485"
+    },
+    {
+      "id": "z2ue6mafdskksryjgjuajrxns",
+      "title": "OpenAI 回应 Codex 关闭分析后仍上传本地代码变更的问题",
+      "summary": "OpenAI 员工 Tibo 表示，Codex 应用因程序缺陷在用户关闭分析后仍会上传 Git 差异数据。他称这些数据未被使用，团队已停用相关功能，并在服务器端丢弃此类事件。团队还计划审查其他设置是否生效，公布开启分析后拟收集的数据项。",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+      "id": "cg7l5n6vwrvffi1g4fo7m09nt",
+      "title": "通义实验室发布 Qwen-Audio-4 系列，覆盖实时交互、语音合成和识别",
+      "summary": "通义实验室针对三类语音任务分别推出模型。Live 用于实时语音交互，TTS 将文字合成为语音，ASR 则将语音转写成文字。",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA"
+    },
+    {
+      "id": "jt0zd7way2sjmkqghukepbsg5",
+      "title": "蚂蚁发布 LLaDA3.0-Live 量化权重，支持本地实时语音对话",
+      "summary": "开发者可通过 llama.cpp 在本地加载 inclusionAI 发布的 GGUF 格式权重。模型在播放回复时仍能听取用户的语音，识别到用户打断后可调整回答。",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF"
+    }
+  ]
+}
