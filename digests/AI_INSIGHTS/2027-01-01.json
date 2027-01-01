@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-01",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "llada-live-duplex-interruption",
+      "title": "语音助手边说边听，怎么分辨“嗯”和“等一下”？",
+      "summary": "LLaDA3.0-Live 的本地 GGUF 版把输入语音按 400 毫秒分块，编码时最多参考此前 8 个音频块。Talker 一边合成已生成的回复，Thinker 一边继续接收语音，判断该说还是该听。比如助手讲故事时，你说“嗯”，它可以接着讲。你说“等一下，主角换成兔子”，它可以停下并按新要求改讲。",
+      "insight": "建议在同一段播报的相同位置分别插入简短附和和改口请求，统计附和时的误停率、改口后的停播延迟，再检查下一句是否采纳新要求。400 毫秒是输入分块长度，实际停播还受推理耗时和播放缓冲影响，需从用户开口量到扬声器停声。",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF"
+    }
+  ]
+}
