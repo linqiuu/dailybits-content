@@ -670,5 +670,173 @@
     ],
     "correctAnswer": "B",
     "explanation": "dispatched 只确认已发出，due to go out 说明预计发货时间，无法据此承诺到货。balance 指余货，at no extra charge 排除了另收分批费。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d1-01",
+    "content": "讲师写道 “The workshop starts at 4 p.m. your time, which is 3 p.m. here.” 收件人要按自己的当地时间参加，应几点上线才能正好赶上开场？",
+    "options": [
+      "下午三点",
+      "下午五点",
+      "下午四点",
+      "凌晨四点"
+    ],
+    "correctAnswer": "C",
+    "explanation": "your time 指收件人的当地时间，4 p.m. 是下午四点。三点是讲师当地时间，再加一小时会重复换算，凌晨四点则应写成 4 a.m.。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d1-02",
+    "content": "外部讲师的邮件只写了上午十点。你想礼貌询问时区，既不推定城市也不要求改时间。哪句最合适？",
+    "options": [
+      "Could you let me know which time zone you mean by 10 a.m.?",
+      "Could we switch to 10 a.m. Tokyo time?",
+      "Thanks for confirming 10 a.m. London time.",
+      "Could you tell me how long the 10 a.m. session lasts?"
+    ],
+    "correctAnswer": "A",
+    "explanation": "which time zone 直接询问缺失的信息。switch to 提议改时间，Thanks for confirming 把伦敦时间当成已确认的事实，how long 问的是时长。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d2-01",
+    "content": "主持人说 “Let's bring this Wednesday's class forward by 30 minutes. All future classes will stay at noon.” 原来每周三中午十二点开课，本周和下周分别几点开始？",
+    "options": [
+      "本周 12:30，下周 12:00",
+      "本周和下周均为 11:30",
+      "本周 12:00，下周 11:30",
+      "本周 11:30，下周 12:00"
+    ],
+    "correctAnswer": "D",
+    "explanation": "bring forward 表示提前，十二点减半小时是十一点半，十二点半是推迟。this Wednesday 限定本周，未来仍在中午，所以下周不提前。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d2-02",
+    "content": "你想征求参会人意见，提议从下周起把每一场培训从下午两点推迟到三点。哪句同时说清了生效时间和适用范围？",
+    "options": [
+      "Could we move just next week's session from 2 to 3 p.m.?",
+      "Would it work for everyone if we moved all sessions from 2 to 3 p.m. starting next week?",
+      "Could we move all sessions from 3 to 2 p.m. starting next week?",
+      "Would it work to start at 3 p.m. this week only?"
+    ],
+    "correctAnswer": "B",
+    "explanation": "all sessions 配合 starting next week 覆盖从下周起的每一场。just next week's session 和 this week only 都只改一场，from 3 to 2 则把调整方向说反了。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d3-01",
+    "content": "会务系统中每人只有一种回复状态。报告写着 “Of the 32 invitees, 21 accepted and four declined. Everyone else has yet to respond.” 尚未回复的有几人？",
+    "options": [
+      "7 人",
+      "11 人",
+      "4 人",
+      "25 人"
+    ],
+    "correctAnswer": "A",
+    "explanation": "32 减去已接受的 21 人和已拒绝的 4 人，剩 7 人。11 人包括已拒绝者，4 人是拒绝人数，25 人是已回复总数。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d3-02",
+    "content": "培训尚未开始。三人选择了 Tentative（暂定参加），另两人没回复。哪句汇报准确且不揣测对方动机？",
+    "options": [
+      "Three people have confirmed, and two haven't responded yet.",
+      "Three people are undecided, and two have declined.",
+      "Three people have tentatively accepted, and two are ignoring us.",
+      "Three people have tentatively accepted, and two haven't responded yet."
+    ],
+    "correctAnswer": "D",
+    "explanation": "tentatively accepted 保留了暂定性质，confirmed 说得太肯定。未回复不能记为 declined，也没有证据说对方在故意忽视我们，即 ignoring us。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d4-01",
+    "content": "邀请里写 “Tuesday, 18:30 UTC”。台北时间为 UTC 加 8 小时。台北同事的日历应显示哪个开始时间？",
+    "options": [
+      "周二 02:30",
+      "周二 10:30",
+      "周三 02:30",
+      "周三 18:30"
+    ],
+    "correctAnswer": "C",
+    "explanation": "18:30 加 8 小时跨过午夜，得到次日 02:30。周二 02:30 漏了换日，10:30 用了减法，周三 18:30 则整整加了一天。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d4-02",
+    "content": "两地日历显示的开课日期不同。你想邀请对方一起比较同一时区下的开始时间，暂不修改日程。哪句合适？",
+    "options": [
+      "Could you move your session to the date on my screen?",
+      "Could we compare both start times in UTC before changing anything?",
+      "Shall we compare the lengths of the two sessions in minutes?",
+      "Could we change both start times to noon local time?"
+    ],
+    "correctAnswer": "B",
+    "explanation": "compare both start times in UTC 统一了比较基准，before changing anything 表明先核对。move 和 change 都要求改动日程，lengths 比较的则是时长。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d5-01",
+    "content": "Rae 对 Ben 说 “Please email the trainers on my behalf and cc Jo.” 按要求，谁负责发送，谁应出现在抄送栏？",
+    "options": [
+      "Rae 发送，Jo 收到抄送",
+      "Ben 发送，Rae 收到抄送",
+      "Jo 发送，Ben 收到抄送",
+      "Ben 发送，Jo 收到抄送"
+    ],
+    "correctAnswer": "D",
+    "explanation": "请求的执行人是 Ben，on my behalf 表示代表 Rae，并未让 Rae 亲自发送或收取抄送。cc Jo 指定 Jo 为抄送人，没让 Jo 发信。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d5-02",
+    "content": "请同事代发培训提醒。哪项能正确补全 “Would you mind ___ the reminder on my behalf?”",
+    "options": [
+      "sending",
+      "to send",
+      "send",
+      "sent"
+    ],
+    "correctAnswer": "A",
+    "explanation": "mind 表示介意做某事时接动名词 sending。to send 是不定式，send 是原形，sent 是过去式或过去分词，都不能直接填在这里。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d6-01",
+    "content": "合同写明 “Cancellations are free with at least 24 hours' notice. Otherwise, the full fee applies.” 课程周四 15:00 开始，对方在同一时区周三 15:00 收到通知。按此条款如何计费？",
+    "options": [
+      "全额收费，必须超过 24 小时",
+      "收一半，恰好卡在截止点",
+      "免费，恰好达到时限",
+      "全额收费，因为没有提前两天"
+    ],
+    "correctAnswer": "C",
+    "explanation": "相隔正好 24 小时，满足 at least 的下限。条款没有要求超过 24 小时或提前两天，也没有半价档。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d6-02",
+    "content": "你想先问培训机构最迟何时通知才能免费取消，暂时保留预约。哪句最符合意图？",
+    "options": [
+      "Please cancel our booking at no charge.",
+      "How much notice would you need for us to cancel at no charge?",
+      "How much do you charge for a late cancellation?",
+      "Could you waive the fee for the class we canceled?"
+    ],
+    "correctAnswer": "B",
+    "explanation": "How much notice 问提前量，at no charge 指明免费条件。Please cancel 会发出取消指令，How much do you charge 问金额，waive the fee for the class we canceled 则预设已经取消。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d7-01",
+    "content": "周复习：课程在周五 02:00 UTC 开始，免费取消须至少提前 48 小时通知。上海时间为 UTC 加 8 小时。对方最迟应在上海时间何时收到通知才能免费取消？",
+    "options": [
+      "周三 02:00",
+      "周四 10:00",
+      "周二 18:00",
+      "周三 10:00"
+    ],
+    "correctAnswer": "D",
+    "explanation": "开课时刻是上海周五 10:00，回推 48 小时即周三 10:00。周三 02:00 没换时区，周二 18:00 把时差减反了，两者都早于最晚时点。周四 10:00 只提前了一天。"
+  },
+  {
+    "id": "workplace-english-practice-w005-d7-02",
+    "content": "周复习：本周五一场已取消，后续各场照旧。你要请搭档代你通知讲师并抄送你。哪句完整传达了安排？",
+    "options": [
+      "Could you email the trainers on my behalf and cc me? Only this Friday's class has been canceled.",
+      "Could you email the trainers on my behalf and cc me? All Friday classes have been canceled.",
+      "Could you email the trainers on my behalf and cc me? This Friday's class may be canceled.",
+      "I'll email the trainers and cc you. Only this Friday's class has been canceled."
+    ],
+    "correctAnswer": "A",
+    "explanation": "Only this Friday's class 限定单场，has been canceled 确认已取消。All Friday classes 扩大了范围，may be canceled 仍未确定。I'll email ... and cc you 把发信人和抄送对象对调了。"
   }
 ]

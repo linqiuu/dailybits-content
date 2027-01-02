@@ -110,5 +110,33 @@
   {
     "id": "workplace-english-w004-d7-01",
     "content": "### 复习 · 核对分批订单还有多少未发\n\n**A**　The order was for 20 boxes of six. Has the whole order shipped?\n\n订单是 20 箱，每箱 6 个。全部发出了吗？\n\n**B**　We've shipped 72 filters so far. The remaining eight boxes are due to go out on Friday.\n\n目前已发出 72 个滤芯。剩余 8 箱预计周五发出。\n\n**换个说法与语气**　对外说明计划时可用 We expect to ship the rest on Friday.（我们预计周五发出余货。）语气比 We guarantee delivery by Friday.（我们保证最迟周五送达。）更审慎。发出和送达也是两个时间点。"
+  },
+  {
+    "id": "workplace-english-w005-d1-01",
+    "content": "### 邮件 · 注明培训时间的时区\n\n**A**　Could you confirm which time zone the 9 a.m. start time is in?\n\n能否确认一下，上午九点开课用的是哪个时区？\n\n**B**　That's 9 a.m. in Singapore, so it'll be 10 a.m. in Tokyo.\n\n指的是新加坡时间上午九点，也就是东京时间上午十点。\n\n**换个说法与语气**　熟悉的同事之间可简短地问 Whose local time is that?（那是按谁的当地时间算的？）给外部讲师写信时用 Could you confirm ... 更客气，也方便对方直接核对具体时间。"
+  },
+  {
+    "id": "workplace-english-w005-d2-01",
+    "content": "### 会议 · 只调整其中一场\n\n**A**　Could we move just next Tuesday's session back an hour, from two to three?\n\n能否只把下周二那一场从两点推迟一小时到三点？\n\n**B**　That works for me. Let's leave the rest of the series as it is.\n\n我没问题。其余各场照旧吧。\n\n**换个说法与语气**　提议时可说 How about starting an hour later next Tuesday?（下周二晚一小时开始怎么样？）比直接说 Move it back an hour. 更有商量余地。说出新旧时间能避免听反方向。"
+  },
+  {
+    "id": "workplace-english-w005-d3-01",
+    "content": "### 汇报 · 区分未回复和拒绝\n\n**A**　How many people have declined the invitation?\n\n有多少人拒绝了邀请？\n\n**B**　Two have declined. We're still waiting to hear back from six others.\n\n两人已拒绝，另有六人还没回复。\n\n**换个说法与语气**　简报可写 Six responses are still pending.（还有六人未回复。）比 Six people haven't bothered to reply. 更中性，后者带有嫌对方懒得回复的意味。"
+  },
+  {
+    "id": "workplace-english-w005-d4-01",
+    "content": "### 技术沟通 · 同一时刻显示为不同日期\n\n**A**　My calendar shows Friday, but the trainer's says Thursday. Are we looking at different sessions?\n\n我的日历显示周五，讲师那边显示周四。我们看到的是不同场次吗？\n\n**B**　It's the same session. Thursday at 5 p.m. UTC is Friday at 1 a.m. in Shanghai.\n\n是同一场。周四协调世界时下午五点对应上海时间周五凌晨一点。\n\n**换个说法与语气**　一起排查时可以说 Shall we compare the start times in UTC?（我们用协调世界时核对一下开始时间好吗？）比 Check your settings.（检查一下你的设置。）更委婉。上海时间比 UTC 快八小时，换算时别漏掉日期。"
+  },
+  {
+    "id": "workplace-english-w005-d5-01",
+    "content": "### 协作 · 请同事代发邀请并抄送自己\n\n**A**　Would you mind sending the revised invitation on my behalf and copying me in?\n\n能麻烦你代我发出更新后的邀请，并抄送我吗？\n\n**B**　Of course. I'll put you on cc so you have a copy.\n\n当然可以。我会把你放进抄送栏，这样你也能收到一份。\n\n**换个说法与语气**　同事间说 Can you cc me on the email?（邮件能抄送我吗？）很自然。Would you mind 后接动词的 ing 形式，语气更客气。on my behalf 说明代表谁，抄送要另行说清。"
+  },
+  {
+    "id": "workplace-english-w005-d6-01",
+    "content": "### 商务交流 · 问清免费取消的期限\n\n**A**　How much notice do you need if we want to cancel without a fee?\n\n如果想免费取消，我们需要提前多久通知？\n\n**B**　We need at least 48 hours' notice. After that cutoff, we charge half the session fee.\n\n我们需要至少提前四十八小时收到通知。过了截止时间，就收取该场费用的一半。\n\n**换个说法与语气**　正式邮件可写 Could you clarify your cancellation policy?（能否说明一下贵方的取消政策？）语气客气，问的范围也更广。at least 包含恰好达到时限的情况。"
+  },
+  {
+    "id": "workplace-english-w005-d7-01",
+    "content": "### 复习 · 取消单场并核对通知时间\n\n**A**　If we cancel this Friday's class now, will the fee apply? It's Wednesday at 8 a.m. here in Seoul.\n\n如果现在取消本周五的课，会收费吗？首尔这边现在是周三上午八点。\n\n**B**　No. The class starts at 9 a.m. Seoul time on Friday, and we only need 48 hours' notice. The other classes will go ahead as planned.\n\n不会。课程在首尔时间周五上午九点开始，只需提前四十八小时通知。其他课照常进行。\n\n**换个说法与语气**　这里提前了四十九小时。向对方正式确认时可用 Would you please confirm that only this Friday's class has been canceled?（烦请确认是否只取消了本周五的课。）比 Cancel Friday's class. 更客气，也把核实状态和下达指令区分开了。"
   }
 ]
