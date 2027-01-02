@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-02",
+  "channel": "GITHUB_TRENDING",
+  "status": "published",
+  "items": [
+    {
+      "id": "physicsdolphin-nv-uefi-unlocker",
+      "title": "physicsdolphin/nv-uefi-unlocker  ⭐ 【9,524 / +1,568】",
+      "summary": "这个项目研究部分 GeForce 显卡被禁用的计算单元能否恢复。作者以采用 TU106 芯片的特定 GTX 1650 为例，记录了计算单元数量和实测吞吐量的变化，结果不能直接推广到同名显卡的其他版本。",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "id": "mattpocock-skills",
+      "title": "mattpocock/skills  ⭐ 【364,786 / +1,052】",
+      "summary": "这套面向编程助手的工程技能可以单独选用和组合。团队若要按内部开发流程修改技能，可把可编辑文件放进项目自行维护，插件版则会自动跟进上游更新。",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "title": "firecrawl/firecrawl  ⭐ 【228,319 / +912】",
+      "summary": "Firecrawl 把网页正文整理成 Markdown，并通过本地接口和 MCP 服务提供给智能体。做资料检索时，本地版可读取指定网页，云端版还支持搜索和查询企业披露文件。",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "id": "t8y2-motty",
+      "title": "t8y2/motty  ⭐ 【6,893 / +160】",
+      "summary": "Motty 把 SSH 终端、SFTP 文件面板、端口转发和远程桌面放进同一窗口。排查部署问题时，可以一边跟踪日志，一边查看远端配置，并让助手读取当前终端内容。",
+      "url": "https://github.com/t8y2/motty"
+    },
+    {
+      "id": "alexsjones-llmfit",
+      "title": "AlexsJones/llmfit  ⭐ 【42,459 / +37】",
+      "summary": "llmfit 根据处理器、内存和显存评估本机能运行哪些模型及量化版本。规划集群部署时，它还能读取 Kubernetes 或 Ray 的资源信息，按现有 GPU 条件给同系列模型排序。",
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "id": "openbmb-minicpm-o",
+      "title": "OpenBMB/MiniCPM-o  ⭐ 【28,365 / +365】",
+      "summary": "MiniCPM-o 5.5 通过时分复用，在同一时间线上交替处理实时音视频、语音输出、推理与工具调用。用于视频助手时，即使外部工具还没返回，模型也能继续观察画面并与用户交谈。",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "id": "keygraphhq-shannon",
+      "title": "KeygraphHQ/shannon  ⭐ 【56,449 / +450】",
+      "summary": "Shannon 是面向 Web 应用和接口的自动化安全评估项目。它区分代码分析发现的潜在风险和经过验证的问题，报告只收录后者，因此报告为空也不能证明应用没有风险。",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "id": "soxoj-maigret",
+      "title": "soxoj/maigret  ⭐ 【43,742 / +683】",
+      "summary": "Maigret 根据用户名汇总多个网站的公开账号资料。核对个人在不同平台留下的公开信息时，可以看到哪些页面使用了相同名称，但同名账号可能分属不同的人。",
+      "url": "https://github.com/soxoj/maigret"
+    },
+    {
+      "id": "google-osv-scanner",
+      "title": "google/osv-scanner  ⭐ 【12,623 / +160】",
+      "summary": "Google 的 OSV-Scanner 将项目依赖清单与 OSV 数据库中的已知安全公告匹配。维护同时使用 npm、pip 和 Maven 的代码库时，可用同一命令行工具核对受影响的依赖版本。",
+      "url": "https://github.com/google/osv-scanner"
+    },
+    {
+      "id": "ladybirdbrowser-ladybird",
+      "title": "LadybirdBrowser/ladybird  ⭐ 【73,603 / +168】",
+      "summary": "Ladybird 自行实现基于网页标准的浏览器引擎，把不同站点的文档放进独立的沙箱渲染进程，网络和图片解码另由辅助进程处理。它仍处于早期测试阶段，部分网站可能无法正常显示。",
+      "url": "https://github.com/LadybirdBrowser/ladybird"
+    },
+    {
+      "id": "unslothai-unsloth",
+      "title": "unslothai/unsloth  ⭐ 【86,587 / +244】",
+      "summary": "Unsloth 把本地模型运行和训练放进桌面应用，支持多块 GPU 和多种硬件后端。团队在不同操作系统上试验模型时，可用同一套工具处理 GGUF 等格式，也能通过容器部署。",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "id": "huggingface-speech-to-speech",
+      "title": "huggingface/speech-to-speech  ⭐ 【14,743 / +225】",
+      "summary": "这套本地语音助手把语音活动检测、识别、对话和语音合成拆成可替换的模块。服务端兼容 OpenAI 实时协议，已有语音应用可改连本机，再分别测试更换识别或合成模型的效果。",
+      "url": "https://github.com/huggingface/speech-to-speech"
+    }
+  ]
+}
