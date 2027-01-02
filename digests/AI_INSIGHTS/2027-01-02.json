@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-02",
+  "channel": "AI_INSIGHTS",
+  "status": "published",
+  "items": [
+    {
+      "id": "llmfit-tensor-parallel-heads",
+      "title": "模型预计占用 343.3 GB，为什么 360 GB 显存仍排不下？",
+      "summary": "llmfit 在规划张量并行时，会检查注意力头能否均分给各个并行分片。官方示例中，三个节点共有 360 GB 显存，按 8192 个词元的上下文估算，模型只需 343.3 GB。但 128 个注意力头无法均分成 3 份，分片更少的方案和每个节点承载一个流水线阶段的方案也都放不下，因此工具拒绝了这次部署布局。",
+      "insight": "建议先查看 llmfit 输出中的 layout_refusal，再调整并行度。比如 128 能被 4 整除，若有四张可用卡，可继续核对每卡显存和键值头的分配，再用目标上下文长度试跑。工具只覆盖部分布局，拒绝某个方案不能证明整个集群都跑不了该模型。",
+      "url": "https://github.com/AlexsJones/llmfit/blob/main/docs/cluster.md"
+    }
+  ]
+}
