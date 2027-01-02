@@ -1678,5 +1678,425 @@
     ],
     "correctAnswer": "A",
     "explanation": "培训 9 点开始，持续 60 分钟，10 点结束，再过 15 分钟是 10:15。8:45 是报到时间，9 点和 10 点分别是培训起止时间。"
+  },
+  {
+    "id": "toeic-practice-w005-d1-01",
+    "content": "Part 5\n\nThe museum's ___ year runs from July through June.",
+    "options": [
+      "fiscally",
+      "finances",
+      "fiscal",
+      "financially"
+    ],
+    "correctAnswer": "C",
+    "explanation": "fiscal year 指会计年度，需用形容词 fiscal 修饰 year。副词 fiscally 不能这样修饰名词，finances 表示财务状况，financially 也只能作副词。"
+  },
+  {
+    "id": "toeic-practice-w005-d1-02",
+    "content": "Part 5\n\nThe committee approved an additional ___ of $900 for safety training.",
+    "options": [
+      "allocation",
+      "allocated",
+      "allocating",
+      "allocate"
+    ],
+    "correctAnswer": "A",
+    "explanation": "an additional 后需要表示一笔拨款的可数名词 allocation。allocate 是动词，allocated 通常修饰名词，allocating 表示分配的过程，不能表示这一笔拨款。"
+  },
+  {
+    "id": "toeic-practice-w005-d1-03",
+    "content": "Part 5\n\nTo limit costs, the board has imposed a ___ of $80 per night on hotel spending.",
+    "options": [
+      "receipt",
+      "refund",
+      "profit",
+      "ceiling"
+    ],
+    "correctAnswer": "D",
+    "explanation": "impose a ceiling on 表示对某项支出设上限，符合 limit costs。refund 是退款，receipt 是收据，profit 是利润，都不表示限额。"
+  },
+  {
+    "id": "toeic-practice-w005-d1-04",
+    "content": "Part 5\n\nUnder the new rules, total printing costs must not ___ $600 per month.",
+    "options": [
+      "excessive",
+      "exceed",
+      "excess",
+      "excessively"
+    ],
+    "correctAnswer": "B",
+    "explanation": "must not 后需接动词原形 exceed，直接接限额。excess 作名词表示超额部分，excessive 和 excessively 分别是形容词和副词。"
+  },
+  {
+    "id": "toeic-practice-w005-d1-05",
+    "content": "Part 5\n\nTo cover unexpected repairs, the shop keeps a small cash ___ in a separate account.",
+    "options": [
+      "reserve",
+      "reserves",
+      "reserving",
+      "reserved"
+    ],
+    "correctAnswer": "A",
+    "explanation": "a small cash reserve 指一笔小额现金储备。a 排除复数 reserves，reserved 和 reserving 无法充当表示储备金的名词中心词。"
+  },
+  {
+    "id": "toeic-practice-w005-d2-01",
+    "content": "Part 5\n\nAfter the deposit was applied, the remaining balance of the two orders ___ $470.",
+    "options": [
+      "have been",
+      "are",
+      "were",
+      "was"
+    ],
+    "correctAnswer": "D",
+    "explanation": "主语中心词 balance 是单数，of the two orders 只作修饰。过去的结算结果用 was，were、have been 和 are 均与单数主语不符。"
+  },
+  {
+    "id": "toeic-practice-w005-d2-02",
+    "content": "Part 5\n\nThe revised agreement specifies that payment is due ___ September 18.",
+    "options": [
+      "during",
+      "at",
+      "on",
+      "in"
+    ],
+    "correctAnswer": "C",
+    "explanation": "具体日期前用 on。at 常接时刻，in 可接月份，during 表示在某段期间内，均不适合此处的单个日期。"
+  },
+  {
+    "id": "toeic-practice-w005-d2-03",
+    "content": "Part 5\n\nPlease pay any ___ charges before closing your account.",
+    "options": [
+      "outstand",
+      "outstanding",
+      "outstandingly",
+      "outstood"
+    ],
+    "correctAnswer": "B",
+    "explanation": "outstanding charges 指尚未结清的费用。outstandingly 是副词，outstand 和 outstood 是动词形式，均不表示费用待付。"
+  },
+  {
+    "id": "toeic-practice-w005-d2-04",
+    "content": "Part 5\n\nThe rent was due ten days ago and is still unpaid, so it is now ten days ___.",
+    "options": [
+      "ahead of schedule",
+      "early",
+      "in advance",
+      "overdue"
+    ],
+    "correctAnswer": "D",
+    "explanation": "due ten days ago 加上 still unpaid 表明已逾期十天。early、in advance 和 ahead of schedule 都表示提前，与到期未付矛盾。"
+  },
+  {
+    "id": "toeic-practice-w005-d2-05",
+    "content": "Part 5\n\nUnless the client ___ by noon tomorrow, we will send a payment reminder.",
+    "options": [
+      "pays",
+      "paying",
+      "will pay",
+      "has pay"
+    ],
+    "correctAnswer": "A",
+    "explanation": "unless 引导的条件从句用一般现在时表示将来的付款条件，client 是单数，故用 pays。will pay 不符合这里的普通条件表达，paying 缺少谓语助动词，has 构成完成时需接 paid，不能接 pay。"
+  },
+  {
+    "id": "toeic-practice-w005-d3-01",
+    "content": "Part 5\n\nAn electronic bank statement is available ___ request at no charge.",
+    "options": [
+      "into",
+      "beside",
+      "upon",
+      "among"
+    ],
+    "correctAnswer": "C",
+    "explanation": "upon request 表示应要求提供。into 表示进入，beside 表示在旁边，among 表示在多者之间，均不能表示提出请求这一条件。"
+  },
+  {
+    "id": "toeic-practice-w005-d3-02",
+    "content": "Part 5\n\nThe night supervisor is authorized ___ cash only in an emergency.",
+    "options": [
+      "withdrawn",
+      "to withdraw",
+      "to withdrawing",
+      "withdraw"
+    ],
+    "correctAnswer": "B",
+    "explanation": "be authorized to do 表示获准做某事。to 在这里引出不定式，后面用 withdraw，不能省略 to、单用过去分词 withdrawn 或接 withdrawing。"
+  },
+  {
+    "id": "toeic-practice-w005-d3-03",
+    "content": "Part 5\n\nPlease transfer $350 ___ the operating account to the travel account.",
+    "options": [
+      "throughout",
+      "by",
+      "between",
+      "from"
+    ],
+    "correctAnswer": "D",
+    "explanation": "from A to B 标明转出和转入账户。between 需与 and 配对，by 和 throughout 均不标明资金来源。"
+  },
+  {
+    "id": "toeic-practice-w005-d3-04",
+    "content": "Part 5\n\nThe bank charges a fee for each international ___.",
+    "options": [
+      "transaction",
+      "transactions",
+      "transact",
+      "transactional"
+    ],
+    "correctAnswer": "A",
+    "explanation": "each 后接单数可数名词 transaction。transactions 是复数，transact 是动词，transactional 是形容词，后面还需要名词。"
+  },
+  {
+    "id": "toeic-practice-w005-d3-05",
+    "content": "Part 5\n\nAt month-end, we reconcile the figures in our ledger ___ those on the bank statement.",
+    "options": [
+      "under",
+      "with",
+      "toward",
+      "about"
+    ],
+    "correctAnswer": "B",
+    "explanation": "reconcile A with B 表示核对两组记录，those 指代 figures。about、toward、under 均不能在此引出用于核对的另一组数字。"
+  },
+  {
+    "id": "toeic-practice-w005-d4-01",
+    "content": "Part 6\n\nLetter from Harbor Bank\n\nDear Ms. Ellis,\nWe have approved your equipment ___ of $36,000. The interest rate is fixed at 5% per year and will not change during the term. You will repay the principal and interest in 18 equal monthly installments. You may repay the entire balance early at no extra cost. For example, if you pay off the full amount in month 12, there will be no penalty. Please sign the enclosed agreement by Friday.",
+    "options": [
+      "grant",
+      "dividend",
+      "loan",
+      "lease"
+    ],
+    "correctAnswer": "C",
+    "explanation": "贷方提供资金，借方要 repay 并支付利息，符合 loan。lease 是租约，grant 通常指补助，dividend 是股息，均不符合这里的借贷安排。"
+  },
+  {
+    "id": "toeic-practice-w005-d4-02",
+    "content": "Part 6\n\nLetter from Harbor Bank\n\nDear Ms. Ellis,\nWe have approved your equipment loan of $36,000. The interest rate is ___ at 5% per year and will not change during the term. You will repay the principal and interest in 18 equal monthly installments. You may repay the entire balance early at no extra cost. For example, if you pay off the full amount in month 12, there will be no penalty. Please sign the enclosed agreement by Friday.",
+    "options": [
+      "fixed",
+      "adjustable",
+      "variable",
+      "floating"
+    ],
+    "correctAnswer": "A",
+    "explanation": "will not change 明确利率不变，对应 fixed。variable、adjustable、floating 都表示利率可变动。"
+  },
+  {
+    "id": "toeic-practice-w005-d4-03",
+    "content": "Part 6\n\nLetter from Harbor Bank\n\nDear Ms. Ellis,\nWe have approved your equipment loan of $36,000. The interest rate is fixed at 5% per year and will not change during the term. You will repay the principal and interest in 18 equal monthly ___. You may repay the entire balance early at no extra cost. For example, if you pay off the full amount in month 12, there will be no penalty. Please sign the enclosed agreement by Friday.",
+    "options": [
+      "inspections",
+      "applications",
+      "estimates",
+      "installments"
+    ],
+    "correctAnswer": "D",
+    "explanation": "repay in 18 equal monthly installments 表示分 18 个月等额偿还。检查、申请和估算都不能充当分期偿还的款项。"
+  },
+  {
+    "id": "toeic-practice-w005-d4-04",
+    "content": "Part 6\n\nLetter from Harbor Bank\n\nDear Ms. Ellis,\nWe have approved your equipment loan of $36,000. The interest rate is fixed at 5% per year and will not change during the term. You will repay the principal and interest in 18 equal monthly installments. ___ For example, if you pay off the full amount in month 12, there will be no penalty. Please sign the enclosed agreement by Friday.",
+    "options": [
+      "Early repayment is prohibited.",
+      "An extra fee applies to all early repayments.",
+      "Only half the balance may be paid early.",
+      "You may repay the entire balance early at no extra cost."
+    ],
+    "correctAnswer": "D",
+    "explanation": "清偿全部余额且不收额外费用与后文的提前全额还清且无罚金一致。禁止提前还款、额外收费或只准还一半都与示例冲突。"
+  },
+  {
+    "id": "toeic-practice-w005-d4-05",
+    "content": "Part 5\n\nThe lender charges interest only ___ the unpaid portion of the loan.",
+    "options": [
+      "between",
+      "on",
+      "beside",
+      "across"
+    ],
+    "correctAnswer": "B",
+    "explanation": "charge interest on 后接计息的本金范围。beside 表示在旁边，across 表示跨越，between 表示在两者之间，都无法引出计息对象。"
+  },
+  {
+    "id": "toeic-practice-w005-d5-01",
+    "content": "Part 7\n\nTo: Presentation team\nSubject: Quarterly results\n\nPlease replace slide 6 with the corrected figures below. Do not circulate the original file. Keep the chart on slide 7. Once you have made the change, email the updated file to our presenter.\n\nSales revenue (Q1 / Q2)\nRetail stores: $150,000 / $140,000\nOnline shop: $100,000 / $160,000\nTotal: $250,000 / $300,000\n\nQ2 net profit was $30,000. For this report, net profit margin is net profit divided by sales revenue.\n\nWhat is the main purpose of the message?",
+    "options": [
+      "To explain a change to a quarterly presentation",
+      "To announce a new store opening",
+      "To request payment from a retailer",
+      "To seek approval for a price increase"
+    ],
+    "correctAnswer": "A",
+    "explanation": "replace slide 6 和更正后的数据说明写信人要求修改季度演示材料。文中没有催款、开店或申请涨价的安排。"
+  },
+  {
+    "id": "toeic-practice-w005-d5-02",
+    "content": "Part 7\n\nTo: Presentation team\nSubject: Quarterly results\n\nPlease replace slide 6 with the corrected figures below. Do not circulate the original file. Keep the chart on slide 7. Once you have made the change, email the updated file to our presenter.\n\nSales revenue (Q1 / Q2)\nRetail stores: $150,000 / $140,000\nOnline shop: $100,000 / $160,000\nTotal: $250,000 / $300,000\n\nQ2 net profit was $30,000. For this report, net profit margin is net profit divided by sales revenue.\n\nBy what percentage did total sales revenue increase from the first quarter to the second?",
+    "options": [
+      "10%",
+      "16.7%",
+      "20%",
+      "25%"
+    ],
+    "correctAnswer": "C",
+    "explanation": "收入从 25 万增至 30 万，增量 5 万除以基期 25 万得 20%。16.7% 误用本期作分母，10% 是本期净利率，25% 与收入增幅不符。"
+  },
+  {
+    "id": "toeic-practice-w005-d5-03",
+    "content": "Part 7\n\nTo: Presentation team\nSubject: Quarterly results\n\nPlease replace slide 6 with the corrected figures below. Do not circulate the original file. Keep the chart on slide 7. Once you have made the change, email the updated file to our presenter.\n\nSales revenue (Q1 / Q2)\nRetail stores: $150,000 / $140,000\nOnline shop: $100,000 / $160,000\nTotal: $250,000 / $300,000\n\nQ2 net profit was $30,000. For this report, net profit margin is net profit divided by sales revenue.\n\nWhat was the second-quarter net profit margin?",
+    "options": [
+      "30%",
+      "20%",
+      "10%",
+      "12%"
+    ],
+    "correctAnswer": "C",
+    "explanation": "按 net profit divided by sales revenue，第二季度 3 万除以 30 万得 10%。12% 用了第一季度收入，20% 是收入增幅，30% 不能由该比值得出。"
+  },
+  {
+    "id": "toeic-practice-w005-d5-04",
+    "content": "Part 7\n\nTo: Presentation team\nSubject: Quarterly results\n\nPlease replace slide 6 with the corrected figures below. Do not circulate the original file. Keep the chart on slide 7. Once you have made the change, email the updated file to our presenter.\n\nSales revenue (Q1 / Q2)\nRetail stores: $150,000 / $140,000\nOnline shop: $100,000 / $160,000\nTotal: $250,000 / $300,000\n\nQ2 net profit was $30,000. For this report, net profit margin is net profit divided by sales revenue.\n\nWhich sales channel experienced a decline?",
+    "options": [
+      "Neither channel",
+      "Retail stores",
+      "The online shop",
+      "Both channels"
+    ],
+    "correctAnswer": "B",
+    "explanation": "门店收入从 15 万降至 14 万，网店从 10 万升至 16 万。因此只有门店下降，网店下降、双双下降和均未下降都不成立。"
+  },
+  {
+    "id": "toeic-practice-w005-d5-05",
+    "content": "Part 7\n\nTo: Presentation team\nSubject: Quarterly results\n\nPlease replace slide 6 with the corrected figures below. Do not circulate the original file. Keep the chart on slide 7. Once you have made the change, email the updated file to our presenter.\n\nSales revenue (Q1 / Q2)\nRetail stores: $150,000 / $140,000\nOnline shop: $100,000 / $160,000\nTotal: $250,000 / $300,000\n\nQ2 net profit was $30,000. For this report, net profit margin is net profit divided by sales revenue.\n\nWhat should the recipient do after replacing the slide?",
+    "options": [
+      "Send the original file to all staff",
+      "Delete the chart on slide 7",
+      "Ask the presenter to recalculate revenue",
+      "Send the revised file to the presenter"
+    ],
+    "correctAnswer": "D",
+    "explanation": "发件人要求更新后把文件发给主讲人。原稿不能分发，无须主讲人重算，且第七页图表明确要保留。"
+  },
+  {
+    "id": "toeic-practice-w005-d6-01",
+    "content": "Part 5\n\nThe internal audit ___ two duplicate charges last month.",
+    "options": [
+      "revealed",
+      "will reveal",
+      "reveals",
+      "has revealed"
+    ],
+    "correctAnswer": "A",
+    "explanation": "last month 是已经结束的过去时间，应用一般过去时 revealed。现在时、将来时和现在完成时均与这里的明确过去时间不符。"
+  },
+  {
+    "id": "toeic-practice-w005-d6-02",
+    "content": "Part 6\n\nMemo to accounting staff — The audit starts on Monday. Please enter all debits and credits in the general ___ by Friday. The auditors will compare these entries with the bank statement.",
+    "options": [
+      "ledger",
+      "résumé",
+      "itinerary",
+      "brochure"
+    ],
+    "correctAnswer": "A",
+    "explanation": "记录借贷分录的总账是 general ledger。宣传册、行程单和简历都不用于登记这些会计分录。"
+  },
+  {
+    "id": "toeic-practice-w005-d6-03",
+    "content": "Part 7\n\nAudit note — We used the May bank statement to check the two repair entries and traced both entries to request H17. Request H71 was for cleaning services.\n\nWhich document was the source of both entries?",
+    "options": [
+      "A new repair order",
+      "Request H71",
+      "Request H17",
+      "The May bank statement"
+    ],
+    "correctAnswer": "C",
+    "explanation": "traced both entries to H17 说明两条分录同源。H71 是另一笔业务，银行对账单用于核对，文中没有新维修单。"
+  },
+  {
+    "id": "toeic-practice-w005-d6-04",
+    "content": "Part 7\n\nTravel audit notice — For taxi fares, supervisors must submit a written explanation of why the ride was necessary. A receipt showing the fare alone is insufficient.\n\nWhat must a supervisor provide to justify a taxi fare?",
+    "options": [
+      "Only the amount paid",
+      "A written reason for the trip",
+      "A monthly sales target",
+      "A list of all drivers"
+    ],
+    "correctAnswer": "B",
+    "explanation": "a written explanation of why the ride was necessary 要求书面说明乘车必要性。只列金额不够，司机名单和销售目标都未被要求。"
+  },
+  {
+    "id": "toeic-practice-w005-d6-05",
+    "content": "Part 7\n\nRecords policy — Retain each receipt through the end of the third calendar year following the year in which it was issued.\n\nThrough which year must the team retain a receipt dated in 2026?",
+    "options": [
+      "2030",
+      "2028",
+      "2026",
+      "2029"
+    ],
+    "correctAnswer": "D",
+    "explanation": "须保留至开票年份之后第三个日历年结束。2026 年之后的三年为 2027、2028、2029。开票当年或 2028 年结束都太早，2030 年超过规定期限。"
+  },
+  {
+    "id": "toeic-practice-w005-d7-01",
+    "content": "Part 5\n\nThe updated cash flow forecast ___ both expected receipts and planned payments.",
+    "options": [
+      "to include",
+      "includes",
+      "include",
+      "including"
+    ],
+    "correctAnswer": "B",
+    "explanation": "主语是单数 forecast，both 连接的是宾语，故谓语用 includes。include 缺少单数词尾，including 与 to include 都不能独立作此句谓语。"
+  },
+  {
+    "id": "toeic-practice-w005-d7-02",
+    "content": "Part 6\n\nNote to trainees — Our customers pay us for completed orders. Record these receipts as cash ___ from sales. List payments we make to suppliers separately.",
+    "options": [
+      "inflows",
+      "outflows",
+      "penalties",
+      "loans"
+    ],
+    "correctAnswer": "A",
+    "explanation": "客户支付给公司的货款构成现金流入 inflows。outflows 是流出，penalties 是罚金，loans 是借款，都不符合这里的销售回款。"
+  },
+  {
+    "id": "toeic-practice-w005-d7-03",
+    "content": "Part 7\n\nApril cash flow forecast — original plan\nCustomer payments to us: $12,000\nPayments by us: rent $4,000, payroll $6,000, insurance $1,500, equipment $2,000.\nNo other cash movements are expected.\n\nUpdate: The equipment supplier has agreed to accept payment in May instead of April. All other dates and amounts remain unchanged.\n\nWhich payment is excluded from April's cash outflows after the update?",
+    "options": [
+      "The insurance payment",
+      "The payroll payment",
+      "The equipment payment",
+      "The rent payment"
+    ],
+    "correctAnswer": "C",
+    "explanation": "设备款延期到五月，因此不计入四月。租金、工资和保险费的支付日期都维持在四月。"
+  },
+  {
+    "id": "toeic-practice-w005-d7-04",
+    "content": "Part 7\n\nApril cash flow forecast — original plan\nCustomer payments to us: $12,000\nPayments by us: rent $4,000, payroll $6,000, insurance $1,500, equipment $2,000.\nNo other cash movements are expected.\n\nUpdate: The equipment supplier has agreed to accept payment in May instead of April. All other dates and amounts remain unchanged.\n\nBefore the update, what was the projected April cash shortfall?",
+    "options": [
+      "$500",
+      "$3,500",
+      "$2,000",
+      "$1,500"
+    ],
+    "correctAnswer": "D",
+    "explanation": "调整前流出为 4,000 加 6,000 加 1,500 加 2,000，共 13,500 美元。减去流入 12,000 美元，缺口为 1,500 美元。500 是调整后盈余，2,000 是设备款，3,500 把延期额又加到了缺口上。"
+  },
+  {
+    "id": "toeic-practice-w005-d7-05",
+    "content": "Part 7\n\nApril cash flow forecast — original plan\nCustomer payments to us: $12,000\nPayments by us: rent $4,000, payroll $6,000, insurance $1,500, equipment $2,000.\nNo other cash movements are expected.\n\nUpdate: The equipment supplier has agreed to accept payment in May instead of April. All other dates and amounts remain unchanged.\n\nAfter the update, what cash surplus is projected for April?",
+    "options": [
+      "$2,000",
+      "$500",
+      "$11,500",
+      "$1,500"
+    ],
+    "correctAnswer": "B",
+    "explanation": "调整后四月流出为 11,500 美元，流入 12,000 美元，差额为正 500 美元。1,500 是原缺口，2,000 是移到五月的款项，11,500 是流出总额。"
   }
 ]
