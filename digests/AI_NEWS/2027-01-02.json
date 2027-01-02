@@ -1,0 +1,25 @@
+{
+  "date": "2027-01-02",
+  "channel": "AI_NEWS",
+  "status": "published",
+  "items": [
+    {
+      "id": "rfgqxc0b8pavu6osn6e8mbupt",
+      "title": "Grok 5 开放测试申请，Terminal-Bench 4.1 任务解决率升至 68%",
+      "summary": "据 The Decoder 报道，Grok 5 在 Artificial Analysis 智能指数中获得 60 分，比 Grok 4.7 高 25 分。在考察终端操作能力的 Terminal-Bench 4.1 上，任务解决率从 25% 提升至 68%。",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+    },
+    {
+      "id": "th0gh5mso7daz27hdl1hs9fve",
+      "title": "Anthropic 就两起隐私事件致歉，将审计供应商关系和数据收集方式",
+      "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起事件致歉，承认公司在隐私保护和反欺诈方面犯了错误，对外沟通也不够及时。他表示，公司将公布用户隐私保护的操作原则，审查所有供应商关系和自身的数据收集做法，并增加人员与基础设施投入。",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
+      "id": "cshggicmbgwxt8lwuzqv3v6s5",
+      "title": "用户报告 Codex 桌面版在关闭分析功能后仍上传 Git 代码差异",
+      "summary": "一名用户在 OpenAI 的 GitHub 仓库报告，在隔离的 Debian 13 容器中关闭分析和模型训练选项后，仍观察到 Codex 桌面版上传原始代码差异。该用户测试的是 Linux ARM64 版，版本号为 26.1218.102019。",
+      "url": "https://github.com/openai/codex/issues/71902"
+    }
+  ]
+}
